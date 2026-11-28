@@ -20,8 +20,8 @@
           "say": "SIPRI put world military spending at two thousand eight hundred and eighty-seven billion dollars in twenty twenty-five, up two point nine percent in real terms."
         },
         {
-          "text": "ACLED's Conflict Index for 2026, which counts differently from UCDP, is to be launched on 15 December 2026.",
-          "say": "ACLED's Conflict Index for twenty twenty-six, which counts differently from the Uppsala program, is to be launched on the fifteenth of December twenty twenty-six."
+          "text": "ACLED's Conflict Index for 2026, which counts differently from UCDP, is due on 14 December 2026, with an online launch on 15 December.",
+          "say": "ACLED's Conflict Index for twenty twenty-six, which counts differently from the Uppsala program, is due on the fourteenth of December twenty twenty-six, with an online launch on the fifteenth."
         }
       ],
       "sources": [
@@ -42,7 +42,12 @@
         },
         {
           "label": "ACLED, Virtual launch: Conflict and Civil Unrest Index & 2027 Watchlist, 15 December 2026 (announcement)",
-          "url": "https://acleddata.com/webinar/webinar-acled-conflict-and-civil-unrest-index-2027-watchlist-virtual-launch",
+          "url": "https://acleddata.com/webinar/virtual-launch-acled-conflict-and-civil-unrest-index-2027-watchlist",
+          "kind": "primary"
+        },
+        {
+          "label": "ACLED on X, 5 November 2026",
+          "url": "https://x.com/ACLEDINFO/status/2118402972627374114",
           "kind": "primary"
         },
         {
@@ -198,7 +203,7 @@
           "kind": "primary"
         },
         {
-          "label": "UNCTAD, A World of Debt 2026, report (UNCTAD/OSG/INF/2026/11), 7 October 2026",
+          "label": "UNCTAD, A World of Debt 2026, full report (UNCTAD/OSG/INF/2026/11), 27 October 2026 (edition launched 7 October)",
           "url": "https://unctad.org/system/files/official-document/osginf2026d11_en.pdf",
           "kind": "primary"
         },
@@ -265,8 +270,8 @@
           "say": "The Tax Justice Network puts the yearly loss to cross-border tax abuse at five hundred and eighty-three billion US dollars: four hundred and seventy-five billion to multinationals' profit shifting, at least one hundred and eight point five billion to offshore wealth, on twenty twenty-three data."
         },
         {
-          "text": "Google took 91.04% of worldwide search referrals in October 2026, by StatCounter's count of page views.",
-          "say": "Google took ninety-one point zero four percent of worldwide search referrals in October twenty twenty-six, by StatCounter's count of page views."
+          "text": "Google took 91.05% of worldwide search referrals in October 2026, by StatCounter's count of page views.",
+          "say": "Google took ninety-one point zero five percent of worldwide search referrals in October twenty twenty-six, by StatCounter's count of page views."
         }
       ],
       "sources": [
@@ -561,12 +566,12 @@
           "say": "On the twenty-fourth of November the UK Commons agreed a power to make rules where an essential service is compromised through loss of oversight or control of an AI agent; how it will work is left to consultation."
         },
         {
-          "text": "The Commons voted 278 to 93 against writing ‘autonomous system’ for ‘AI agent’, and refused a Lords review of powers for the AI Security Institute; the Lords return to it on 7 December.",
-          "say": "The Commons voted two hundred and seventy-eight to ninety-three against writing autonomous system for AI agent, and refused a Lords review of powers for the AI Security Institute; the Lords return to it on the seventh of December."
+          "text": "The Commons voted 278 to 93 against writing ‘autonomous system’ for ‘AI agent’, and refused a Lords review that was to weigh powers for the AI Security Institute; the Lords return to it on 7 December.",
+          "say": "The Commons voted two hundred and seventy-eight to ninety-three against writing autonomous system for AI agent, and refused a Lords review that was to weigh powers for the AI Security Institute; the Lords return to it on the seventh of December."
         },
         {
-          "text": "On 25 November the European Commission said OpenAI and Anthropic had each answered two requests on their incidents, the latest on 24 November, and that it would not make the numbers public.",
-          "say": "On the twenty-fifth of November the European Commission said OpenAI and Anthropic had each answered two requests on their incidents, the latest on the twenty-fourth of November, and that it would not make the numbers public."
+          "text": "On 25 November the European Commission said OpenAI and Anthropic had each answered two requests on their incidents, the latest on 24 November; it gave no numbers.",
+          "say": "On the twenty-fifth of November the European Commission said OpenAI and Anthropic had each answered two requests on their incidents, the latest on the twenty-fourth of November; it gave no numbers."
         },
         {
           "text": "On 24 November an Australian parliamentary committee recommended that frontier labs be required to monitor and report incidents to the government, with clear reporting deadlines.",
@@ -662,8 +667,8 @@
           "say": "The World Bank counts a different bill: low- and middle-income countries paid one point four trillion dollars in principal and interest on external debt in twenty twenty-five, the fifth rise in a row."
         },
         {
-          "text": "In World Bank and IMF ratings published to end-October 2026, 10 of 68 rated low-income countries were in debt distress and 22 at high risk of it.",
-          "say": "In World Bank and IMF ratings published to the end of October twenty twenty-six, ten of sixty-eight rated low-income countries were in debt distress and twenty-two at high risk of it."
+          "text": "In World Bank and IMF ratings published to end-October 2026, 10 of 68 rated low-income countries were in external debt distress and 22 at high risk of it.",
+          "say": "In World Bank and IMF ratings published to the end of October twenty twenty-six, ten of sixty-eight rated low-income countries were in external debt distress and twenty-two at high risk of it."
         }
       ],
       "sources": [
@@ -673,7 +678,7 @@
           "kind": "primary"
         },
         {
-          "label": "UNCTAD, A World of Debt 2026, report (UNCTAD/OSG/INF/2026/11), 7 October 2026",
+          "label": "UNCTAD, A World of Debt 2026, full report (UNCTAD/OSG/INF/2026/11), 27 October 2026 (edition launched 7 October)",
           "url": "https://unctad.org/system/files/official-document/osginf2026d11_en.pdf",
           "kind": "primary"
         },
@@ -731,8 +736,8 @@
           "say": "The United States gave thirty point seven percent of the money these appeals received."
         },
         {
-          "text": "On 26 November NRC said 321,000 people had been displaced in Yemen since fighting escalated in August.",
-          "say": "On the twenty-sixth of November the Norwegian Refugee Council said three hundred and twenty-one thousand people had been displaced in Yemen since fighting escalated in August."
+          "text": "By IOM's estimate, about 375,000 people were displaced in western Yemen from 1 August to 24 November, as fighting escalated.",
+          "say": "By the International Organization for Migration's estimate, about three hundred and seventy-five thousand people were displaced in western Yemen from the first of August to the twenty-fourth of November, as fighting escalated."
         },
         {
           "text": "At the end of June 2026, by UNHCR's estimate, 118.2 million people were forcibly displaced, one in every 70 on Earth.",
@@ -751,8 +756,8 @@
           "kind": "primary"
         },
         {
-          "label": "Norwegian Refugee Council, Yemen: Catastrophic civilian suffering as donors and media look elsewhere, 26 November 2026",
-          "url": "https://www.nrc.no/news/2026/yemen-catastrophic-civilian-suffering-as-donors-and-media-look-elsewhere",
+          "label": "IOM Displacement Tracking Matrix, Yemen, Displacement Caused by Escalation in Western Yemen, Update #20, 25 November 2026",
+          "url": "https://dtm.iom.int/reports/yemen-displacement-caused-escalation-western-yemen-update-20-25-november-2026",
           "kind": "primary"
         },
         {
@@ -881,7 +886,7 @@
       "title": "Six in seven journalist killings unpunished",
       "short": "Journalist killings",
       "field": "information",
-      "gist": "Most killings of journalists are never brought to justice, and the share left unresolved has risen for the first time since UNESCO began measuring it.",
+      "gist": "Most killings of journalists are not brought to justice, and the share left unresolved has risen for the first time since UNESCO began measuring it.",
       "quiet_rank": 4,
       "terms": [
         "press freedom",
@@ -893,16 +898,16 @@
       ],
       "lines": [
         {
-          "text": "UNESCO verified 189 killings of journalists, media workers and social media producers in 2024 and 2025, 20 percent more than in the two years before.",
-          "say": "UNESCO verified one hundred and eighty-nine killings of journalists, media workers and social media producers in twenty twenty-four and twenty twenty-five, twenty percent more than in the two years before."
+          "text": "UNESCO recorded 189 killings of journalists, media workers and social media producers in 2024 and 2025, 20 percent more than in the two years before.",
+          "say": "UNESCO recorded one hundred and eighty-nine killings of journalists, media workers and social media producers in twenty twenty-four and twenty twenty-five, twenty percent more than in the two years before."
         },
         {
           "text": "127 of them, two thirds, were killed in countries in armed conflict, and 50 by drones.",
           "say": "One hundred and twenty-seven of them, two thirds, were killed in countries in armed conflict, and fifty by drones."
         },
         {
-          "text": "In 2026 the share of killings since 2006 left unresolved rose to 86 percent, the first rise since UNESCO began measuring it in 2012.",
-          "say": "In twenty twenty-six the share of killings since two thousand and six left unresolved rose to eighty-six percent, the first rise since UNESCO began measuring it in twenty twelve."
+          "text": "In 2026 the share of killings since 2006 left unresolved rose to 86 percent, back to its 2022 rate and the first rise since UNESCO began measuring it in 2012.",
+          "say": "In twenty twenty-six the share of killings since two thousand and six left unresolved rose to eighty-six percent, back to its twenty twenty-two rate and the first rise since UNESCO began measuring it in twenty twelve."
         },
         {
           "text": "Between 18 and 23 November 2026 UNESCO's Director-General condemned killings of journalists in Ecuador, Mexico, Costa Rica and Ukraine.",
@@ -941,7 +946,7 @@
       "title": "Sixteen hotspots where hunger is expected to worsen",
       "short": "Sixteen hunger hotspots",
       "field": "hunger",
-      "gist": "FAO and WFP expect acute hunger to worsen in sixteen hotspots over the next six months, with El Niño adding new ones, while aid to the worst of them has shrunk.",
+      "gist": "FAO and WFP expect acute hunger to worsen in sixteen hotspots over the next six months, with El Niño adding new ones, while aid to the worst of them, taken together, has shrunk.",
       "quiet_rank": null,
       "terms": [
         "famine",
@@ -960,12 +965,12 @@
           "say": "Sudan, South Sudan, Somalia, northern Nigeria and Yemen are of highest concern; in four of the five, analyses found or projected people in Catastrophe."
         },
         {
-          "text": "In Sudan a risk of Famine is projected in 13 areas of North Darfur and South Kordofan through January 2027, under a reasonable worst-case scenario.",
-          "say": "In Sudan a risk of Famine is projected in thirteen areas of North Darfur and South Kordofan through January twenty twenty-seven, under a reasonable worst-case scenario."
+          "text": "In Sudan a risk of Famine is projected in 13 areas of North Darfur and South Kordofan through January 2027 under a reasonable worst-case scenario; the government did not endorse the analysis.",
+          "say": "In Sudan a risk of Famine is projected in thirteen areas of North Darfur and South Kordofan through January twenty twenty-seven under a reasonable worst-case scenario; the government did not endorse the analysis."
         },
         {
-          "text": "Aid for food security and nutrition in those five fell about 62 percent, from 5.1 billion dollars in 2022 to 2.0 billion in 2025.",
-          "say": "Aid for food security and nutrition in those five fell about sixty-two percent, from five point one billion dollars in twenty twenty-two to two billion in twenty twenty-five."
+          "text": "Recorded aid for food security and nutrition in those five fell about 62 percent, from 5.1 billion dollars in 2022 to 2.0 billion in 2025, though it rose in Sudan.",
+          "say": "Recorded aid for food security and nutrition in those five fell about sixty-two percent, from five point one billion dollars in twenty twenty-two to two billion in twenty twenty-five, though it rose in Sudan."
         },
         {
           "text": "In DR Congo a record 30.3 million people are projected to face Crisis or worse from January to June 2027.",
@@ -1038,8 +1043,8 @@
           "say": "The July twenty twenty-six Red List counts forty-nine thousand, five hundred and five threatened species among one hundred and seventy-five thousand, nine hundred and nine assessed, a count that grows as more species are assessed."
         },
         {
-          "text": "The Red List Index for mammals, birds, amphibians, corals and cycads, modelled between assessments, fell from 0.806 in 1993 to 0.745 in 2025.",
-          "say": "The Red List Index for mammals, birds, amphibians, corals and cycads, modelled between assessments, fell from zero point eight zero six in nineteen ninety-three to zero point seven four five in twenty twenty-five."
+          "text": "The Red List Index for mammals, birds, amphibians, corals and cycads, interpolated and extrapolated from assessments, fell from 0.806 in 1993 to 0.745 in 2025.",
+          "say": "The Red List Index for mammals, birds, amphibians, corals and cycads, interpolated and extrapolated from assessments, fell from zero point eight zero six in nineteen ninety-three to zero point seven four five in twenty twenty-five."
         },
         {
           "text": "In July, IUCN found 62 percent of endemic hydrothermal-vent molluscs at risk of extinction from deep-sea mining.",
@@ -1135,7 +1140,7 @@
       "title": "Five companies, most of the machines",
       "short": "Who owns AI compute",
       "field": "power",
-      "gist": "Five companies own most of the world's computing power for AI, and the US now requires a licence to rent large amounts of it abroad to firms from countries it embargoes.",
+      "gist": "Five companies own most of the world's computing power for AI, and the US now requires a licence to rent large amounts of it abroad to firms from countries under a US arms embargo.",
       "quiet_rank": null,
       "terms": [
         "hyperscaler",
@@ -1160,12 +1165,12 @@
           "text": "It also requires licences for advanced chips sent to Indonesia, Malaysia, Singapore, Thailand and Brazil, except to firms based in the US or with a US parent, if the exporter files monthly reports."
         },
         {
-          "text": "On 23 November the US put seven firms in Malaysia, Singapore and Thailand, among them Megaspeed International, on its Entity List over the risk of diverting advanced chips.",
-          "say": "On the twenty-third of November the US put seven firms in Malaysia, Singapore and Thailand, among them Megaspeed International, on its Entity List over the risk of diverting advanced chips."
+          "text": "On 23 November the US put seven firms listed under Malaysia, Singapore and Thailand, among them Megaspeed International, on its Entity List over the risk of diverting advanced chips.",
+          "say": "On the twenty-third of November the US put seven firms listed under Malaysia, Singapore and Thailand, among them Megaspeed International, on its Entity List over the risk of diverting advanced chips."
         },
         {
-          "text": "Licences to supply them will be reviewed with a presumption of denial; Malaysia said on 24 November it would advise every data-centre operator not to host or serve the seven.",
-          "say": "Licences to supply them will be reviewed with a presumption of denial; Malaysia said on the twenty-fourth of November it would advise every data-centre operator not to host or serve the seven."
+          "text": "Licences to supply them will be reviewed with a presumption of denial; Malaysia said on 24 November it would advise every data-centre operator in Malaysia not to host or serve the seven.",
+          "say": "Licences to supply them will be reviewed with a presumption of denial; Malaysia said on the twenty-fourth of November it would advise every data-centre operator in Malaysia not to host or serve the seven."
         },
         {
           "text": "China called the remote-access rule economic coercion and said it would take countermeasures if the US persisted; comments are open until 19 January 2027.",
@@ -1300,7 +1305,7 @@
       "title": "COP31's cover decisions stay unadopted",
       "short": "COP31 and the gap",
       "field": "climate",
-      "gist": "A week after the climate summit in Antalya closed without its overarching decisions, no resumed session has been announced.",
+      "gist": "Almost a week after the climate summit in Antalya closed without its overarching decisions, no resumed session has been announced.",
       "quiet_rank": null,
       "terms": [
         "COP31",
@@ -1320,8 +1325,8 @@
           "text": "Parties also rejected draft decisions on the mitigation work programme, on response measures and on guidance to the Global Environment Facility."
         },
         {
-          "text": "With no decision adopted on the mitigation work programme, its future is now unclear, the Earth Negotiations Bulletin wrote on 24 November.",
-          "say": "With no decision adopted on the mitigation work programme, its future is now unclear, the Earth Negotiations Bulletin wrote on the twenty-fourth of November."
+          "text": "With no decision adopted on the mitigation work programme, its future is now unclear, the Earth Negotiations Bulletin wrote on 24 November; by rule the item goes to CMA 9.",
+          "say": "With no decision adopted on the mitigation work programme, its future is now unclear, the Earth Negotiations Bulletin wrote on the twenty-fourth of November; by rule the item goes to C M A nine."
         },
         {
           "text": "By 28 November no resumed session on the pact had been announced; the next steps are the June 2027 sessions and COP32 in Addis Ababa, 8 to 19 November 2027.",
@@ -1343,12 +1348,12 @@
           "kind": "primary"
         },
         {
-          "label": "UNFCCC, Antalya Pact, draft decision -/CP.31, proposal by the President (FCCC/CP/2026/L.14), 22 November 2026, 12:45 (not adopted)",
+          "label": "UNFCCC, Antalya Pact, draft decision -/CP.31, proposal by the President (FCCC/CP/2026/L.14), 22 November 2026 (not adopted)",
           "url": "https://docs.unfccc.int/documents/10000419/files/en/dt_cop31_cover_decision_COP.pdf",
           "kind": "primary"
         },
         {
-          "label": "UNFCCC, Antalya Pact, draft decision -/CMA.8, proposal by the President (FCCC/PA/CMA/2026/L.25), 22 November 2026, 12:45 (not adopted)",
+          "label": "UNFCCC, Antalya Pact, draft decision -/CMA.8, proposal by the President (FCCC/PA/CMA/2026/L.25), 22 November 2026 (not adopted)",
           "url": "https://docs.unfccc.int/documents/10000420/files/en/dt_cma8_cover_decision1.pdf",
           "kind": "primary"
         },
@@ -1376,11 +1381,6 @@
           "label": "Earth Negotiations Bulletin (IISD), Highlights and images for 22 November 2026",
           "url": "https://enb.iisd.org/antalya-un-climate-change-conference-cop31-22Nov2026",
           "kind": "report"
-        },
-        {
-          "label": "UN Secretary-General, Statement on the conclusion of COP31, 22 November 2026",
-          "url": "https://www.un.org/sg/en/content/sg/statements/2026-11-22/statement-the-secretary-general-the-conclusion-of-cop31",
-          "kind": "primary"
         },
         {
           "label": "UNEP, press release on the Emissions Gap Report 2026, 21 October 2026",
@@ -1467,5 +1467,12 @@
       }
     }
   ],
-  "fallback": "How many people live in developing countries that spend more on net interest on their public debt than on health or on education, as UNCTAD counts them for 2023, and what does that trade-off cost them?"
+  "fallback": "How many people live in developing countries that spend more on net interest on their public debt than on health or on education, as UNCTAD counts them for 2023, and what does that trade-off cost them?",
+  "checked": {
+    "on": "2026-11-28",
+    "claims": 370,
+    "held": 349,
+    "corrected": 21,
+    "dropped": 0
+  }
 }
