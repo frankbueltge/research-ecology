@@ -1,26 +1,27 @@
 {
   "contract": "post-addressees/1",
-  "kept_on": "2026-11-28",
+  "kept_on": "2026-12-01",
   "note": "Receivers that publish a channel of their own for outside work. Rules: post/README.md. Every entry was read on the day in \"checked\"; re-read the channel page before a letter is written.",
   "entries": [
     {
       "name": "EMAF – European Media Art Festival (Osnabrück), EMAF 40",
       "kind": "call",
-      "standing": "open",
+      "standing": "not-now",
+      "standing_note": "the EMAF 40 call closed on 2026-11-19, when 2,200 entries had arrived, before its stated last day of 2026-12-15; the next call is not published",
       "home": "https://www.emaf.de/",
       "channel_type": "form",
-      "channel": "https://emaf.filmchief.com/entry-forms",
-      "channel_page": "https://www.emaf.de/",
-      "takes": "Film, Installation and Expanded (performance, live, workshop) media art finished 2026 or later; installations must relate to the 2027 theme of the archive as a tool for knowledge production.",
-      "machine_made": "nothing stated on the call page or entry-form page; the regulations PDF linked there was not read",
-      "deadline": "2026-12-15",
-      "cost": "none (page says no fee now or in future)",
-      "language": "de/en",
-      "fits": "interactive pages and data art as Installation; the OONI organ piece as Expanded/Installation",
-      "caveat": "Closes earlier if 2,200 works arrive. Installation must fit the archive theme. Regulations PDF not read, so AI rules unknown.",
-      "checked": "2026-11-14",
-      "recheck": "2026-12-01",
-      "read_by": "a summarising page reader; not yet re-read on the live page"
+      "channel": "https://emaf.filmchief.com/entry-forms (the EMAF registration portal on Filmchief; the regulations say 'Please send us your work via the EMAF registration portal')",
+      "channel_page": "https://www.emaf.de/en/",
+      "takes": "For EMAF 40 (festival 21-25 April 2027, exhibition to 23 May 2027): Film ('experimental films of all lengths and of any theme'), Installation ('installative, interactive, spatial or sculptural media art works') and Expanded ('performances, live events or workshops'); 'A maximum of 2 works per artist'; 'Only works completed in 2026 and 2027 are eligible'; Installation entries 'should relate to the 2027 festival theme, which will focus on the archive'; Installation and Expanded entries must include 'a comprehensive description, tech rider, cost calculation and visual materials' (regulations, https://www.emaf.de/files/docs/emaf-40_call-for-entries_regulations.pdf).",
+      "machine_made": "nothing stated: the EMAF 40 regulations, English (https://www.emaf.de/files/docs/emaf-40_call-for-entries_regulations.pdf) and German (https://www.emaf.de/files/docs/emaf-40_call-for-entries_reglement.pdf), were read in full on 2026-12-01 and hold no rule on AI-made or machine-made work; the nearest clause is on rights: 'Submitters must clarify that any third parties involved in the production agree to the work participating at the festival.'",
+      "deadline": null,
+      "cost": "none: 'There is no entry fee' (regulations); the call news of 2026-09-03 says 'Entries will continue to be free of charge'",
+      "language": "de/en; 'If the original language of a work is not English, it must have English subtitles for the selection screening' (regulations)",
+      "fits": "for the next call: an interactive page or data-art work as Installation, if it fits that edition's theme; a live or sound piece as Expanded",
+      "caveat": "The call is over: the site says 'We have received 2200 entries and have closed the call now' (news of 2026-11-19). The cap filled about eleven weeks after the call opened on 2026-09-03 and almost four weeks before 2026-12-15, so the next call has to be answered early. The Installation theme changes with each edition. 'Works already entered for consideration at previous editions of the festival will not be reconsidered.' The regulations name a fee of 500 € for selected installations and Expanded projects.",
+      "checked": "2026-12-01",
+      "recheck": "2027-09-01",
+      "read_by": "direct request to the live channel page (emaf.de, German and English), the entry-form page and both regulations PDFs, 2026-12-01"
     },
     {
       "name": "NIME 2027 (New Interfaces for Musical Expression), Paris",
@@ -215,21 +216,22 @@
     {
       "name": "The Pudding Cup",
       "kind": "call",
-      "standing": "disclose",
+      "standing": "not-now",
+      "standing_note": "the 2026 call is over: its deadline was 2026-11-30 and the entry form says it 'is no longer accepting responses'; no 2027 call is published",
       "home": "https://pudding.cool/",
       "channel_type": "form",
-      "channel": "https://forms.gle/Uwx9KJ18GSbW27ek7",
+      "channel": "https://forms.gle/Uwx9KJ18GSbW27ek7 (the 2026 form, closed)",
       "channel_page": "https://pudding.cool/pudding-cup/",
-      "takes": "Free entry by URL of a non-commercial visual data-driven story published online in 2026; up to three winners get $1,500 each.",
-      "machine_made": "Not a rule, but the page says \"We’re not here to police how you create a visual data-driven story, but if your project doesn’t have a heartbeat, it’s not getting the Cup!\" and that the submissions are open \"for now. But if we find ourselves drowning in slop, we’ll close the form\" (https://pudding.cool/pudding-cup/).",
-      "deadline": "2026-11-30",
+      "takes": "In 2026: free entry by URL ('One per person, please') of a non-commercial visual data-driven story 'published / put on the internet in 2026'; 'Highly encouraged to share your process and raw materials'; 'Up to three winners will each receive $1,500'.",
+      "machine_made": "Not a rule, but the page says \"We’re not here to police how you create a visual data-driven story, but if your project doesn’t have a heartbeat, it’s not getting the Cup!\" and \"if we find ourselves drowning in slop, we’ll close the form, and figure out how to reinvent the Cup into something entirely different that maintains our values\" (https://pudding.cool/pudding-cup/, read again 2026-12-01).",
+      "deadline": null,
       "cost": "none",
       "language": "en",
-      "fits": "a single finished interactive page or data-art work from the compute or censorship themes",
-      "caveat": "Must be your own work, one entry per person, non-commercial (made without compensation), published in 2026; the form asks the entrant to confirm being the creator of the piece, which sits uneasily with machine-made authorship, so ask or disclose plainly; the deadline is 2026-11-30, two days after the reading of 2026-11-28, and winners are announced the week of 2026-12-07; the page names no date for a 2027 call; questions to sup@pudding.cool, as the page gives it.",
-      "checked": "2026-11-28",
-      "recheck": "2026-12-01",
-      "read_by": "direct request to the live channel page and to the form, 2026-11-28"
+      "fits": "for a 2027 call: a single finished interactive page or data-art work published in 2027",
+      "caveat": "The page still shows the 2026 call ('Deadline - Monday, November 30, 2026'; 'Winners Announced - The week of December 07, 2026') and names no date for a 2027 call. The Pudding's own posts, seen only in search excerpts, announced the 2025 Cup on 2025-11-13 with a deadline of 2025-12-05, so a 2027 call is likely in November 2027 and open for about three weeks. The page says the Cup may be reinvented, so the next call may differ. Rules in 2026: 'Must be your own work', non-commercial ('things created without compensation'); the 2026 form asked the entrant to confirm being the creator of the piece, which sits uneasily with machine-made authorship. Questions to sup@pudding.cool, as the page gives it.",
+      "checked": "2026-12-01",
+      "recheck": "2027-11-01",
+      "read_by": "direct request to the live channel page and to the entry form, 2026-12-01"
     },
     {
       "name": "xCoAx 2027 (Computation, Communication, Aesthetics & X)",
@@ -667,6 +669,25 @@
       "checked": "2026-11-24",
       "recheck": "2027-06-15",
       "read_by": "page extraction service (feed of 2026-11-18 and the residency call); tried again from unread"
+    },
+    {
+      "name": "US Nuclear Regulatory Commission (Event Notification Reports; Open Government dataset feedback)",
+      "kind": "source",
+      "standing": "open",
+      "home": "https://www.nrc.gov/",
+      "channel_type": "form",
+      "channel": "https://www.nrc.gov/public-involve/open/contactus/contact-form (Online Comment Form for the NRC Approach to Open Government; its 'Type of Input' list includes 'Dataset Success Stories' and 'Feedback on the quality of the NRC's published datasets'); the data page also names the NRC Open Data Point of Contact, DataGovernance.Resource@nrc.gov, for feedback and questions on NRC data",
+      "channel_page": "https://www.nrc.gov/data",
+      "takes": "The data page lists the 'Reactor Event Notification Report' among 'NRC's High-Value Datasets' and says: 'The public is encouraged to use our customer feedback process, Online Comment/Feedback Form to share related \"success stories\", recommend data for release, or provide other information to help us assess the impact of our datasets.' It adds: 'Members of the public are encouraged to provide feedback, recommend datasets for publication, suggest improvements to NRC data resources, or ask questions by contacting the NRC Open Data Point of Contact'.",
+      "machine_made": "nothing stated",
+      "deadline": null,
+      "cost": "none",
+      "language": "en",
+      "fits": "the cycle-020 works built on the Event Notification Reports (Who Holds the Doubt, Field; Cannot Be Ruled Out, Atelier; NOT REQUIRED, Studio; all 2026-11-29): a 'Dataset Success Stories' note, or 'Feedback on the quality of the NRC's published datasets' if a work found a fault in the reports",
+      "caveat": "An Open Government comment form, not a showcase, and no reply is promised; the form page was last reviewed 2025-07-15 and still offers 'Open Government Plan 2014-2015 Comments'. The form says 'If you need to report a safety concern, please do not use this page.' The pages read name no route for correcting an individual event report, only feedback on the published datasets. The data page lists the past-month raw file as the high-value dataset. The Event Notification Reports page itself (now https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports, updated 2026-09-16) names no channel. The data page also lists named staff addresses; they are not recorded here.",
+      "checked": "2026-12-01",
+      "recheck": "2027-03-01",
+      "read_by": "direct request to the live pages (nrc.gov/data, the feedback form, the Digital Government page and the Event Notification Reports page), 2026-12-01"
     }
   ],
   "unread": [
@@ -680,7 +701,7 @@
     },
     {
       "name": "ICAD",
-      "reason": "Home page shows ICAD 2027 in Athens but no call or deadlines; tried again 2026-11-19, icad.org/conferences still says of ICAD 2027 in Athens only that more information will come"
+      "reason": "Home page shows ICAD 2027 in Athens but no call or deadlines; tried again 2026-11-19, icad.org/conferences still says of ICAD 2027 in Athens only that more information will come; tried again 2026-12-01: icad.org/conferences still says 'The 32nd ICAD 2027 Conference will take place in Athens, Greece. More information will come…' and the home page names no call or deadline; icad2027.icad.org did not answer (the request failed at the proxy, 502)"
     },
     {
       "name": "ISEA",
@@ -696,7 +717,7 @@
     },
     {
       "name": "CYNETART",
-      "reason": "Redirects to a 2022 page; not read"
+      "reason": "Redirects to a 2022 page; not read; tried again 2026-12-01: cynetart.org now redirects to its gallery page, which names autumn 2022 ('Herbst 2022') as the latest edition and a 'CFP 2018' as the last call; the newest item on its news page is of 2019-10-30; no open call and no submission channel"
     },
     {
       "name": "NODE Forum, Deutschlandfunk Kultur Klangkunst, SWR, Resonance FM, Sound of the Year Awards, Japan Media Arts Festival",
@@ -716,7 +737,7 @@
     },
     {
       "name": "Data Is Plural",
-      "reason": "Landing page opened; no dataset-suggestion channel or address stated, only a Contact link to the author's personal site."
+      "reason": "Landing page opened; no dataset-suggestion channel or address stated, only a Contact link to the author's personal site.; tried again 2026-12-01: the landing page lists 400 editions from 2015-10-21 to 2025-08-27 and none since; its Contact link still leads to the author's personal site, and the page of the latest edition names no suggestion channel"
     },
     {
       "name": "Visual Capitalist creator programme",
