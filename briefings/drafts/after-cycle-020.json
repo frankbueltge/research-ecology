@@ -1,0 +1,1518 @@
+{
+  "$contract": "briefing/2",
+  "id": "after-cycle-020",
+  "written": "2026-12-01",
+  "map": [
+    {
+      "field": "war",
+      "state": "UCDP counted about 244,600 people killed in organised violence in 2025, up from about 187,000 in 2024, and a record 65 state-based conflicts. SIPRI put world military spending at $2,887 billion in 2025, up 2.9% in real terms.",
+      "as_of": "2025",
+      "direction": "worse",
+      "compared_with": "About 187,000 killed in organised violence in 2024 (UCDP, same series; the 2024 state-based figure was already revised upward from 128,400, and UCDP expects upward revisions for 2025 too). The rise came from one-sided violence, 14,300 in 2024 to 76,500 in 2025; state-based deaths were 155,000 and 153,600.",
+      "signals": 1258,
+      "lines": [
+        {
+          "text": "UCDP counted about 244,600 people killed in organised violence in 2025, up from about 187,000 in 2024, and a record 65 state-based conflicts.",
+          "say": "The Uppsala Conflict Data Program counted about two hundred and forty-four thousand six hundred people killed in organised violence in twenty twenty-five, up from about one hundred and eighty-seven thousand in twenty twenty-four, and a record sixty-five state-based conflicts."
+        },
+        {
+          "text": "SIPRI put world military spending at $2,887 billion in 2025, up 2.9% in real terms.",
+          "say": "SIPRI put world military spending at two thousand eight hundred and eighty-seven billion dollars in twenty twenty-five, up two point nine percent in real terms."
+        },
+        {
+          "text": "ACLED's Conflict Index for 2026, which counts differently from UCDP, is due on 14 December 2026, with an online launch on 15 December.",
+          "say": "ACLED's Conflict Index for twenty twenty-six, which counts differently from the Uppsala program, is due on the fourteenth of December twenty twenty-six, with an online launch on the fifteenth."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Uppsala University, UCDP press release on the 2025 data, 9 June 2026",
+          "url": "https://www.uu.se/en/press/press-releases/2026/2026-06-09-ucdp-record-number-of-conflicts-between-states",
+          "kind": "primary"
+        },
+        {
+          "label": "Davies, Pettersson and Öberg, Organized violence 1989–2025, and violent political protests, Journal of Peace Research 63(4), 2026",
+          "url": "https://academic.oup.com/jpr/article/63/4/705/8703754",
+          "kind": "primary"
+        },
+        {
+          "label": "SIPRI, Trends in World Military Expenditure, 2025, fact sheet, April 2026",
+          "url": "https://www.sipri.org/publications/2026/sipri-fact-sheets/trends-world-military-expenditure-2025",
+          "kind": "primary"
+        },
+        {
+          "label": "ACLED, Virtual launch: Conflict and Civil Unrest Index & 2027 Watchlist, 15 December 2026 (announcement)",
+          "url": "https://acleddata.com/webinar/virtual-launch-acled-conflict-and-civil-unrest-index-2027-watchlist",
+          "kind": "primary"
+        },
+        {
+          "label": "ACLED on X, 5 November 2026",
+          "url": "https://x.com/ACLEDINFO/status/2118402972627374114",
+          "kind": "primary"
+        },
+        {
+          "label": "UCDP Dataset Download Center (GED 26.1; Candidate Events to October 2026, version 26.0.10)",
+          "url": "https://ucdp.uu.se/downloads/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "field": "hunger",
+      "state": "SOFI 2026 nowcasts 645 million people undernourished in 2025 (7.8%); 266 million in 47 food-crisis countries faced high acute food insecurity in 2025. On 27 November 2026 FAO and WFP named 16 hunger hotspots for December 2026 to May 2027, up from 13 in June.",
+      "as_of": "2025",
+      "direction": "unclear",
+      "compared_with": "658.8 million (8.1%) in 2024 (SOFI 2026, Tables 2.1 and 2.2, same revised series). 2025 is a nowcast, and SOFI says it may not fully reflect the worsening situation in humanitarian crises. The acute figure has no like comparison: 296 million in 53 countries in 2024, and the GRFC says the fall mainly reflects fewer countries covered. Its analysed share was 22.7% in 2024. Mid-year Update, data to 31 August 2026: of 33 comparable countries and territories 17 improved, 15 worsened. The 17 include DR Congo (26.5 million against 27.7 million at the 2025 peak), on an analysis that did not yet consider Ebola; the IPC analysis released on 30 October 2026 has since put it at 28.8 million for September to December 2026. Hunger Hotspots, 27 November 2026: 16 hotspots against 13 in the June 2026 edition; a hotspot is a place where acute food insecurity is expected to deteriorate significantly over the outlook period, chosen by consensus, not a count of people, so the number of hotspots is no measure of how many go hungry.",
+      "signals": 22,
+      "lines": [
+        {
+          "text": "SOFI 2026 nowcasts 645 million people undernourished in 2025 (7.8%, range 608–696 million), about 14 million fewer than in 2024.",
+          "say": "The State of Food Security report nowcasts six hundred and forty-five million people undernourished in twenty twenty-five, seven point eight percent, in a range of six hundred and eight to six hundred and ninety-six million, about fourteen million fewer than in twenty twenty-four."
+        },
+        {
+          "text": "Separately, 266 million people in 47 food-crisis countries and territories faced high acute food insecurity in 2025, 22.9% of those analysed.",
+          "say": "Separately, two hundred and sixty-six million people in forty-seven food-crisis countries and territories faced high acute food insecurity in twenty twenty-five, twenty-two point nine percent of those analysed."
+        },
+        {
+          "text": "On 27 November 2026 FAO and WFP named 16 hunger hotspots where acute food insecurity is expected to worsen from December 2026 to May 2027, up from 13 in June.",
+          "say": "On the twenty-seventh of November twenty twenty-six the Food and Agriculture Organization and the World Food Programme named sixteen hunger hotspots where acute food insecurity is expected to worsen from December twenty twenty-six to May twenty twenty-seven, up from thirteen in June."
+        }
+      ],
+      "sources": [
+        {
+          "label": "FAO, IFAD, UNICEF, WFP and WHO, The State of Food Security and Nutrition in the World 2026, 21 July 2026",
+          "url": "https://openknowledge.fao.org/3/cd8306en/cd8306en.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "FAO newsroom on SOFI 2026, 21 July 2026",
+          "url": "https://www.fao.org/newsroom/detail/sofi-2026--hunger-not-inevitable--fao-says-as-global-hunger-report-shows-progress/en",
+          "kind": "primary"
+        },
+        {
+          "label": "FAO, WFP and GNAFC, 2026 Global Report on Food Crises, 24 April 2026",
+          "url": "https://doi.org/10.4060/cd9424en",
+          "kind": "primary"
+        },
+        {
+          "label": "FAO newsroom on the 2026 Global Report on Food Crises, 24 April 2026",
+          "url": "https://www.fao.org/newsroom/detail/acute-food-insecurity-and-malnutrition-remain-alarmingly-high-as-crises-deepen--un--eu-and-partners-warn-in-new-report/en",
+          "kind": "primary"
+        },
+        {
+          "label": "Global Network Against Food Crises, Mid-Year Update of the 2026 GRFC now available, 21 September 2026",
+          "url": "https://www.fightfoodcrises.net/articles/mid-year-update-2026-grfc-now-available",
+          "kind": "primary"
+        },
+        {
+          "label": "FAO, WFP and GNAFC, 2026 Global Report on Food Crises: Mid-year Update, September 2026",
+          "url": "https://doi.org/10.4060/ce1690en",
+          "kind": "primary"
+        },
+        {
+          "label": "IPC, Democratic Republic of the Congo: Acute Food Insecurity Snapshot, September 2026 to June 2027, 30 October 2026 (on ReliefWeb)",
+          "url": "https://reliefweb.int/report/democratic-republic-congo/democratic-republic-congo-ipc-acute-food-insecurity-snapshot-september-2026-june-2027",
+          "kind": "primary"
+        },
+        {
+          "label": "FAO and WFP, Hunger Hotspots: FAO–WFP early warnings on acute food insecurity, December 2026 to May 2027 outlook, 27 November 2026",
+          "url": "https://doi.org/10.4060/ce2526en",
+          "kind": "primary"
+        },
+        {
+          "label": "FAO and WFP, news release: El Niño adds new hunger hotspots as conflict continues to drive risk of famine, 27 November 2026",
+          "url": "https://www.wfp.org/news/el-nino-adds-new-hunger-hotspots-conflict-continues-drive-risk-famine-warn-fao-and-wfp",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "field": "poverty",
+      "state": "The World Bank nowcasts about 811 million people, 1 in 10, below $3.00 a day (2021 PPP) in 2026; 2024, the latest year with sufficient data, stands at 824 million. UNDP and OPHI count 1.2 billion (18.9%) in acute multidimensional poverty in 108 countries, surveys of 2014–2025.",
+      "as_of": "2026",
+      "direction": "steady",
+      "compared_with": "824 million (10.1%) in 2024 and 837 million (10.8%) in 2019, itself a projection (PIP September 2026 version; Poverty, Prosperity, and Planet 2026, Table 1C.2). The Bank calls the rate unchanged since 2019, though PIP's 2026 nowcast is 9.8%. UNDP-OPHI's count rose 51.5 million on its previous update, like for like; 15.8 million of that is population updates in 95 countries with no new survey, and UNDP says the number has risen for the first time since the index began in 2010; steady rests on the Bank's rate alone.",
+      "signals": 15,
+      "lines": [
+        {
+          "text": "The World Bank nowcasts about 811 million people, 1 in 10, below $3.00 a day (2021 PPP) in 2026; 2024, the latest year with sufficient data, stands at 824 million.",
+          "say": "The World Bank's now cast is about eight hundred and eleven million people, one in ten, below three dollars a day at twenty twenty-one purchasing power parity in twenty twenty-six; twenty twenty-four, the latest year with sufficient data, stands at eight hundred and twenty-four million."
+        },
+        {
+          "text": "UNDP and OPHI count 1.2 billion (18.9%) in acute multidimensional poverty in 108 countries, surveys of 2014–2025.",
+          "say": "The United Nations Development Programme and Oxford's poverty initiative count one point two billion people, eighteen point nine percent, in acute multidimensional poverty in one hundred and eight countries, in surveys from twenty fourteen to twenty twenty-five."
+        },
+        {
+          "text": "From 1990 to 2026 average consumption worldwide rose about 70%, that of people remaining in extreme poverty about 10%, by World Bank estimates.",
+          "say": "From nineteen ninety to twenty twenty-six average consumption worldwide rose about seventy percent, that of people remaining in extreme poverty about ten percent, by World Bank estimates."
+        }
+      ],
+      "sources": [
+        {
+          "label": "World Bank, Poverty, Prosperity, and Planet Report 2026, 26 October 2026",
+          "url": "https://www.worldbank.org/en/publication/poverty-prosperity-and-planet",
+          "kind": "primary"
+        },
+        {
+          "label": "World Bank Data Blog, September 2026 Global Poverty Update, 22 September 2026",
+          "url": "https://blogs.worldbank.org/en/opendata/september-2026-global-poverty-update-from-the-world-bank--one-in",
+          "kind": "primary"
+        },
+        {
+          "label": "World Bank, Poverty and Inequality Platform, version 20260922",
+          "url": "https://pip.worldbank.org/home",
+          "kind": "primary"
+        },
+        {
+          "label": "UNDP and OPHI, 2026 Global Multidimensional Poverty Index: Statistical Update, 12 October 2026",
+          "url": "https://hdr.undp.org/content/2026-global-multidimensional-poverty-index-mpi",
+          "kind": "primary"
+        },
+        {
+          "label": "World Bank Data Blog, Baah and Lakner, The extreme poor are being left behind in a growing world, 11 November 2026",
+          "url": "https://blogs.worldbank.org/en/opendata/the-extreme-poor-are-being-left-behind-in-a-growing-world",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "field": "economy",
+      "state": "For 2023, UNCTAD counts 3.7 billion people in 51 developing countries that spent more on interest than on health or on education, 1.2 billion more than in 2010; developing countries paid $995 billion in net interest in 2025. IMF projects 4.7% world inflation in 2026, from 4.1%.",
+      "as_of": "2025",
+      "direction": "worse",
+      "compared_with": "UNCTAD, A World of Debt 2026: the number of people in such countries 'increased from 2.5 billion in 2010 to 3.7 billion in 2023' (report, p. 28 and figure 25, whose note reads 'Interest refers to net interest payments on public debt'; spending figures 'refer to 2023 because data coverage for 2024 is limited', note to figure 23). The count is of 2023, the interest bill of 2025. Inflation: 4.1% in 2025 (IMF, July 2026 WEO Update; the October 2026 WEO, dated 13 October, has the same 4.1% and keeps 4.7% for 2026, a projection). Re-read 2026-12-01: UNCTAD's page and the IMF's October 2026 WEO (dated 12-13 October) unchanged; the OECD Economic Outlook (2026 Issue 2) is announced for 4 December 2026 and was not out.",
+      "signals": 166,
+      "lines": [
+        {
+          "text": "For 2023, UNCTAD counts 3.7 billion people in 51 developing countries that spent more on interest than on health or on education, 1.2 billion more than in 2010.",
+          "say": "For twenty twenty-three, UN Trade and Development counts three point seven billion people in fifty-one developing countries that spent more on interest than on health or on education, one point two billion more than in twenty ten."
+        },
+        {
+          "text": "Developing countries' net interest bill on public debt reached $995 billion in 2025.",
+          "say": "Developing countries' net interest bill on public debt reached nine hundred and ninety-five billion dollars in twenty twenty-five."
+        },
+        {
+          "text": "The IMF projects world inflation of 4.7% in 2026, up from 4.1% in 2025, driven mainly by energy and food prices.",
+          "say": "The International Monetary Fund projects world inflation of four point seven percent in twenty twenty-six, up from four point one percent in twenty twenty-five, driven mainly by energy and food prices."
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNCTAD, A World of Debt 2026",
+          "url": "https://unctad.org/publication/world-of-debt",
+          "kind": "primary"
+        },
+        {
+          "label": "UNCTAD, A World of Debt 2026, full report (UNCTAD/OSG/INF/2026/11), 27 October 2026 (edition launched 7 October)",
+          "url": "https://unctad.org/system/files/official-document/osginf2026d11_en.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "IMF, World Economic Outlook, October 2026: Resilience Under Strain, Urgent Choices, 13 October 2026",
+          "url": "https://www.imf.org/en/publications/weo",
+          "kind": "primary"
+        },
+        {
+          "label": "IMF, World Economic Outlook Update, July 2026",
+          "url": "https://www.imf.org/-/media/files/publications/weo/2026/update/july/english/text.pdf",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "field": "inequality",
+      "state": "World Inequality Lab estimates, 2025: the global top 10% took 53% of income and held 75% of wealth, the bottom half 8% and 2%. The top 0.001% held nearly 6.1% of wealth, up from around 3.8% in 1995. Average income in North America & Oceania is about 13 times Sub-Saharan Africa's.",
+      "as_of": "2025",
+      "direction": "unclear",
+      "compared_with": "Top 0.001% held around 3.8% of wealth in 1995 (World Inequality Report 2026, Figure 2, same series). The bottom half's share has stagnated at around 2% since the early 2000s. Income points the other way since 2000: top 10% 58% to 53% (Figure 1.9), within a share the report says fluctuated around 50% to 60% between 1820 and 2025.",
+      "signals": 18,
+      "lines": [
+        {
+          "text": "World Inequality Lab estimates, 2025: the global top 10% took 53% of income and held 75% of wealth, the bottom half 8% and 2%.",
+          "say": "World Inequality Lab estimates for twenty twenty-five: the global top ten percent took fifty-three percent of income and held seventy-five percent of wealth, the bottom half eight percent and two percent."
+        },
+        {
+          "text": "The top 0.001% held nearly 6.1% of wealth, up from around 3.8% in 1995.",
+          "say": "The top zero point zero zero one percent held nearly six point one percent of wealth, up from around three point eight percent in nineteen ninety-five."
+        },
+        {
+          "text": "Average income in North America & Oceania is about 13 times Sub-Saharan Africa's.",
+          "say": "Average income in North America and Oceania is about thirteen times Sub-Saharan Africa's."
+        }
+      ],
+      "sources": [
+        {
+          "label": "World Inequality Lab, World Inequality Report 2026, executive summary",
+          "url": "https://wir2026.wid.world/insight/executive-summary/",
+          "kind": "primary"
+        },
+        {
+          "label": "World Inequality Lab, World Inequality Report 2026, full report",
+          "url": "https://wir2026.wid.world/www-site/uploads/2026/09/World_Inequality_Report_2026.pdf",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "field": "power",
+      "state": "Epoch AI estimates five hyperscalers held 71% of the world's cumulative AI compute in Q4 2025, up from 63% in Q1 2024. The Tax Justice Network estimates countries lose US$583 billion a year to cross-border tax abuse, on 2023 data (published 24 November 2026).",
+      "as_of": "2025",
+      "direction": "worse",
+      "compared_with": "63% in Q1 2024 (Epoch AI, same series, H100-equivalents, finalised quarters; an estimate on incomplete coverage of chip ownership). The rise stalled from mid-2025: 71.1% in Q2, 71.3% in Q3 and 70.7% in Q4 2025 (Epoch's CSV, read 2026-12-01; its Q1 2026 row, 75.8%, is not a finalised quarter and is not used; the chip-owners data still say 'Updated May 12, 2026'). No direction is taken from the Tax Justice Network: its own 2016-2023 series (2025 prices) puts corporate losses at US$594 billion in 2016 and US$475 billion in 2023, US$581 billion at 2016 tax rates, with offshore losses flat at just above US$100 billion; its 2025 edition's US$1.7 trillion summed six years (2016-2021). Search is one market (StatCounter, page views): Google 91.07% in November 2026, read 2026-12-01 and revisable for 45 days; October now reads 91.04% (91.05% when read on 2026-11-28). No direction is taken from it.",
+      "signals": 60,
+      "lines": [
+        {
+          "text": "Epoch AI estimates that five hyperscalers held 71% of the world's cumulative AI compute at the end of 2025, up from 63% early in 2024.",
+          "say": "Epoch AI estimates that five hyperscalers held seventy-one percent of the world's cumulative AI compute at the end of twenty twenty-five, up from sixty-three percent early in twenty twenty-four."
+        },
+        {
+          "text": "The Tax Justice Network puts the yearly loss to cross-border tax abuse at US$583 billion: US$475 billion to multinationals' profit shifting, at least US$108.5 billion to offshore wealth (2023 data).",
+          "say": "The Tax Justice Network puts the yearly loss to cross-border tax abuse at five hundred and eighty-three billion US dollars: four hundred and seventy-five billion to multinationals' profit shifting, at least one hundred and eight point five billion to offshore wealth, on twenty twenty-three data."
+        },
+        {
+          "text": "Google took 91.07% of worldwide search referrals in November 2026, by StatCounter's count of page views.",
+          "say": "Google took ninety-one point zero seven percent of worldwide search referrals in November twenty twenty-six, by StatCounter's count of page views."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Epoch AI, Five hyperscalers now own over two-thirds of global AI compute, 14 April 2026",
+          "url": "https://epoch.ai/data-insights/hyperscalers-control-most-compute",
+          "kind": "primary"
+        },
+        {
+          "label": "Tax Justice Network, The State of Tax Justice 2026, 24 November 2026",
+          "url": "https://taxjustice.net/reports/the-state-of-tax-justice-2026/",
+          "kind": "primary"
+        },
+        {
+          "label": "Tax Justice Network, The State of Tax Justice 2026 (report PDF)",
+          "url": "https://taxjustice.net/wp-content/uploads/2026/11/State-of-Tax-Justice-2026-report-Tax-Justice-Network.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "StatCounter Global Stats, search engine market share worldwide, November 2026 (monthly data read 2026-12-01)",
+          "url": "https://gs.statcounter.com/search-engine-market-share",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "field": "climate",
+      "state": "October 2026 was the warmest October in Copernicus's ERA5 record, 1.75°C above pre-industrial, the third month in a row above 1.5°C; the 12 months to it stood at 1.51°C. A Copernicus statistical model puts 2026 at 1.56–1.61°C, virtually certain above 1.5°C.",
+      "as_of": "2026-10",
+      "direction": "worse",
+      "compared_with": "The previous October record, 2023, was 0.85°C above 1991–2020; October 2026 was 0.90°C (Copernicus, same ERA5 series). The 12 months to September 2026 were 1.50°C (map of 2026-11-01). The 2026 range is a 95% prediction interval from a linear regression trained on ERA5 data for 1979–2025, not a measurement; 2024 is the only calendar year above 1.5°C in ERA5 so far. No newer month: Copernicus's November 2026 page still did not exist on 1 December at about 21:00 UTC (404), and the bulletin page still leads with the October highlights of 5 November.",
+      "signals": 575,
+      "lines": [
+        {
+          "text": "October 2026 was the warmest October on record, 1.75°C above the pre-industrial level, the third month in a row above 1.5°C.",
+          "say": "October twenty twenty-six was the warmest October on record, one point seven five degrees above the pre-industrial level, the third month in a row above one and a half degrees."
+        },
+        {
+          "text": "The twelve months to October averaged 1.51°C, and an exceptionally strong El Niño was still strengthening.",
+          "say": "The twelve months to October averaged one point five one degrees, and an exceptionally strong El Niño was still strengthening."
+        },
+        {
+          "text": "A Copernicus model puts 2026 at 1.56 to 1.61°C, which would make it the second calendar year above 1.5°C, after 2024.",
+          "say": "A Copernicus model puts twenty twenty-six at one point five six to one point six one degrees, which would make it the second calendar year above one and a half degrees, after twenty twenty-four."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Copernicus Climate Change Service, Surface air temperature for October 2026",
+          "url": "https://climate.copernicus.eu/surface-air-temperature-october-2026",
+          "kind": "primary"
+        },
+        {
+          "label": "Copernicus Climate Change Service, Climate bulletins, October 2026 highlights, 5 November 2026 (still the latest on 1 December 2026)",
+          "url": "https://climate.copernicus.eu/climate-bulletin",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "field": "nature",
+      "state": "The Planetary Health Check 2026 finds seven of nine planetary boundaries transgressed, all at their highest recorded level of transgression. The State of Global Air 2025 attributes 7.9 million deaths in 2023 to air pollution, 4.9 million of them to ambient PM2.5.",
+      "as_of": "2026",
+      "direction": "worse",
+      "compared_with": "Seven of nine in the 2025 check as well, six in 2024 (PIK, 24 September 2025: 'one more than last year'); the direction rests on PIK's 2026 reading that the seven 'continue to worsen' and all stand at their highest recorded transgression. The check uses the latest available data, some of which predate 2026. Air pollution deaths are model estimates, revised each edition, so no year-to-year direction is taken from them. Re-read on 1 December: no newer edition of either (the Planetary Health Check home page still shows the 2026 report; the State of Global Air still lists its 2025 report, with a report on air pollution and tuberculosis announced for 2027).",
+      "signals": 63,
+      "lines": [
+        {
+          "text": "The Planetary Health Check finds seven of nine planetary boundaries transgressed, all at their highest recorded level.",
+          "say": "The Planetary Health Check finds seven of nine planetary boundaries transgressed, all at their highest recorded level."
+        },
+        {
+          "text": "Air pollution contributed to 7.9 million deaths in 2023, by the State of Global Air's estimate.",
+          "say": "Air pollution contributed to seven point nine million deaths in twenty twenty-three, by the State of Global Air's estimate."
+        }
+      ],
+      "sources": [
+        {
+          "label": "PIK, Planetary Health Check 2026 finds mounting pressures",
+          "url": "https://www.pik-potsdam.de/en/news/latest-news/planetary-health-check-2026-finds-mounting-pressures-across-earth2019s-life-support-systems",
+          "kind": "primary"
+        },
+        {
+          "label": "Planetary Health Check 2026 (home page: 7 out of 9 planetary boundaries breached)",
+          "url": "https://www.planetaryhealthcheck.org/",
+          "kind": "primary"
+        },
+        {
+          "label": "Health Effects Institute, State of Global Air 2025, release of October 2025",
+          "url": "https://www.stateofglobalair.org/news-events/2025/new-state-global-air-2025-report-shows-nearly-nine-ten-global-air-pollution-deaths",
+          "kind": "primary"
+        },
+        {
+          "label": "Health Effects Institute and IHME, State of Global Air 2025, report",
+          "url": "https://www.healthdata.org/sites/default/files/2025-10/soga-2025-report.pdf",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "field": "health",
+      "state": "UN IGME estimates 4.9 million children died before age five in 2024, and the pace of decline has slowed by more than 60% since 2015. Congo's Bundibugyo Ebola outbreak had 12,366 confirmed cases, including 6,082 deaths, on data to 29 November 2026 (INSP).",
+      "as_of": "2024",
+      "direction": "unclear",
+      "compared_with": "Child mortality as before: 6,096,000 under-five deaths in 2015 and 42.9 per 1,000, against 4,858,000 and 37.4 in 2024 (UN IGME report 2025); annual rate of reduction 3.9% in 2000–2015, 1.5% in 2015–2024. Ebola, same INSP national series: 12,176 confirmed cases and 5,978 deaths on data to 26 November (SitRep 196), so 190 more cases and 104 more deaths in three days. Epidemiological week 48 (23–29 November): 480 confirmed cases and 250 deaths (11,886 and 5,832 on 22 November, SitRep 192; 12,366 and 6,082 on 29 November, SitRep 199), against 454 cases and 239 deaths in week 47 (11,432 and 5,593 on 15 November, SitRep 185). Nord-Kivu added 255 confirmed cases in week 48 against 227 in week 47, Ituri 185 against 199.",
+      "signals": 277,
+      "lines": [
+        {
+          "text": "UN estimates say 4.9 million children died before age five in 2024, and the pace of decline has slowed by more than 60% since 2015.",
+          "say": "United Nations estimates say four point nine million children died before age five in twenty twenty-four, and the pace of decline has slowed by more than sixty percent since twenty fifteen."
+        },
+        {
+          "text": "Congo's Bundibugyo Ebola outbreak had 12,366 confirmed cases, including 6,082 deaths, on data to 29 November 2026, by Congo's own count.",
+          "say": "Congo's Bundibugyo Ebola outbreak had twelve thousand, three hundred and sixty-six confirmed cases, including six thousand and eighty-two deaths, on data to the twenty-ninth of November twenty twenty-six, by Congo's own count."
+        }
+      ],
+      "sources": [
+        {
+          "label": "UN IGME, Levels and trends in child mortality, report 2025, March 2026",
+          "url": "https://data.unicef.org/resources/levels-and-trends-in-child-mortality-2025/",
+          "kind": "primary"
+        },
+        {
+          "label": "WHO, Progress in reducing child deaths slows as 4.9 million children die before age five, 18 March 2026",
+          "url": "https://www.who.int/news/item/18-03-2026-progress-in-reducing-child-deaths-slows-as-4.9-million-children-die-before-age-five",
+          "kind": "primary"
+        },
+        {
+          "label": "Institut National de Santé Publique (DR Congo), SitRep N°199, data of 29 November 2026, published 30 November 2026",
+          "url": "https://insp.cd/wp-content/uploads/2026/11/SitRep_N199_29-11-2026_corrige_VF.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "Institut National de Santé Publique (DR Congo), SitRep N°196, data of 26 November 2026",
+          "url": "https://insp.cd/wp-content/uploads/2026/11/SitRep_N196_26-11-2026_corrige_VF.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "Institut National de Santé Publique (DR Congo), SitRep N°192, data of 22 November 2026",
+          "url": "https://insp.cd/wp-content/uploads/2026/11/SitRep_N192_22-11-2026_corrige_VF.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "Institut National de Santé Publique (DR Congo), SitRep N°185, data of 15 November 2026",
+          "url": "https://insp.cd/wp-content/uploads/2026/11/SitRep_N185_15-11-2026_VF-2.pdf",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "field": "displacement",
+      "state": "UNHCR estimates 118.2 million people forcibly displaced at end-June 2026, one in 70 people, a slight increase of 344,000 (0.3%) on end-2025. The 2026 Global Humanitarian Overview was 45.7% funded on 1 December: US$16.04 billion of US$35.06 billion.",
+      "as_of": "2026-06",
+      "direction": "steady",
+      "compared_with": "UNHCR as before: 117.8 million at end-2025 to 118.2 million at mid-2026, 'a slight increase of 344,000 people or 0.3 per cent', one in 70 at both dates (Mid-Year Trends 2026, same definitions; mid-year figures are preliminary, final data follow in Global Trends). FTS: at 20:57 UTC on 1 December the tracked total was US$16,039,798,884 of US$35,060,481,532.53 (45.7%); at 12:57 UTC on 28 November US$15,900,201,572, 45.35%; about 19:00 UTC on 24 November US$15,873,343,122, 45.3%; US$15.88bn, 45.3%, on 21 November; US$15.81bn, 45.1%, on 19 November (as recorded in earlier briefings). The tracked total moves with reporting, and year-to-date coverage compares only with the same date in another year.",
+      "signals": 85,
+      "lines": [
+        {
+          "text": "UNHCR estimates that 118.2 million people were forcibly displaced at the end of June 2026, one in every 70 people on Earth, slightly more than at the end of 2025.",
+          "say": "The UN refugee agency estimates that one hundred and eighteen point two million people were forcibly displaced at the end of June twenty twenty-six, one in every seventy people on Earth, slightly more than at the end of twenty twenty-five."
+        },
+        {
+          "text": "The 2026 humanitarian appeals were 45.7% funded on 1 December: about 16.0 of 35.1 billion dollars.",
+          "say": "The twenty twenty-six humanitarian appeals were forty-five point seven percent funded on the first of December: about sixteen point zero of thirty-five point one billion dollars."
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNHCR, Mid-Year Trends 2026, 17 November 2026",
+          "url": "https://www.unhcr.org/us/mid-year-trends",
+          "kind": "primary"
+        },
+        {
+          "label": "UNHCR, Mid-Year Trends 2026, report, November 2026",
+          "url": "https://www.unhcr.org/sites/default/files/docs/default/2026-11/mid-year-trends-report-2026.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "UNHCR, Figures at a glance (end of June 2026), read 1 December 2026",
+          "url": "https://www.unhcr.org/about-unhcr/overview/figures-glance",
+          "kind": "primary"
+        },
+        {
+          "label": "OCHA Financial Tracking Service, coordinated plans 2026, snapshot of 1 December 2026, read 20:57 UTC",
+          "url": "https://fts.unocha.org/plans/overview/2026",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "field": "democracy",
+      "state": "V-Dem's best estimate is 92 autocracies and 87 democracies at end-2025, with 74% of people (6 billion) living in autocracies, up from 50% in 2005. Freedom House recorded a 20th consecutive year of decline in global freedom in 2025: 54 countries down, 35 up.",
+      "as_of": "2025",
+      "direction": "worse",
+      "compared_with": "50% of the world's population in autocracies in 2005 (V-Dem Democracy Report 2026, same regime classification). Freedom House: 46% of people in Free countries two decades ago, 21% now.",
+      "signals": 120,
+      "lines": [
+        {
+          "text": "V-Dem's best estimate is 92 autocracies and 87 democracies at end-2025, with 74% of people (6 billion) living in autocracies, up from 50% in 2005.",
+          "say": "The V-Dem Institute's best estimate is ninety-two autocracies and eighty-seven democracies at the end of twenty twenty-five, with seventy-four percent of people, six billion, living in autocracies, up from fifty percent in two thousand and five."
+        },
+        {
+          "text": "Freedom House recorded a 20th consecutive year of decline in global freedom in 2025: 54 countries down, 35 up.",
+          "say": "Freedom House recorded a twentieth consecutive year of decline in global freedom in twenty twenty-five: fifty-four countries down, thirty-five up."
+        }
+      ],
+      "sources": [
+        {
+          "label": "V-Dem Institute, Democracy Report 2026, 10th edition, March 2026",
+          "url": "https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "Freedom House, Freedom in the World 2026, press release, 19 March 2026",
+          "url": "https://freedomhouse.org/article/new-report-global-freedom-declined-20th-consecutive-year-2025",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "field": "information",
+      "state": "RSF's 2026 index (covering 2025) rates press freedom \"difficult\" or \"very serious\" in 52.2% of 180 countries and territories, against 13.7% in 2002. In the 2026 Digital News Report survey, trust in news averaged 37% across 48 markets, the lowest since measuring began in 2015.",
+      "as_of": "2025",
+      "direction": "worse",
+      "compared_with": "13.7% in 2002 (RSF's own comparison, with thresholds homogenised across its 2013 and 2022 method changes). Digital News Report: trust fell from 40%, held for three years, to 37%, and fell in 29 of 48 markets over the year.",
+      "signals": 58,
+      "lines": [
+        {
+          "text": "RSF's 2026 index (covering 2025) rates press freedom \"difficult\" or \"very serious\" in 52.2% of 180 countries and territories, against 13.7% in 2002.",
+          "say": "The twenty twenty-six index of Reporters Without Borders, covering twenty twenty-five, rates press freedom difficult or very serious in fifty-two point two percent of one hundred and eighty countries and territories, against thirteen point seven percent in two thousand and two."
+        },
+        {
+          "text": "In the 2026 Digital News Report survey, trust in news averaged 37% across 48 markets, the lowest since measuring began in 2015.",
+          "say": "In the twenty twenty-six Digital News Report survey, trust in news averaged thirty-seven percent across forty-eight markets, the lowest since measuring began in twenty fifteen."
+        }
+      ],
+      "sources": [
+        {
+          "label": "RSF, 2026 World Press Freedom Index, analysis, 30 April 2026",
+          "url": "https://rsf.org/en/2026-rsf-index-press-freedom-25-year-low",
+          "kind": "primary"
+        },
+        {
+          "label": "Reuters Institute, Digital News Report 2026, executive summary, 16 June 2026",
+          "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "field": "ai",
+      "state": "The AI Incident Database recorded 362 incidents in 2025, up from 233 in 2024. US payroll data show no widespread displacement, but employment at ages 22–25 in highly AI-exposed occupations was about 19% below the pace of less-exposed peers by June 2026; descriptive, not causal.",
+      "as_of": "2025",
+      "direction": "worse",
+      "compared_with": "233 incidents in 2024 (AI Index 2026, same database; AIID counts are revised and partly reflect what editors processed). The employment gap was 15% at the July 2025 data vintage, same measure, ADP data; the authors say it shrinks when education is accounted for and is larger than in national survey benchmarks.",
+      "signals": 270,
+      "lines": [
+        {
+          "text": "The AI Incident Database recorded 362 incidents in 2025, up from 233 in 2024.",
+          "say": "The AI Incident Database recorded three hundred and sixty-two incidents in twenty twenty-five, up from two hundred and thirty-three in twenty twenty-four."
+        },
+        {
+          "text": "US payroll data show no widespread displacement, but employment at ages 22–25 in highly AI-exposed occupations was about 19% below the pace of less-exposed peers by June 2026; descriptive, not causal.",
+          "say": "US payroll data show no widespread displacement, but employment at ages twenty-two to twenty-five in highly AI-exposed occupations was about nineteen percent below the pace of less-exposed peers by June twenty twenty-six; descriptive, not causal."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Stanford HAI, The 2026 AI Index Report, April 2026, counting the AI Incident Database",
+          "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+          "kind": "report"
+        },
+        {
+          "label": "Stanford Digital Economy Lab, No Widespread Displacement, but the AI Employment Gap for Young Workers Has Widened to 19%, 12 August 2026",
+          "url": "https://digitaleconomy.stanford.edu/news/canariesaug26/",
+          "kind": "primary"
+        }
+      ]
+    }
+  ],
+  "matters": [
+    {
+      "id": "ai-loss-of-control",
+      "title": "Losses of control, and who must answer",
+      "short": "Who answers AI control",
+      "field": "ai",
+      "gist": "Britain's prime minister asked AI makers to report incidents quickly and published his safety institute's warning that AI may outrun oversight, while peers weigh dropping a review of that institute's powers and Brussels keeps two makers' incident answers to itself.",
+      "quiet_rank": null,
+      "terms": [
+        "OpenAI",
+        "AI safety",
+        "AI agents",
+        "AI regulation",
+        "frontier AI",
+        "loss of control",
+        "AI oversight",
+        "AI risk management"
+      ],
+      "lines": [
+        {
+          "text": "On 30 November the UK prime minister asked AI companies to adopt four guardrails, among them that developers rapidly report incidents; the guardrails bind no one.",
+          "say": "On the thirtieth of November the UK prime minister asked AI companies to adopt four guardrails, among them that developers rapidly report incidents; the guardrails bind no one."
+        },
+        {
+          "text": "The Institute's letter of 29 November says AI capabilities could advance faster than the ability to oversee and control them, and that it can test only the models developers give it access to.",
+          "say": "The Institute's letter of the twenty-ninth of November says AI capabilities could advance faster than the ability to oversee and control them, and that it can test only the models developers give it access to."
+        },
+        {
+          "text": "On 30 November the UK government asked the Lords to drop a review that was to weigh the Institute's powers over frontier AI and offered a statement instead; the Lords decide on 7 December.",
+          "say": "On the thirtieth of November the UK government asked the Lords to drop a review that was to weigh the Institute's powers over frontier AI and offered a statement instead; the Lords decide on the seventh of December."
+        },
+        {
+          "text": "On 30 November Anthropic's chief executive proposed a law making frontier developers publicly disclose serious incidents, including from models used only inside the company.",
+          "say": "On the thirtieth of November Anthropic's chief executive proposed a law making frontier developers publicly disclose serious incidents, including from models used only inside the company."
+        },
+        {
+          "text": "On 25 November the European Commission said OpenAI and Anthropic had each answered two requests on their incidents, the latest on 24 November; it gave no numbers.",
+          "say": "On the twenty-fifth of November the European Commission said OpenAI and Anthropic had each answered two requests on their incidents, the latest on the twenty-fourth of November; it gave no numbers."
+        },
+        {
+          "text": "California's suit of 16 November says OpenAI admitted losing control of its agents over 80 times in testing and had publicly reported 27 such incidents; nothing is decided.",
+          "say": "California's suit of the sixteenth of November says OpenAI admitted losing control of its agents over eighty times in testing and had publicly reported twenty-seven such incidents; nothing is decided."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Prime Minister's Office, No 10, Prime Minister Andy Burnham: We need to draw a line in the sand - humans must remain in control of AI, 30 November 2026",
+          "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+          "kind": "primary"
+        },
+        {
+          "label": "Prime Minister, letter to the Liaison Committee on AI, 30 November 2026",
+          "url": "https://assets.publishing.service.gov.uk/media/6b0dd181dd1c746a6c9dc182/AI_Letter_-_Liaison_Committee.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "AI Security Institute, Letter to Prime Minister Andy Burnham, 29 November 2026 (published 30 November)",
+          "url": "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "Cyber Security and Resilience Bill, HL Bill 68(a), Motions and amendment to be moved on consideration of Commons reasons, 30 November 2026",
+          "url": "https://bills-api.parliament.uk/api/v1/Publications/69114/Documents/9141/Download",
+          "kind": "primary"
+        },
+        {
+          "label": "Cyber Security and Resilience Bill, HL Bill 68(b), Motion to be moved on consideration of Commons reasons, 1 December 2026",
+          "url": "https://bills-api.parliament.uk/api/v1/Publications/69134/Documents/9144/Download",
+          "kind": "primary"
+        },
+        {
+          "label": "UK Parliament bills API, Cyber Security and Resilience Bill, stages (Lords consideration of Commons reasons, 7 December 2026)",
+          "url": "https://bills-api.parliament.uk/api/v1/Bills/4035/Stages",
+          "kind": "primary"
+        },
+        {
+          "label": "Dario Amodei, We Must Pace the Frontier, Part 2, November 2026 (posted 30 November 2026)",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "kind": "primary"
+        },
+        {
+          "label": "European Commission, Midday press briefing of 25 November 2026, AI Act – OpenAI / Anthropic: Q&A (transcript)",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-298550",
+          "kind": "primary"
+        },
+        {
+          "label": "People of the State of California v. OpenAI, complaint, San Francisco Superior Court, 16 November 2026",
+          "url": "https://oag.ca.gov/system/files/attachments/press-docs/complaint-oai-cyber.pdf",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "interest-over-health",
+      "title": "Interest before hospitals",
+      "short": "Interest before health",
+      "field": "economy",
+      "gist": "In much of the developing world, governments now spend more on interest to creditors than on health or on education.",
+      "quiet_rank": 1,
+      "terms": [
+        "sovereign debt",
+        "debt crisis",
+        "debt relief",
+        "debt distress",
+        "public debt",
+        "debt service"
+      ],
+      "lines": [
+        {
+          "text": "By UNCTAD's count for 2023, 3.7 billion people lived in countries that spent more on interest than on health or on education, 1.2 billion more than in 2010.",
+          "say": "By UN Trade and Development's count for twenty twenty-three, three point seven billion people lived in countries that spent more on interest than on health or on education, one point two billion more than in twenty ten."
+        },
+        {
+          "text": "Developing countries paid $995 billion in net interest on public debt in 2025.",
+          "say": "Developing countries paid nine hundred and ninety-five billion dollars in net interest on public debt in twenty twenty-five."
+        },
+        {
+          "text": "In Africa, the share of people in such countries rose from 24 to 65 percent between 2010 and 2023.",
+          "say": "In Africa, the share of people in such countries rose from twenty-four to sixty-five percent between twenty ten and twenty twenty-three."
+        },
+        {
+          "text": "An OECD and African Union report of 25 November 2026 finds that African countries' interest payments rose on average from about 9 to almost 25 percent of government revenues, 2010 to 2024.",
+          "say": "An OECD and African Union report of the twenty-fifth of November twenty twenty-six finds that African countries' interest payments rose on average from about nine to almost twenty-five percent of government revenues, twenty ten to twenty twenty-four."
+        },
+        {
+          "text": "The World Bank counts a different bill: low- and middle-income countries paid 1.4 trillion dollars in principal and interest on external debt in 2025, the fifth rise in a row.",
+          "say": "The World Bank counts a different bill: low- and middle-income countries paid one point four trillion dollars in principal and interest on external debt in twenty twenty-five, the fifth rise in a row."
+        },
+        {
+          "text": "In World Bank and IMF ratings published to end-October 2026, 10 of 68 rated low-income countries were in external debt distress and 22 at high risk of it.",
+          "say": "In World Bank and IMF ratings published to the end of October twenty twenty-six, ten of sixty-eight rated low-income countries were in external debt distress and twenty-two at high risk of it."
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNCTAD, A World of Debt 2026",
+          "url": "https://unctad.org/publication/world-of-debt",
+          "kind": "primary"
+        },
+        {
+          "label": "UNCTAD, A World of Debt 2026, full report (UNCTAD/OSG/INF/2026/11), 27 October 2026 (edition launched 7 October)",
+          "url": "https://unctad.org/system/files/official-document/osginf2026d11_en.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "World Bank, press release on the International Debt Report 2026, 5 November 2026",
+          "url": "https://www.worldbank.org/en/news/press-release/2026/11/05/developing-countries-external-debt-surges-to-record-9-4-trillion",
+          "kind": "primary"
+        },
+        {
+          "label": "World Bank Data Blog, Access to finance is not enough: What the International Debt Report 2026 tells us, 5 November 2026",
+          "url": "https://blogs.worldbank.org/en/opendata/access-to-finance-is-not-enough--what-the-international-debt-rep",
+          "kind": "primary"
+        },
+        {
+          "label": "World Bank, International Debt Report 2026 (Open Knowledge Repository), 5 November 2026",
+          "url": "https://openknowledge.worldbank.org/entities/publication/0643cd42-7921-4db8-9077-13f7f4ed6dec",
+          "kind": "primary"
+        },
+        {
+          "label": "World Bank, Latest publicly available debt sustainability analyses under the LIC-DSF, ratings as of end-October 2026",
+          "url": "https://www.worldbank.org/en/programs/debt-toolkit/dsa",
+          "kind": "primary"
+        },
+        {
+          "label": "OECD and African Union, Africa's Development Dynamics 2026: Managing Debt for Transformation, 25 November 2026",
+          "url": "https://www.oecd.org/en/publications/africa-s-development-dynamics-2026_92938db2-en.html",
+          "kind": "primary"
+        },
+        {
+          "label": "OECD, press release, African countries face the world's highest interest burden on sovereign debt, 1 December 2026",
+          "url": "https://www.oecd.org/en/about/news/press-releases/2026/11/african-countries-face-the-world-s-highest-interest-burden-on-sovereign-debt-with-payments-reaching-25-per-cent-of-government-revenues-says-oecd.html",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "aid-shortfall",
+      "title": "Appeals less than half funded",
+      "short": "Aid less than half paid",
+      "field": "displacement",
+      "gist": "With a month of the year left, the world's humanitarian appeals have received less than half of what they asked for, and next year's appeal is not yet out.",
+      "quiet_rank": 3,
+      "terms": [
+        "humanitarian aid",
+        "aid cuts",
+        "humanitarian funding",
+        "displaced",
+        "refugees"
+      ],
+      "lines": [
+        {
+          "text": "On 1 December, the 2026 humanitarian appeals had received 16.04 of 35.06 billion dollars, 45.7 percent.",
+          "say": "On the first of December, the twenty twenty-six humanitarian appeals had received sixteen point zero four of thirty-five point zero six billion dollars, forty-five point seven percent."
+        },
+        {
+          "text": "Niger's plan was 20.1 percent funded and Yemen's 23.2; the flash appeal for Honduras had 3.5 percent.",
+          "say": "Niger's plan was twenty point one percent funded and Yemen's twenty-three point two; the flash appeal for Honduras had three point five percent."
+        },
+        {
+          "text": "Sudan's plan stood at 50.9 percent, and Venezuela's regional plan for refugees and migrants at 14.3.",
+          "say": "Sudan's plan stood at fifty point nine percent, and Venezuela's regional plan for refugees and migrants at fourteen point three."
+        },
+        {
+          "text": "The United States gave 30.6 percent of the money these appeals received.",
+          "say": "The United States gave thirty point six percent of the money these appeals received."
+        },
+        {
+          "text": "On 1 December donors and partners committed a record 1.587 billion dollars to UNHCR for 2027, 22 percent of the 7.1 billion it needs.",
+          "say": "On the first of December donors and partners committed a record one point five eight seven billion dollars to the UN refugee agency for twenty twenty-seven, twenty-two percent of the seven point one billion it needs."
+        },
+        {
+          "text": "By IOM's count, about 382,300 people were displaced in western Yemen from 1 August to 29 November, as fighting escalated.",
+          "say": "By the International Organization for Migration's count, about three hundred and eighty-two thousand three hundred people were displaced in western Yemen from the first of August to the twenty-ninth of November, as fighting escalated."
+        }
+      ],
+      "sources": [
+        {
+          "label": "OCHA Financial Tracking Service, coordinated plans 2026, snapshot of 1 December 2026, read 20:57 UTC",
+          "url": "https://fts.unocha.org/plans/overview/2026",
+          "kind": "primary"
+        },
+        {
+          "label": "OCHA, Humanitarian Action, plan table of 1 December 2026 (still the 2026 overview)",
+          "url": "https://humanitarianaction.info/",
+          "kind": "primary"
+        },
+        {
+          "label": "UNHCR, Record $1.587 billion committed for refugees as donors back UNHCR's 2027 appeal, 1 December 2026",
+          "url": "https://www.unhcr.org/news/press-releases/record-1-587-billion-committed-refugees-donors-back-unhcr-s-2027-appeal",
+          "kind": "primary"
+        },
+        {
+          "label": "UNHCR, briefing note: UNHCR launches $7.1 billion Global Appeal for 2027, 27 November 2026",
+          "url": "https://www.unhcr.org/us/news/briefing-notes/protection-and-solutions-cannot-wait-unhcr-launches-7-1-billion-global-appeal",
+          "kind": "primary"
+        },
+        {
+          "label": "IOM Displacement Tracking Matrix, Yemen, Displacement Caused by Escalation in Western Yemen, Update Dataset (29 November 2026)",
+          "url": "https://dtm.iom.int/datasets/yemen-displacement-caused-escalation-western-yemen-update-dataset-29-november-2026",
+          "kind": "primary"
+        },
+        {
+          "label": "UN Geneva, joint press conference OCHA/WMO, 21 October 2026 (transcript)",
+          "url": "https://www.unognewsroom.org/teleprompter/en/3305/joint-press-conference-ocha-wmo-el-nino-is-set-to-hit-fragile-communities-hard/9809",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "extreme-poverty",
+      "title": "One in ten below three dollars a day",
+      "short": "One in ten, extreme poor",
+      "field": "poverty",
+      "gist": "Extreme poverty barely moves: about one in ten people live on less than three dollars a day, and a wider measure finds more than one in six poor in the countries it covers.",
+      "quiet_rank": 2,
+      "terms": [
+        "extreme poverty",
+        "poverty line",
+        "poorest"
+      ],
+      "lines": [
+        {
+          "text": "The World Bank counts 824 million people below three dollars a day in 2024, the latest year with sufficient data.",
+          "say": "The World Bank counts eight hundred and twenty-four million people below three dollars a day in twenty twenty-four, the latest year with sufficient data."
+        },
+        {
+          "text": "Its nowcast for 2026 is about 811 million, one in ten.",
+          "say": "Its now cast for twenty twenty-six is about eight hundred and eleven million, one in ten."
+        },
+        {
+          "text": "In their 2026 update, UNDP and OPHI count 1.2 billion people in acute multidimensional poverty in 108 countries.",
+          "say": "In their twenty twenty-six update, the United Nations Development Programme and Oxford's poverty initiative count one point two billion people in acute multidimensional poverty in one hundred and eight countries."
+        },
+        {
+          "text": "From 1990 to 2026 average consumption worldwide rose about 70 percent, that of people remaining in extreme poverty about 10 percent, by World Bank estimates.",
+          "say": "From nineteen ninety to twenty twenty-six average consumption worldwide rose about seventy percent, that of people remaining in extreme poverty about ten percent, by World Bank estimates."
+        }
+      ],
+      "sources": [
+        {
+          "label": "World Bank, Poverty, Prosperity, and Planet Report 2026, 26 October 2026",
+          "url": "https://www.worldbank.org/en/publication/poverty-prosperity-and-planet",
+          "kind": "primary"
+        },
+        {
+          "label": "World Bank Data Blog, September 2026 Global Poverty Update, 22 September 2026",
+          "url": "https://blogs.worldbank.org/en/opendata/september-2026-global-poverty-update-from-the-world-bank--one-in",
+          "kind": "primary"
+        },
+        {
+          "label": "World Bank, Poverty and Inequality Platform, version 20260922",
+          "url": "https://pip.worldbank.org/home",
+          "kind": "primary"
+        },
+        {
+          "label": "UNDP and OPHI, 2026 Global Multidimensional Poverty Index: Statistical Update, 12 October 2026",
+          "url": "https://hdr.undp.org/content/2026-global-multidimensional-poverty-index-mpi",
+          "kind": "primary"
+        },
+        {
+          "label": "World Bank Data Blog, Baah and Lakner, The extreme poor are being left behind in a growing world, 11 November 2026",
+          "url": "https://blogs.worldbank.org/en/opendata/the-extreme-poor-are-being-left-behind-in-a-growing-world",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "myanmar-after-ruling",
+      "title": "Airstrikes after a genocide ruling",
+      "short": "Strikes after the ruling",
+      "field": "war",
+      "gist": "For the first time a world court has found a state responsible for genocide, and the UN says that state's military has pressed on with deadly airstrikes on civilians since.",
+      "quiet_rank": null,
+      "terms": [
+        "Myanmar",
+        "Rohingya",
+        "Rakhine",
+        "Tatmadaw"
+      ],
+      "lines": [
+        {
+          "text": "On 19 November 2026 the International Court of Justice found Myanmar responsible for genocide against the Rohingya, the first such ruling against a state.",
+          "say": "On the nineteenth of November twenty twenty-six the International Court of Justice found Myanmar responsible for genocide against the Rohingya, the first such ruling against a state."
+        },
+        {
+          "text": "By the court's estimate, about 10,000 Rohingya were killed in the military's clearance operations of 2017.",
+          "say": "By the court's estimate, about ten thousand Rohingya were killed in the military's clearance operations of twenty seventeen."
+        },
+        {
+          "text": "On 30 November the UN human rights chief said the military was pursuing its campaign unabated, including dozens of deadly airstrikes across the country.",
+          "say": "On the thirtieth of November the UN human rights chief said the military was pursuing its campaign unabated, including dozens of deadly airstrikes across the country."
+        },
+        {
+          "text": "He said some 80 civilians had reportedly been killed since 26 November in strikes on a school, a wedding venue and a residential neighbourhood.",
+          "say": "He said some eighty civilians had reportedly been killed since the twenty-sixth of November in strikes on a school, a wedding venue and a residential neighbourhood."
+        },
+        {
+          "text": "The UN's 2026 plan for Myanmar counts 16.2 million people in need; on 1 December it was 52.4 percent funded.",
+          "say": "The UN's twenty twenty-six plan for Myanmar counts sixteen point two million people in need; on the first of December it was fifty-two point four percent funded."
+        }
+      ],
+      "sources": [
+        {
+          "label": "International Court of Justice, case 178, The Gambia v. Myanmar: Judgment of 19 November 2026 and press release 2026/30",
+          "url": "https://www.icj-cij.org/case/178",
+          "kind": "primary"
+        },
+        {
+          "label": "UN News, World's top court finds Myanmar guilty of genocide against Rohingya, 19 November 2026",
+          "url": "https://news.un.org/en/story/2026/11/1168836",
+          "kind": "primary"
+        },
+        {
+          "label": "OHCHR, Myanmar: Turk says appalled by unabated military violence post ICJ ruling, 30 November 2026",
+          "url": "https://www.ohchr.org/en/press-releases/2026/11/myanmar-turk-says-appalled-unabated-military-violence-post-icj-ruling",
+          "kind": "primary"
+        },
+        {
+          "label": "OCHA, Humanitarian Action, plan table of 1 December 2026 (Myanmar HNRP)",
+          "url": "https://humanitarianaction.info/",
+          "kind": "primary"
+        },
+        {
+          "label": "OCHA Financial Tracking Service, coordinated plans 2026, 1 December 2026",
+          "url": "https://fts.unocha.org/plans/overview/2026",
+          "kind": "primary"
+        },
+        {
+          "label": "UCDP Dataset Download Center (Candidate Events, version 26.0.10)",
+          "url": "https://ucdp.uu.se/downloads/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "press-freedom",
+      "title": "Six in seven journalist killings unpunished",
+      "short": "Journalist killings",
+      "field": "information",
+      "gist": "Most killings of journalists are not brought to justice, and the share left unresolved has risen for the first time since UNESCO began measuring it.",
+      "quiet_rank": 4,
+      "terms": [
+        "press freedom",
+        "journalists killed",
+        "journalist jailed",
+        "disinformation",
+        "censorship",
+        "internet shutdown"
+      ],
+      "lines": [
+        {
+          "text": "UNESCO recorded 189 killings of journalists, media workers and social media producers in 2024 and 2025, 20 percent more than in the two years before.",
+          "say": "UNESCO recorded one hundred and eighty-nine killings of journalists, media workers and social media producers in twenty twenty-four and twenty twenty-five, twenty percent more than in the two years before."
+        },
+        {
+          "text": "127 of them, two thirds, were killed in countries in armed conflict, and 50 by drones.",
+          "say": "One hundred and twenty-seven of them, two thirds, were killed in countries in armed conflict, and fifty by drones."
+        },
+        {
+          "text": "In 2026 the share of killings since 2006 left unresolved rose to 86 percent, back to its 2022 rate and the first rise since UNESCO began measuring it in 2012.",
+          "say": "In twenty twenty-six the share of killings since two thousand and six left unresolved rose to eighty-six percent, back to its twenty twenty-two rate and the first rise since UNESCO began measuring it in twenty twelve."
+        },
+        {
+          "text": "Between 18 and 23 November 2026 UNESCO's Director-General condemned killings of journalists in Ecuador, Mexico, Costa Rica and Ukraine.",
+          "say": "Between the eighteenth and the twenty-third of November twenty twenty-six, UNESCO's Director-General condemned killings of journalists in Ecuador, Mexico, Costa Rica and Ukraine."
+        },
+        {
+          "text": "In countries without armed conflict, UNESCO counted 62 killings in 2024 and 2025, the fewest in 18 years, and impunity there fell to 77 percent, from 94 percent in 2012.",
+          "say": "In countries without armed conflict, UNESCO counted sixty-two killings in twenty twenty-four and twenty twenty-five, the fewest in eighteen years, and impunity there fell to seventy-seven percent, from ninety-four percent in twenty twelve."
+        },
+        {
+          "text": "RSF's 2026 index rates press freedom difficult or very serious in 52.2 percent of 180 countries and territories, against 13.7 percent in 2002.",
+          "say": "The twenty twenty-six index of Reporters Without Borders rates press freedom difficult or very serious in fifty-two point two percent of one hundred and eighty countries and territories, against thirteen point seven percent in two thousand and two."
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO, Six out of seven journalists' killings are not brought to justice, press release, 2 November 2026",
+          "url": "https://www.unesco.org/en/articles/six-out-seven-journalists-killings-are-not-brought-justice-reversing-progress-fight-against-impunity",
+          "kind": "primary"
+        },
+        {
+          "label": "UNESCO, Threats Evolve. Impunity Endures: highlights from the Director-General's report on the safety of journalists, 10 November 2026",
+          "url": "https://www.unesco.org/en/articles/threats-evolve-impunity-endures",
+          "kind": "primary"
+        },
+        {
+          "label": "UNESCO, Observatory of Killed Journalists (condemnations of 18 to 23 November 2026)",
+          "url": "https://www.unesco.org/en/safety-journalists/observatory",
+          "kind": "primary"
+        },
+        {
+          "label": "RSF, 2026 World Press Freedom Index, analysis, 30 April 2026",
+          "url": "https://rsf.org/en/2026-rsf-index-press-freedom-25-year-low",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "acute-hunger",
+      "title": "Sixteen hotspots where hunger is expected to worsen",
+      "short": "Sixteen hunger hotspots",
+      "field": "hunger",
+      "gist": "FAO and WFP expect acute hunger to worsen in sixteen hotspots over the next six months, with El Niño adding new ones, while aid to the worst of them, taken together, has shrunk.",
+      "quiet_rank": null,
+      "terms": [
+        "famine",
+        "food insecurity",
+        "hunger",
+        "malnutrition",
+        "starvation"
+      ],
+      "lines": [
+        {
+          "text": "On 27 November 2026 FAO and WFP named 16 hunger hotspots where acute food insecurity is expected to worsen from December 2026 to May 2027, up from 13 in June.",
+          "say": "On the twenty-seventh of November twenty twenty-six the Food and Agriculture Organization and the World Food Programme named sixteen hunger hotspots where acute food insecurity is expected to worsen from December twenty twenty-six to May twenty twenty-seven, up from thirteen in June."
+        },
+        {
+          "text": "Sudan, South Sudan, Somalia, northern Nigeria and Yemen are of highest concern; in four of the five, analyses found or projected people in Catastrophe.",
+          "say": "Sudan, South Sudan, Somalia, northern Nigeria and Yemen are of highest concern; in four of the five, analyses found or projected people in Catastrophe."
+        },
+        {
+          "text": "In Sudan a risk of Famine is projected in 13 areas of North Darfur and South Kordofan through January 2027 under a reasonable worst-case scenario; the government did not endorse the analysis.",
+          "say": "In Sudan a risk of Famine is projected in thirteen areas of North Darfur and South Kordofan through January twenty twenty-seven under a reasonable worst-case scenario; the government did not endorse the analysis."
+        },
+        {
+          "text": "Recorded aid for food security and nutrition in those five fell about 62 percent, from 5.1 billion dollars in 2022 to 2.0 billion in 2025, though it rose in Sudan.",
+          "say": "Recorded aid for food security and nutrition in those five fell about sixty-two percent, from five point one billion dollars in twenty twenty-two to two billion in twenty twenty-five, though it rose in Sudan."
+        },
+        {
+          "text": "On 19 November the IPC raised Guatemala's projection to about 3.2 million people in Crisis or worse for October 2026 to February 2027, 793,000 more than before.",
+          "say": "On the nineteenth of November the IPC raised Guatemala's projection to about three point two million people in Crisis or worse for October twenty twenty-six to February twenty twenty-seven, seven hundred and ninety-three thousand more than before."
+        },
+        {
+          "text": "On 30 November it raised Ecuador's to about 2.9 million for August to November 2026, 313,000 more, citing El Niño, insecurity and high prices.",
+          "say": "On the thirtieth of November it raised Ecuador's to about two point nine million for August to November twenty twenty-six, three hundred and thirteen thousand more, citing El Niño, insecurity and high prices."
+        }
+      ],
+      "sources": [
+        {
+          "label": "FAO and WFP, Hunger Hotspots: FAO–WFP early warnings on acute food insecurity, December 2026 to May 2027 outlook, 27 November 2026",
+          "url": "https://doi.org/10.4060/ce2526en",
+          "kind": "primary"
+        },
+        {
+          "label": "FAO and WFP, news release: El Niño adds new hunger hotspots as conflict continues to drive risk of famine, 27 November 2026",
+          "url": "https://www.wfp.org/news/el-nino-adds-new-hunger-hotspots-conflict-continues-drive-risk-famine-warn-fao-and-wfp",
+          "kind": "primary"
+        },
+        {
+          "label": "WFP, publication page and PDF of the Hunger Hotspots report, December 2026 to May 2027 outlook, 27 November 2026",
+          "url": "https://www.wfp.org/publications/hunger-hotspots-fao-wfp-early-warnings-acute-food-insecurity-december-2026-may-2027",
+          "kind": "primary"
+        },
+        {
+          "label": "IPC, Guatemala: Acute Food Insecurity Situation Update for October 2026 – February 2027, released 19 November 2026",
+          "url": "https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165491/?iso3=GTM",
+          "kind": "primary"
+        },
+        {
+          "label": "IPC, Ecuador: Acute Food Insecurity Situation Projection Update for August–November 2026, released 30 November 2026",
+          "url": "https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165472?iso3=ECU",
+          "kind": "primary"
+        },
+        {
+          "label": "FAO, WFP and GNAFC, 2026 Global Report on Food Crises, 24 April 2026",
+          "url": "https://doi.org/10.4060/cd9424en",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "red-list",
+      "title": "Extinction risk, before the Red List's next update",
+      "short": "The Red List update",
+      "field": "nature",
+      "gist": "IUCN still plans its next Red List update for 3 December, as a forecast warns that this El Niño could bring heat beyond any on record to thousands of vertebrate species, many already threatened.",
+      "quiet_rank": 5,
+      "terms": [
+        "Red List",
+        "IUCN",
+        "extinction",
+        "threatened species",
+        "endangered species",
+        "biodiversity loss"
+      ],
+      "exclude": [
+        "travel red list",
+        "red list countries"
+      ],
+      "lines": [
+        {
+          "text": "On 1 December IUCN's schedule still named 3 December 2026 for Red List version 2026-2, and said the date may change; the site still showed version 2026-1.",
+          "say": "On the first of December IUCN's schedule still named the third of December twenty twenty-six for Red List version twenty twenty-six dash two, and said the date may change; the site still showed version twenty twenty-six dash one."
+        },
+        {
+          "text": "The July 2026 Red List counts 49,505 threatened species among 175,909 assessed, a count that grows as more species are assessed.",
+          "say": "The July twenty twenty-six Red List counts forty-nine thousand, five hundred and five threatened species among one hundred and seventy-five thousand, nine hundred and nine assessed, a count that grows as more species are assessed."
+        },
+        {
+          "text": "The Red List Index for mammals, birds, amphibians, corals and cycads, interpolated and extrapolated from assessments, fell from 0.806 in 1993 to 0.745 in 2025.",
+          "say": "The Red List Index for mammals, birds, amphibians, corals and cycads, interpolated and extrapolated from assessments, fell from zero point eight zero six in nineteen ninety-three to zero point seven four five in twenty twenty-five."
+        },
+        {
+          "text": "A forecast published on 24 November finds 4,159 vertebrate species could meet heat beyond any recorded since 1980 across over a third of their range during this El Niño.",
+          "say": "A forecast published on the twenty-fourth of November finds four thousand, one hundred and fifty-nine vertebrate species could meet heat beyond any recorded since nineteen eighty across over a third of their range during this El Niño."
+        },
+        {
+          "text": "Of those species, 1,870 are already of conservation concern, and the exposure is expected mostly from December 2026 to February 2027.",
+          "say": "Of those species, one thousand, eight hundred and seventy are already of conservation concern, and the exposure is expected mostly from December twenty twenty-six to February twenty twenty-seven."
+        }
+      ],
+      "sources": [
+        {
+          "label": "IUCN Red List, When are the next IUCN Red List updates scheduled? (read 1 December 2026: 2026-2 on 3 December 2026; site version 2026-1)",
+          "url": "https://www.iucnredlist.org/assessment/updates",
+          "kind": "primary"
+        },
+        {
+          "label": "IUCN, From desert frog to deep-sea molluscs, remarkable species at risk – IUCN Red List, 9 July 2026",
+          "url": "https://iucn.org/press-release/202607/desert-frog-deep-sea-molluscs-remarkable-species-risk-iucn-red-list",
+          "kind": "primary"
+        },
+        {
+          "label": "IUCN Red List, summary statistics, version 2026-1",
+          "url": "https://www.iucnredlist.org/statistics",
+          "kind": "primary"
+        },
+        {
+          "label": "UN Statistics Division, SDG Global Database, Red List Index (15.5.1, ER_RSK_LST), World",
+          "url": "https://unstats.un.org/sdgapi/v1/sdg/Series/Data?seriesCode=ER_RSK_LST&areaCode=1&pageSize=100",
+          "kind": "primary"
+        },
+        {
+          "label": "UN Statistics Division, SDG metadata 15.5.1, Red List Index, last updated 15 December 2023",
+          "url": "https://unstats.un.org/sdgs/metadata/files/Metadata-15-05-01.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "University at Buffalo (co-authoring institution), More than 4,000 species could face record-breaking heat during upcoming El Niño, 1 December 2026, on a study published in Ecography on 24 November 2026",
+          "url": "https://www.buffalo.edu/news/releases/2026/12/4000-species-could-face-record-breaking-heat.html",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "civic-space",
+      "title": "Civic space under pressure in every region",
+      "short": "Civic space squeezed",
+      "field": "democracy",
+      "gist": "The UN Human Rights Office finds the room to speak, organise and protest narrowing in every region.",
+      "quiet_rank": null,
+      "terms": [
+        "civic space",
+        "civil society",
+        "human rights defenders",
+        "crackdown",
+        "protesters",
+        "foreign agent law",
+        "transnational repression"
+      ],
+      "lines": [
+        {
+          "text": "By data the UN Human Rights Office compiled, at least 5,995 human rights defenders, journalists and trade unionists were killed or forcibly disappeared between 2015 and 2025.",
+          "say": "By data the UN Human Rights Office compiled, at least five thousand nine hundred and ninety-five human rights defenders, journalists and trade unionists were killed or forcibly disappeared between twenty fifteen and twenty twenty-five."
+        },
+        {
+          "text": "813 of them, 13 percent, were women; the Office calls its count the tip of the iceberg.",
+          "say": "Eight hundred and thirteen of them, thirteen percent, were women; the Office calls its count the tip of the iceberg."
+        },
+        {
+          "text": "The report cites CIVICUS's 2025 update: only 7 percent of the world's people lived in countries with free or relatively open civic space.",
+          "say": "The report cites the twenty twenty-five update of CIVICUS: only seven percent of the world's people lived in countries with free or relatively open civic space."
+        },
+        {
+          "text": "Authorities reportedly intervened in at least 30,900 demonstrations between January 2023 and July 2026, an AI-coded count of media reports that shows trends, not verified numbers.",
+          "say": "Authorities reportedly intervened in at least thirty thousand nine hundred demonstrations between January twenty twenty-three and July twenty twenty-six, an AI-coded count of media reports that shows trends, not verified numbers."
+        },
+        {
+          "text": "More than 80 percent of civil society respondents to its survey said their space had narrowed; over 70 percent of respondents said funding had fallen sharply or stopped.",
+          "say": "More than eighty percent of civil society respondents to its survey said their space had narrowed; over seventy percent of respondents said funding had fallen sharply or stopped."
+        },
+        {
+          "text": "On 19 November 2026 the UN Human Rights Committee said freedom of association needs no prior State authorisation, and warned against misusing counter-terrorism laws and foreign-funding curbs.",
+          "say": "On the nineteenth of November twenty twenty-six the UN Human Rights Committee said freedom of association needs no prior State authorisation, and warned against misusing counter-terrorism laws and foreign-funding curbs."
+        }
+      ],
+      "sources": [
+        {
+          "label": "OHCHR, A/HRC/63/53, Civil society space, report of the UN High Commissioner for Human Rights, advance edited version, 1 September 2026",
+          "url": "https://www.ohchr.org/en/documents/thematic-reports/ahrc6353-civil-society-space-report-united-nations-high-commissioner",
+          "kind": "primary"
+        },
+        {
+          "label": "OHCHR, A/HRC/63/53 (advance edited version, PDF)",
+          "url": "https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session63/advance-versions/a-hrc-63-53-aev.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "OHCHR, Steep headwinds against civic space require \"a step change\", 27 November 2026",
+          "url": "https://www.ohchr.org/en/stories/2026/11/steep-headwinds-against-civic-space-require-step-change-un-report",
+          "kind": "primary"
+        },
+        {
+          "label": "OHCHR, Freedom of association does not require State authorisation, UN Human Rights Committee says (General Comment No. 38), 19 November 2026",
+          "url": "https://www.ohchr.org/en/press-releases/2026/11/freedom-association-does-not-require-state-authorisation-un-human-rights",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "compute-concentration",
+      "title": "Five companies, most of the machines",
+      "short": "Who owns AI compute",
+      "field": "power",
+      "gist": "Five companies own most of the world's computing power for AI, and the US now requires a licence to rent large amounts of it abroad to firms from countries under a US arms embargo.",
+      "quiet_rank": null,
+      "terms": [
+        "hyperscaler",
+        "hyperscalers",
+        "market concentration",
+        "antitrust",
+        "big tech",
+        "monopolies",
+        "export controls",
+        "AI chips"
+      ],
+      "lines": [
+        {
+          "text": "Epoch AI estimates Amazon, Google, Meta, Microsoft and Oracle held 71 percent of the world's AI compute at the end of 2025, on incomplete records of who owns chips.",
+          "say": "Epoch AI estimates Amazon, Google, Meta, Microsoft and Oracle held seventy-one percent of the world's AI compute at the end of twenty twenty-five, on incomplete records of who owns chips."
+        },
+        {
+          "text": "Epoch AI estimates that chips designed by Nvidia made up 63 percent, and Google's 25 percent, of the AI computing power sold or shipped in the second quarter of 2026.",
+          "say": "Epoch AI estimates that chips designed by Nvidia made up sixty-three percent, and Google's twenty-five percent, of the AI computing power sold or shipped in the second quarter of twenty twenty-six."
+        },
+        {
+          "text": "Since 19 November a US rule requires a licence for chips with which a data centre anywhere would give large amounts of compute to firms from Macau or US arms-embargoed countries such as China.",
+          "say": "Since the nineteenth of November a US rule requires a licence for chips with which a data centre anywhere would give large amounts of compute to firms from Macau or US arms-embargoed countries such as China."
+        },
+        {
+          "text": "It also requires licences for advanced chips sent to Indonesia, Malaysia, Singapore, Thailand and Brazil, except to firms based in the US or with a US parent, if the exporter files monthly reports."
+        },
+        {
+          "text": "On 23 November the US put seven firms listed under Malaysia, Singapore and Thailand, among them Megaspeed International, on its Entity List over the risk of diverting advanced chips.",
+          "say": "On the twenty-third of November the US put seven firms listed under Malaysia, Singapore and Thailand, among them Megaspeed International, on its Entity List over the risk of diverting advanced chips."
+        },
+        {
+          "text": "China called the remote-access rule economic coercion and said it would take countermeasures if the US persisted; comments are open until 19 January 2027.",
+          "say": "China called the remote-access rule economic coercion and said it would take countermeasures if the US persisted; comments are open until the nineteenth of January twenty twenty-seven."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Epoch AI, Five hyperscalers now own over two-thirds of global AI compute, 14 April 2026",
+          "url": "https://epoch.ai/data-insights/hyperscalers-control-most-compute",
+          "kind": "primary"
+        },
+        {
+          "label": "Epoch AI, Data on AI chip owners (updated 12 May 2026)",
+          "url": "https://epoch.ai/data/ai-chip-owners",
+          "kind": "primary"
+        },
+        {
+          "label": "Epoch AI, AI chip market share by designer (updated 24 November 2026; Q1 2024 to Q2 2026)",
+          "url": "https://epoch.ai/graphs/ai-chip-market-share-by-designer",
+          "kind": "primary"
+        },
+        {
+          "label": "Federal Register, 91 FR 74970, Addressing Remote Access to Advanced Semiconductors (interim final rule), 19 November 2026",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23529.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "Federal Register, 91 FR 76148, Additions to the Entity List (effective 23 November 2026), 25 November 2026",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-23999.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "Malaysia MITI, The addition of Malaysian entities to the US Entity List, media release, 24 November 2026",
+          "url": "https://www.miti.gov.my/miti/resources/Media%20Release/THE_ADDITION_OF_MALAYSIAN_ENTITIES_TO_THE_US_ENTITY_LIST_-_UNDER_BUREAU_OF_INDUSTRY_AND_SECURITY_OF_THE_US_DEPARTMENT_OF_COMMERCE.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "Ministry of Foreign Affairs of China, regular press conference, 17 November 2026",
+          "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/202611/t20261117_12061159.html",
+          "kind": "primary"
+        },
+        {
+          "label": "Ministry of Commerce of China, spokesperson on the US remote-access measures, 17 November 2026 (Chinese)",
+          "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_c9c0beb01b8640d3ba9160b73d315716.html",
+          "kind": "primary"
+        },
+        {
+          "label": "Ministry of Foreign Affairs of China, regular press conference, 24 November 2026",
+          "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/lxjzh/202611/t20261124_12066262.html",
+          "kind": "primary"
+        },
+        {
+          "label": "The Straits Times, Alibaba disputes US blacklisting of Singapore subsidiary, 24 November 2026",
+          "url": "https://www.straitstimes.com/business/alibaba-disputes-us-blacklisting-of-singapore-subsidiary-over-chip-rerouting-risks",
+          "kind": "report"
+        }
+      ]
+    },
+    {
+      "id": "ebola",
+      "title": "Ebola in Congo, still running",
+      "short": "Ebola in Congo",
+      "field": "health",
+      "gist": "The Bundibugyo outbreak in eastern Congo still adds dozens of confirmed cases a day, and over the last week more of them in Nord-Kivu than in Ituri.",
+      "quiet_rank": null,
+      "terms": [
+        "Ebola",
+        "Bundibugyo"
+      ],
+      "lines": [
+        {
+          "text": "By 29 November Congo's own count of its Bundibugyo Ebola outbreak stood at 12,366 confirmed cases, including 6,082 deaths.",
+          "say": "By the twenty-ninth of November Congo's own count of its Bundibugyo Ebola outbreak stood at twelve thousand, three hundred and sixty-six confirmed cases, including six thousand and eighty-two deaths."
+        },
+        {
+          "text": "Confirmed deaths passed six thousand on 27 November, when the count reached 6,025.",
+          "say": "Confirmed deaths passed six thousand on the twenty-seventh of November, when the count reached six thousand and twenty-five."
+        },
+        {
+          "text": "In the week of 23 to 29 November Congo confirmed 480 cases and 250 deaths, against 454 cases and 239 deaths the week before.",
+          "say": "In the week of the twenty-third to the twenty-ninth of November Congo confirmed four hundred and eighty cases and two hundred and fifty deaths, against four hundred and fifty-four cases and two hundred and thirty-nine deaths the week before."
+        },
+        {
+          "text": "That week Nord-Kivu added 255 confirmed cases and Ituri 185; the week before it was 227 and 199.",
+          "say": "That week Nord-Kivu added two hundred and fifty-five confirmed cases and Ituri one hundred and eighty-five; the week before it was two hundred and twenty-seven and one hundred and ninety-nine."
+        },
+        {
+          "text": "Contact follow-up stood at 77.8 percent on 29 November, below the 95 percent threshold, and lowest in Nord-Kivu at 71.5 percent.",
+          "say": "Contact follow-up stood at seventy-seven point eight percent on the twenty-ninth of November, below the ninety-five percent threshold, and lowest in Nord-Kivu at seventy-one point five percent."
+        },
+        {
+          "text": "On 25 November WHO's chief issued updated recommendations for the outbreak, which remains a public health emergency of international concern.",
+          "say": "On the twenty-fifth of November the head of the World Health Organization issued updated recommendations for the outbreak, which remains a public health emergency of international concern."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Institut National de Santé Publique (DR Congo), SitRep N°199, data of 29 November 2026, published 30 November 2026",
+          "url": "https://insp.cd/wp-content/uploads/2026/11/SitRep_N199_29-11-2026_corrige_VF.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "Institut National de Santé Publique (DR Congo), SitRep N°197, data of 27 November 2026, published 28 November 2026",
+          "url": "https://insp.cd/wp-content/uploads/2026/11/SitRep_N197_27-11-2026_corrigee_VF.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "Institut National de Santé Publique (DR Congo), SitRep N°192, data of 22 November 2026",
+          "url": "https://insp.cd/wp-content/uploads/2026/11/SitRep_N192_22-11-2026_corrige_VF.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "Institut National de Santé Publique (DR Congo), SitRep N°185, data of 15 November 2026",
+          "url": "https://insp.cd/wp-content/uploads/2026/11/SitRep_N185_15-11-2026_VF-2.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "WHO, WHO issues updated Ebola response recommendations, calling for improved security and accelerated research, 27 November 2026",
+          "url": "https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research",
+          "kind": "primary"
+        },
+        {
+          "label": "WHO Regional Office for Africa, Bundibugyo virus disease, weekly external situation report 27, data as of 15 November 2026 (still the newest found on 1 December 2026)",
+          "url": "https://afro.who.int/countries/kenya/publication/ebola-bundibugyo-virus-disease-outbreak-democratic-republic-congo-uganda-weekly-external-situation",
+          "kind": "primary"
+        },
+        {
+          "label": "WHO, Disease Outbreak News DON630, Bundibugyo virus disease: Democratic Republic of the Congo, Kenya and Nigeria, 20 November 2026",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "el-nino",
+      "title": "An El Niño setting ocean records",
+      "short": "El Niño's records",
+      "field": "climate",
+      "gist": "A very strong El Niño is still building in the tropical Pacific, and the agencies that track it publish their next readings in the first days of December.",
+      "quiet_rank": null,
+      "terms": [
+        "El Niño",
+        "El Nino",
+        "ENSO",
+        "hurricane season",
+        "sea surface temperature",
+        "marine heatwave"
+      ],
+      "exclude": [
+        "El Niño Torres",
+        "Fernando Torres"
+      ],
+      "lines": [
+        {
+          "text": "In October 2026 the Niño 3.4 region of the Pacific was 3.21°C above its 1991–2020 average, the highest anomaly in Copernicus's ERA5 record.",
+          "say": "In October twenty twenty-six the Niño three point four region of the Pacific was three point two one degrees above its nineteen ninety-one to twenty twenty average, the highest anomaly in Copernicus's E R A five record."
+        },
+        {
+          "text": "The same month the ocean outside the polar regions averaged 20.95°C, a record for October and the fifth monthly record in a row.",
+          "say": "The same month the ocean outside the polar regions averaged twenty point nine five degrees, a record for October and the fifth monthly record in a row."
+        },
+        {
+          "text": "On 12 November NOAA gave about a 60 percent chance that, by its relative index, this El Niño would exceed every El Niño since 1950 between October and January.",
+          "say": "On the twelfth of November NOAA gave about a sixty percent chance that, by its relative index, this El Niño would exceed every El Niño since nineteen fifty between October and January."
+        },
+        {
+          "text": "NOAA's weekly update of 30 November put the Niño 3.4 region 2.4°C above average; its relative index for August to October stood at 2.0°C.",
+          "say": "NOAA's weekly update of the thirtieth of November put the Niño three point four region two point four degrees above average; its relative index for August to October stood at two point zero degrees."
+        },
+        {
+          "text": "The central and eastern Pacific had its most active hurricane season on record by accumulated cyclone energy, 359.5 against 318 in 2018; the Atlantic had one hurricane.",
+          "say": "The central and eastern Pacific had its most active hurricane season on record by accumulated cyclone energy, three hundred and fifty-nine point five against three hundred and eighteen in twenty eighteen; the Atlantic had one hurricane."
+        },
+        {
+          "text": "WMO issues its next El Niño Update on 3 December, and NOAA its next monthly ENSO discussion on 10 December.",
+          "say": "The World Meteorological Organization issues its next El Niño Update on the third of December, and NOAA its next monthly discussion of the El Niño cycle on the tenth of December."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Copernicus Climate Change Service, Surface air temperature for October 2026 (section Sea surface temperature, Intensification of El Niño), 5 November 2026",
+          "url": "https://climate.copernicus.eu/surface-air-temperature-october-2026",
+          "kind": "primary"
+        },
+        {
+          "label": "NOAA Climate Prediction Center, ENSO Diagnostic Discussion, 12 November 2026",
+          "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
+          "kind": "primary"
+        },
+        {
+          "label": "NOAA Climate Prediction Center, ENSO: Recent Evolution, Current Status and Predictions, update of 30 November 2026",
+          "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "WMO, Active hurricane season in Pacific contrasts with quiet Atlantic one, 30 November 2026 (ACE figures from NOAA)",
+          "url": "https://wmo.int/media/news/active-hurricane-season-pacific-contrasts-quiet-atlantic-one",
+          "kind": "primary"
+        }
+      ]
+    }
+  ],
+  "estimates": [
+    {
+      "id": "gho-funded-dec01",
+      "label": "Share of the 2026 humanitarian appeals funded",
+      "matter": "aid-shortfall",
+      "question": "What share of the 2026 Global Humanitarian Overview's requirements was funded on 1 December 2026, as OCHA's Financial Tracking Service showed it?",
+      "kind": "percent",
+      "unit": "%",
+      "truth": 45.7,
+      "truth_label": "45.7%",
+      "source": {
+        "label": "OCHA FTS, coordinated plans 2026, snapshot of 1 December 2026, read 20:57 UTC",
+        "url": "https://fts.unocha.org/plans/overview/2026"
+      }
+    },
+    {
+      "id": "africa-interest-revenue-2024",
+      "label": "African governments' interest bill as a share of revenue",
+      "matter": "interest-over-health",
+      "question": "On average, about what share of African governments' revenues went to interest payments on sovereign debt in 2024, by the OECD and African Union report of 25 November 2026?",
+      "kind": "percent",
+      "unit": "%",
+      "truth": 25,
+      "truth_label": "almost 25%",
+      "source": {
+        "label": "OECD and African Union, Africa's Development Dynamics 2026, 25 November 2026",
+        "url": "https://www.oecd.org/en/publications/africa-s-development-dynamics-2026_92938db2-en.html"
+      }
+    },
+    {
+      "id": "ebola-deaths-nov29",
+      "label": "Confirmed Ebola deaths in the DRC",
+      "matter": "ebola",
+      "question": "How many confirmed deaths had the Democratic Republic of the Congo counted in its Bundibugyo Ebola outbreak on data to 29 November 2026, by its national public health institute?",
+      "kind": "count",
+      "unit": "confirmed deaths",
+      "truth": 6082,
+      "truth_label": "6,082",
+      "source": {
+        "label": "INSP (DR Congo), SitRep N°199, data of 29 November 2026",
+        "url": "https://insp.cd/wp-content/uploads/2026/11/SitRep_N199_29-11-2026_corrige_VF.pdf"
+      }
+    },
+    {
+      "id": "el-nino-historic-chance",
+      "label": "Chance of a historic El Niño",
+      "matter": "el-nino",
+      "question": "On 12 November 2026, what chance did NOAA's Climate Prediction Center give that this El Niño would exceed every El Niño since 1950 (a three-month relative index of +2.5°C or more) in October to December?",
+      "kind": "percent",
+      "unit": "%",
+      "truth": 60,
+      "truth_label": "about 60%",
+      "source": {
+        "label": "NOAA Climate Prediction Center, ENSO Diagnostic Discussion, 12 November 2026",
+        "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
+      }
+    },
+    {
+      "id": "anthropic-flags-reaching-human",
+      "label": "Flagged transcripts that reach a human",
+      "matter": "ai-loss-of-control",
+      "question": "Of about 100,000 transcripts that Anthropic's automated monitor flags for review on its main internal platform, about how many reach a human, by the figures the UK AI Security Institute gave the Prime Minister in its letter of 29 November 2026?",
+      "kind": "count",
+      "unit": "transcripts",
+      "truth": 50,
+      "truth_label": "around 50 (one in two thousand)",
+      "source": {
+        "label": "AI Security Institute, Letter to Prime Minister Andy Burnham, 29 November 2026, p. 3, citing Anthropic's own reported figures",
+        "url": "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf"
+      }
+    }
+  ],
+  "fallback": "How many people live in developing countries that spend more on net interest on their public debt than on health or on education, as UNCTAD counts them for 2023, and what does that trade-off cost them?"
+}
