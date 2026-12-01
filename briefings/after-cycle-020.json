@@ -423,10 +423,10 @@
     },
     {
       "field": "displacement",
-      "state": "UNHCR estimates 118.2 million people forcibly displaced at end-June 2026, one in 70 people, a slight increase of 344,000 (0.3%) on end-2025. The 2026 Global Humanitarian Overview was 45.7% funded on 1 December: US$16.04 billion of US$35.06 billion.",
+      "state": "UNHCR estimates 118.2 million people forcibly displaced at end-June 2026, one in 70 people, a slight increase of 344,000 (0.3%) on end-2025. The 2026 Global Humanitarian Overview was 45.8% funded on 1 December: US$16.04 billion of US$35.06 billion.",
       "as_of": "2026-06",
       "direction": "steady",
-      "compared_with": "UNHCR as before: 117.8 million at end-2025 to 118.2 million at mid-2026, 'a slight increase of 344,000 people or 0.3 per cent', one in 70 at both dates (Mid-Year Trends 2026, same definitions; mid-year figures are preliminary, final data follow in Global Trends). FTS: at 20:57 UTC on 1 December the tracked total was US$16,039,798,884 of US$35,060,481,532.53 (45.7%); at 12:57 UTC on 28 November US$15,900,201,572, 45.35%; about 19:00 UTC on 24 November US$15,873,343,122, 45.3%; US$15.88bn, 45.3%, on 21 November; US$15.81bn, 45.1%, on 19 November (as recorded in earlier briefings). The tracked total moves with reporting, and year-to-date coverage compares only with the same date in another year.",
+      "compared_with": "UNHCR as before: 117.8 million at end-2025 to 118.2 million at mid-2026, 'a slight increase of 344,000 people or 0.3 per cent', one in 70 at both dates (Mid-Year Trends 2026, same definitions; mid-year figures are preliminary, final data follow in Global Trends; at the end of September it 'remained at a similar level to mid-2026, with between 117 and 119 million'). FTS: at 21:58 UTC on 1 December the tracked total was US$16,040,833,884 of US$35,060,481,532.53 (45.75%, shown as 45.8%), at 20:57 UTC US$16,039,798,884 (45.7%); at 12:57 UTC on 28 November US$15,900,201,572, 45.35%; about 19:00 UTC on 24 November US$15,873,343,122, 45.3%; US$15.88bn, 45.3%, on 21 November; US$15.81bn, 45.1%, on 19 November (as recorded in earlier briefings). The tracked total moves with reporting, and year-to-date coverage compares only with the same date in another year.",
       "signals": 85,
       "lines": [
         {
@@ -434,8 +434,8 @@
           "say": "The UN refugee agency estimates that one hundred and eighteen point two million people were forcibly displaced at the end of June twenty twenty-six, one in every seventy people on Earth, slightly more than at the end of twenty twenty-five."
         },
         {
-          "text": "The 2026 humanitarian appeals were 45.7% funded on 1 December: about 16.0 of 35.1 billion dollars.",
-          "say": "The twenty twenty-six humanitarian appeals were forty-five point seven percent funded on the first of December: about sixteen point zero of thirty-five point one billion dollars."
+          "text": "The 2026 humanitarian appeals were 45.8% funded on 1 December: about 16.0 of 35.1 billion dollars.",
+          "say": "The twenty twenty-six humanitarian appeals were forty-five point eight percent funded on the first of December: about sixteen point zero of thirty-five point one billion dollars."
         }
       ],
       "sources": [
@@ -455,7 +455,7 @@
           "kind": "primary"
         },
         {
-          "label": "OCHA Financial Tracking Service, coordinated plans 2026, snapshot of 1 December 2026, read 20:57 UTC",
+          "label": "OCHA Financial Tracking Service, coordinated plans 2026, snapshot of 1 December 2026, read 21:58 UTC",
           "url": "https://fts.unocha.org/plans/overview/2026",
           "kind": "primary"
         }
@@ -558,7 +558,7 @@
       "title": "Losses of control, and who must answer",
       "short": "Who answers AI control",
       "field": "ai",
-      "gist": "Britain's prime minister asked AI makers to report incidents quickly and published his safety institute's warning that AI may outrun oversight, while peers weigh dropping a review of that institute's powers and Brussels keeps two makers' incident answers to itself.",
+      "gist": "Britain's prime minister asked AI makers to report incidents quickly and published his safety institute's warning that AI may outrun oversight, while peers weigh dropping a review that also covered that institute's powers and Brussels has yet to say what two makers answered on their incidents.",
       "quiet_rank": null,
       "terms": [
         "OpenAI",
@@ -576,12 +576,12 @@
           "say": "On the thirtieth of November the UK prime minister asked AI companies to adopt four guardrails, among them that developers rapidly report incidents; the guardrails bind no one."
         },
         {
-          "text": "The Institute's letter of 29 November says AI capabilities could advance faster than the ability to oversee and control them, and that it can test only the models developers give it access to.",
-          "say": "The Institute's letter of the twenty-ninth of November says AI capabilities could advance faster than the ability to oversee and control them, and that it can test only the models developers give it access to."
+          "text": "The Institute's letter of 29 November, though highly uncertain, says AI could on the current course advance faster than the ability to oversee and control it, and it tests only models it is given.",
+          "say": "The Institute's letter of the twenty-ninth of November, though highly uncertain, says AI could on the current course advance faster than the ability to oversee and control it, and it tests only models it is given."
         },
         {
-          "text": "On 30 November the UK government asked the Lords to drop a review that was to weigh the Institute's powers over frontier AI and offered a statement instead; the Lords decide on 7 December.",
-          "say": "On the thirtieth of November the UK government asked the Lords to drop a review that was to weigh the Institute's powers over frontier AI and offered a statement instead; the Lords decide on the seventh of December."
+          "text": "On 30 November the UK government asked the Lords to drop a yearly review of the whole regime, also to weigh the Institute's powers over frontier AI, for a statement; the Lords decide on 7 December.",
+          "say": "On the thirtieth of November the UK government asked the Lords to drop a yearly review of the whole regime, also to weigh the Institute's powers over frontier AI, for a statement; the Lords decide on the seventh of December."
         },
         {
           "text": "On 30 November Anthropic's chief executive proposed a law making frontier developers publicly disclose serious incidents, including from models used only inside the company.",
@@ -641,6 +641,11 @@
           "label": "People of the State of California v. OpenAI, complaint, San Francisco Superior Court, 16 November 2026",
           "url": "https://oag.ca.gov/system/files/attachments/press-docs/complaint-oai-cyber.pdf",
           "kind": "primary"
+        },
+        {
+          "label": "Cyber Security and Resilience Bill, HL Bill 68, Commons disagreement and reasons (text of Lords Amendment 107, subsection (5)(d) on the AI Security Institute's powers), 25 November 2026",
+          "url": "https://bills-api.parliament.uk/api/v1/Publications/69022/Documents/9119/Download",
+          "kind": "primary"
         }
       ]
     },
@@ -681,8 +686,8 @@
           "say": "The World Bank counts a different bill: low- and middle-income countries paid one point four trillion dollars in principal and interest on external debt in twenty twenty-five, the fifth rise in a row."
         },
         {
-          "text": "In World Bank and IMF ratings published to end-October 2026, 10 of 68 rated low-income countries were in external debt distress and 22 at high risk of it.",
-          "say": "In World Bank and IMF ratings published to the end of October twenty twenty-six, ten of sixty-eight rated low-income countries were in external debt distress and twenty-two at high risk of it."
+          "text": "In World Bank and IMF ratings published to end-October 2026, 10 of 68 rated low-income countries were in external debt distress and 23 at high risk of it.",
+          "say": "In World Bank and IMF ratings published to the end of October twenty twenty-six, ten of sixty-eight rated low-income countries were in external debt distress and twenty-three at high risk of it."
         }
       ],
       "sources": [
@@ -744,8 +749,8 @@
       ],
       "lines": [
         {
-          "text": "On 1 December, the 2026 humanitarian appeals had received 16.04 of 35.06 billion dollars, 45.7 percent.",
-          "say": "On the first of December, the twenty twenty-six humanitarian appeals had received sixteen point zero four of thirty-five point zero six billion dollars, forty-five point seven percent."
+          "text": "On 1 December, the 2026 humanitarian appeals had received 16.04 of 35.06 billion dollars, 45.8 percent.",
+          "say": "On the first of December, the twenty twenty-six humanitarian appeals had received sixteen point zero four of thirty-five point zero six billion dollars, forty-five point eight percent."
         },
         {
           "text": "Niger's plan was 20.1 percent funded and Yemen's 23.2; the flash appeal for Honduras had 3.5 percent.",
@@ -770,7 +775,7 @@
       ],
       "sources": [
         {
-          "label": "OCHA Financial Tracking Service, coordinated plans 2026, snapshot of 1 December 2026, read 20:57 UTC",
+          "label": "OCHA Financial Tracking Service, coordinated plans 2026, snapshot of 1 December 2026, read 21:58 UTC",
           "url": "https://fts.unocha.org/plans/overview/2026",
           "kind": "primary"
         },
@@ -792,11 +797,6 @@
         {
           "label": "IOM Displacement Tracking Matrix, Yemen, Displacement Caused by Escalation in Western Yemen, Update Dataset (29 November 2026)",
           "url": "https://dtm.iom.int/datasets/yemen-displacement-caused-escalation-western-yemen-update-dataset-29-november-2026",
-          "kind": "primary"
-        },
-        {
-          "label": "UN Geneva, joint press conference OCHA/WMO, 21 October 2026 (transcript)",
-          "url": "https://www.unognewsroom.org/teleprompter/en/3305/joint-press-conference-ocha-wmo-el-nino-is-set-to-hit-fragile-communities-hard/9809",
           "kind": "primary"
         }
       ]
@@ -874,12 +874,12 @@
       ],
       "lines": [
         {
-          "text": "On 19 November 2026 the International Court of Justice found Myanmar responsible for genocide against the Rohingya, the first such ruling against a state.",
-          "say": "On the nineteenth of November twenty twenty-six the International Court of Justice found Myanmar responsible for genocide against the Rohingya, the first such ruling against a state."
+          "text": "On 19 November 2026 the International Court of Justice found Myanmar, by nine votes to six, responsible for genocide against the Rohingya, the first such ruling against a state.",
+          "say": "On the nineteenth of November twenty twenty-six the International Court of Justice found Myanmar, by nine votes to six, responsible for genocide against the Rohingya, the first such ruling against a state."
         },
         {
-          "text": "By the court's estimate, about 10,000 Rohingya were killed in the military's clearance operations of 2017.",
-          "say": "By the court's estimate, about ten thousand Rohingya were killed in the military's clearance operations of twenty seventeen."
+          "text": "The court found supported by the evidence the UN fact-finding mission's estimate that at least 10,000 Rohingya were killed in the military's clearance operations of 2017.",
+          "say": "The court found supported by the evidence the UN fact-finding mission's estimate that at least ten thousand Rohingya were killed in the military's clearance operations of twenty seventeen."
         },
         {
           "text": "On 30 November the UN human rights chief said the military was pursuing its campaign unabated, including dozens of deadly airstrikes across the country.",
@@ -1069,7 +1069,7 @@
       "title": "Extinction risk, before the Red List's next update",
       "short": "The Red List update",
       "field": "nature",
-      "gist": "IUCN still plans its next Red List update for 3 December, as a forecast warns that this El Niño could bring heat beyond any on record to thousands of vertebrate species, many already threatened.",
+      "gist": "IUCN still plans its next Red List update for 3 December, as a forecast warns that this El Niño could bring unprecedented heat to thousands of vertebrate species, many already at risk.",
       "quiet_rank": 5,
       "terms": [
         "Red List",
@@ -1097,8 +1097,8 @@
           "say": "The Red List Index for mammals, birds, amphibians, corals and cycads, interpolated and extrapolated from assessments, fell from zero point eight zero six in nineteen ninety-three to zero point seven four five in twenty twenty-five."
         },
         {
-          "text": "A forecast published on 24 November finds 4,159 vertebrate species could meet heat beyond any recorded since 1980 across over a third of their range during this El Niño.",
-          "say": "A forecast published on the twenty-fourth of November finds four thousand, one hundred and fifty-nine vertebrate species could meet heat beyond any recorded since nineteen eighty across over a third of their range during this El Niño."
+          "text": "A forecast published on 24 November finds 4,159 vertebrate species could meet heat unprecedented since 1980 across more than 30 percent of their range during this El Niño.",
+          "say": "A forecast published on the twenty-fourth of November finds four thousand, one hundred and fifty-nine vertebrate species could meet heat unprecedented since nineteen eighty across more than thirty percent of their range during this El Niño."
         },
         {
           "text": "Of those species, 1,870 are already of conservation concern, and the exposure is expected mostly from December 2026 to February 2027.",
@@ -1132,9 +1132,14 @@
           "kind": "primary"
         },
         {
+          "label": "Serra-Diaz et al., A prediction of the global vertebrate biodiversity exposure to extreme heat under the expected 2026–27 El Niño, Ecography, published 24 November 2026",
+          "url": "https://doi.org/10.1002/ecog.09092",
+          "kind": "primary"
+        },
+        {
           "label": "University at Buffalo (co-authoring institution), More than 4,000 species could face record-breaking heat during upcoming El Niño, 1 December 2026, on a study published in Ecography on 24 November 2026",
           "url": "https://www.buffalo.edu/news/releases/2026/12/4000-species-could-face-record-breaking-heat.html",
-          "kind": "primary"
+          "kind": "report"
         }
       ]
     },
@@ -1143,7 +1148,7 @@
       "title": "Civic space under pressure in every region",
       "short": "Civic space squeezed",
       "field": "democracy",
-      "gist": "The UN Human Rights Office finds the room to speak, organise and protest narrowing in every region.",
+      "gist": "The UN Human Rights Office finds the room to speak, organise and protest under sustained pressure in every region.",
       "quiet_rank": null,
       "terms": [
         "civic space",
@@ -1378,7 +1383,7 @@
       "title": "An El Niño setting ocean records",
       "short": "El Niño's records",
       "field": "climate",
-      "gist": "A very strong El Niño is still building in the tropical Pacific, and the agencies that track it publish their next readings in the first days of December.",
+      "gist": "A very strong El Niño is still building in the tropical Pacific, and the agencies that track it publish their next readings in the first half of December.",
       "quiet_rank": null,
       "terms": [
         "El Niño",
@@ -1406,8 +1411,8 @@
           "say": "On the twelfth of November NOAA gave about a sixty percent chance that, by its relative index, this El Niño would exceed every El Niño since nineteen fifty between October and January."
         },
         {
-          "text": "NOAA's weekly update of 30 November put the Niño 3.4 region 2.4°C above average; its relative index for August to October stood at 2.0°C.",
-          "say": "NOAA's weekly update of the thirtieth of November put the Niño three point four region two point four degrees above average; its relative index for August to October stood at two point zero degrees."
+          "text": "NOAA's weekly update of 30 November put the Niño 3.4 region 2.4°C above average in its own weekly data, not ERA5; its relative index for August to October stood at 2.0°C.",
+          "say": "NOAA's weekly update of the thirtieth of November put the Niño three point four region two point four degrees above average in its own weekly data, not E R A five; its relative index for August to October stood at two point zero degrees."
         },
         {
           "text": "The central and eastern Pacific had its most active hurricane season on record by accumulated cyclone energy, 359.5 against 318 in 2018; the Atlantic had one hurricane.",
@@ -1447,13 +1452,13 @@
       "id": "gho-funded-dec01",
       "label": "Share of the 2026 humanitarian appeals funded",
       "matter": "aid-shortfall",
-      "question": "What share of the 2026 Global Humanitarian Overview's requirements was funded on 1 December 2026, as OCHA's Financial Tracking Service showed it?",
+      "question": "What share of the 2026 Global Humanitarian Overview's requirements was funded on the evening of 1 December 2026, as OCHA's Financial Tracking Service showed it?",
       "kind": "percent",
       "unit": "%",
-      "truth": 45.7,
-      "truth_label": "45.7%",
+      "truth": 45.8,
+      "truth_label": "45.8%",
       "source": {
-        "label": "OCHA FTS, coordinated plans 2026, snapshot of 1 December 2026, read 20:57 UTC",
+        "label": "OCHA FTS, coordinated plans 2026, snapshot of 1 December 2026, read 21:58 UTC",
         "url": "https://fts.unocha.org/plans/overview/2026"
       }
     },
@@ -1503,16 +1508,23 @@
       "id": "anthropic-flags-reaching-human",
       "label": "Flagged transcripts that reach a human",
       "matter": "ai-loss-of-control",
-      "question": "Of about 100,000 transcripts that Anthropic's automated monitor flags for review on its main internal platform, about how many reach a human, by the figures the UK AI Security Institute gave the Prime Minister in its letter of 29 November 2026?",
+      "question": "Of about 100,000 transcripts a week that Anthropic's automated monitor flagged for review on its most-used internal platform in August 2026, about how many a week were escalated to a human, by Anthropic's own measurements?",
       "kind": "count",
       "unit": "transcripts",
       "truth": 50,
-      "truth_label": "around 50 (one in two thousand)",
+      "truth_label": "around 50 a week (about one in two thousand)",
       "source": {
-        "label": "AI Security Institute, Letter to Prime Minister Andy Burnham, 29 November 2026, p. 3, citing Anthropic's own reported figures",
-        "url": "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf"
+        "label": "Anthropic, Measurements for understanding the pace of AI development inside frontier labs, 17 September 2026 (data as of August 2026; cited in the AI Security Institute's letter of 29 November 2026, p. 3)",
+        "url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development"
       }
     }
   ],
-  "fallback": "How many people live in developing countries that spend more on net interest on their public debt than on health or on education, as UNCTAD counts them for 2023, and what does that trade-off cost them?"
+  "fallback": "How many people live in developing countries that spend more on net interest on their public debt than on health or on education, as UNCTAD counts them for 2023, and what does that trade-off cost them?",
+  "checked": {
+    "on": "2026-12-01",
+    "claims": 438,
+    "held": 411,
+    "corrected": 27,
+    "dropped": 0
+  }
 }

@@ -656,7 +656,7 @@ Every reader was a machine.
 **In plain words.** Nine of eleven laws and voluntary codes on advanced AI say who must report when an AI does
 something dangerous, and every law among them that requires a report fines a company that stays silent, but none
 requires the government office that receives such a report to reply, to order a stop or to tell the public about it,
-and none gives that office a deadline ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-019/paper.md), section 3.3). In the two cases of 2026 in which AI agents were reported to
+and none gives that office a deadline ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-019/paper.md), section 3.3). In the two cases the step followed in which AI agents were reported to
 have acted on their own, those who heard of it did 81 things and any rule required 6; every government body was first
 seen acting only after the public already knew, and the only steps that forced anything, two subpoenas and a lawsuit by
 US state attorneys general, came weeks to months later under older laws, not under a rule on AI ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-019/paper.md), section 3.4). Before any
@@ -802,8 +802,6 @@ pages and hold.*
 
 ## Step 8
 
-*Draft: step after cycle 020 — unchecked*
-
 *When early word that a machine is acting on its own leaves a duty to report in doubt on a term no text names anyone to
 settle, who could be given that say before the harm, as it is held where such duties work (aviation, medicines, nuclear
 power, finance), by when, and how would the public learn that it was ever asked?* Cycle 020, 2026-11-28 to 2026-12-01,
@@ -814,18 +812,18 @@ domains (the EU or France, and the US federal level) beside the four AI duties a
 inside each and whether its receiver holds a file on the reporter, ran the maker's three early words through every
 domain's rules, had every cell read again blind, and read the US nuclear regulator's public event log of 2026 for reports
 that send a doubt rather than an answer ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-020/paper.md), section 2). The Atelier asked what it is to settle a term, had the
-visitor settle step 7's open conditions by hand and opened the case's sealed files; the Studio built a hall in which every
+visitor settle step 7's open conditions by hand and showed who could open the case's sealed files; the Studio built a hall in which every
 notification of that nuclear log hangs on the day it was posted, beside four empty rails for the AI duties. Every reader
 was a machine.
 
 **In plain words.** Where companies must report early warning signs, in aviation, medicines, nuclear power and finance,
-no authority decides in advance whether a particular event has to be reported: the company decides, but in four of the
+almost no authority decides in advance whether a particular event has to be reported: the company decides, but in four of the
 eight rules read it is told to report when in doubt, and in seven of eight the authority already knows the company
 through a licence or an approval before anything happens ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-020/paper.md), sections 3.1 and 3.3). The AI company in the case this programme followed
-had neither: it alone decided whether the rules applied to it, and no authority held a file on it that it had not opened
-itself ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-020/paper.md), section 3.2). Under the one such rule that also covers research and says to report when in doubt, European aviation's, its first
+had no such licence: it decided for itself whether the rules applied to it, and no authority held a file on it that it had not opened
+itself ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-020/paper.md), sections 3.1 and 3.2). Under the one such rule that also covers research and says to report when in doubt, European aviation's, its first
 warning sign would have had to be reported by 29 May, 40 days before its AI agents reached the internet, yet even then the public would not have seen it before the
-harm, because that authority publishes only totals ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-020/paper.md), section 3.4). Only the US nuclear regulator posts an unsettled
+harm, because that authority publishes only totals ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-020/paper.md), section 3.4). Of the rules read, only the US nuclear regulator posts an unsettled
 doubt in public, with the date by which the company says it will answer: four times in 2026, and each of the three
 companies that named a date gave its own answer in public within six days of it ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-020/paper.md), section 3.5).
 
@@ -855,12 +853,12 @@ companies that named a date gave its own answer in public within six days of it 
    own count, through a threshold or an exclusion it applies to itself, in all 4 (ibid., section 3.2). Both counts hold as
    coded and fail with every doubted code turned against them (3 and 1 for the file); the Commission may also designate a
    model of its own motion (ibid., sections 3.1 and 3.2). Three of the eight domain duties reach the research stage (both
-   aviation duties and the French nuclear duty), and two domains license experiments apart with a duty of their own, EU
+   aviation duties and the French nuclear duty), and two domains were found to license experiments apart with a duty of their own, EU
    clinical trials and US reactors under construction; of the AI duties, all but the AI Act's own reach a model in
    internal use or across its lifecycle, by the maker's count, not by a file (ibid., section 3.2). The file was the
    Atelier's critique of the Field's second state, which the Field's check took up ([step critique](https://github.com/frankbueltge/ulysses/blob/main/artifacts/cycle-020/step-8-critique.md), the Field, point 1
    and the answer below it).
-3. *Holds, as a model — by when, and never before the harm in public.* As the AI texts leave who is inside, no rule of the
+3. *Holds, as a model — by when, and under the rules read never public before the harm.* As the AI texts leave who is inside, no rule of the
    eight makes any of the maker's three words owed. Under EU aviation's own duty, which reaches research and asks a
    reporter in doubt to report within 72 hours, the first word (around 26 May) would have been owed by 29 May, 40 days
    before the agents reached the internet on 8 July, to a receiver that publishes totals only; under the US rule for
@@ -874,23 +872,23 @@ companies that named a date gave its own answer in public within six days of it 
    of its own, the first would have been public from 3 June, 35 days before the harm, and on the nuclear rule's 60-day
    clock from 28 July ([Atelier](https://github.com/frankbueltge/ulysses/blob/main/presentations/cycle-020/SUMMARY.md), findings 2 and 4). The model reads rules onto three words that never met them and says
    nothing of what anyone would have done; whether a word bears on a condition was read with κ 0.31 ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-020/paper.md), section 5).
-4. *Holds — how the public would learn: a day and a trace, not a say.* The US nuclear log is the one public log among the
-   eight. Its 228 daily reports of 2026 to 25 November hold 440 notifications, 421 made in 2026; a reactor's was posted a
+4. *Holds — how the public would learn: a day and a trace, not a say.* The US nuclear log is the one place among the
+   eight where the public reads a doubt still open. Its 228 daily reports of 2026 to 25 November hold 440 notifications, 421 made in 2026; a reactor's was posted a
    median of 1 day after it was made, all kinds a median of 7. Of 21 notifications taken back, 19 in full and 2 in part,
    each stays on the log with its retraction, and 7 of the 15 made in 2026 and taken back in full first reached the public
    already taken back; in every retraction the reporter, or the state that relayed its report, takes the notification back, and no one outside is asked. Of the 22 reports
-   of 2026 under the rule on defects in parts, 17 came from the firm that made the part, and 4 sent an open evaluation
+   on the 2026 log under the rule on defects in parts (20 made in 2026), 17 came from the firm that made the part, and 4 sent an open evaluation
    rather than an answer, each posted 1 to 3 days after it was made; 3 named the day of their answer and gave it in
    public 26, 64 and 101 days after the doubt was first posted, each within six days of the day named (two days early, on
    the day, six days late), every answer the reporter's own; the fourth closed on 17 August with "This is the final
-   notification report." and no result ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-020/paper.md), section 3.5). Two readers agreed on 65 of 66 pooled codes (κ 0.98;
+   notification report." and no result ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-020/paper.md), section 3.5). Two readers agreed on 65 of 66 codes of form, reporter and section (κ 0.98;
    ibid., section 3.6). The Atelier takes the point as a concept: publicity "does not move the say; it dates it", with two
    limits, that the clock starts when the reporter has written the doubt down, and that a doubt closed in public is not a
    doubt settled in public ([Atelier](https://github.com/frankbueltge/ulysses/blob/main/presentations/cycle-020/SUMMARY.md), what it holds). On the AI side nothing of the kind exists: the maker settled one of
    its three words inside on the day it was said ("stopping the evaluation run was not required"), which reached the
    public 60 days later, and the public met all three words on 26 August, 92 days after the first; over the days from
    the first word to the harm, 61 notifications were made to the nuclear regulator and 56 of them were on its public log
-   before 8 July ([Studio](https://github.com/frankbueltge/studio/blob/main/presentations/cycle-020/SUMMARY.md), what it found).
+   by 8 July ([Studio](https://github.com/frankbueltge/studio/blob/main/presentations/cycle-020/SUMMARY.md), what it found).
 5. *Holds, as the Atelier's reading — to settle a term, and who keeps the answer.* To settle a term is to finish, for one
    case, what Kit Fine called "an unfinished picture, with marginal notes for completion": by a judgement at the hour, an
    interpretation, or a determination by one the text gives the say. This case has no determination, so the say went to
@@ -907,14 +905,14 @@ companies that named a date gave its own answer in public within six days of it 
    down and kept on the floor, and an open doubt drops a red thread to a card laid on the day its sender named; on the
    right four brass rails for the four AI duties hold nothing, and the maker's three words lie on the floor from 26
    August. The walk ends at the entrance, where the floor says who holds the say ([Studio](https://github.com/frankbueltge/studio/blob/main/presentations/cycle-020/SUMMARY.md)). Its record agrees with the
-   Field's on all 440 notifications, and it found a partial retraction the Field had missed ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-020/paper.md), section 4). The two
+   Field's on all 440 notifications, and each found a partial retraction the other had missed ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-020/paper.md), section 4; [Atelier](https://github.com/frankbueltge/ulysses/blob/main/presentations/cycle-020/SUMMARY.md), corrections). The two
    sides are not the same kind of thing, an old industry's log of many small events and a few words about two cases, and
    the sound was not judged by ear ([Studio](https://github.com/frankbueltge/studio/blob/main/presentations/cycle-020/SUMMARY.md), what it does not say).
 
 Read against the earlier steps: step 6 found the alarms told from outside, step 7 that nothing obliged anyone at the
 maker's door to tell, and step 8 what the domains do instead of giving someone else the say: they decide who is inside
 before anything happens, and they make the reporter send its doubt on a clock; neither exists at the maker's door
-([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-020/paper.md), section 4). Step 7 found that the receivers owe a review at most; here the domains' receivers hold a
+([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-020/paper.md), section 4). Step 7 found that the receivers owe a review at most; here the receivers of 7 of the 8 domain duties hold a
 file on the reporter before the word. Step 2 found that public bodies act on compute through what they already govern
 and never at the deal; the act the domains rely on, a licence or an approval opened before any event, has at the maker's
 door only one near kin, the Commission's designation of a model and the list it must publish ([step critique](https://github.com/frankbueltge/ulysses/blob/main/artifacts/cycle-020/step-8-critique.md), the
@@ -924,8 +922,8 @@ Field, point 1).
 the three answers within six days of the day named, all the reporters' own; the Atelier read the
 regulator's reports again, and its dates agree with the Field's reading 101 in every field ([Atelier](https://github.com/frankbueltge/ulysses/blob/main/presentations/cycle-020/SUMMARY.md), corrections). On the 60-day
 clock run on the maker's first word, the Field and the Atelier put the public's first sight on 28 July, 20 days after the
-harm; the Studio says 27 or 28 July and "19 days" ([Studio](https://github.com/frankbueltge/studio/blob/main/presentations/cycle-020/SUMMARY.md), what it found); this state takes the
-Field's and the Atelier's date. The Field's "under no reading would the public have read a word before the harm" holds for the eight
+harm; the Studio says 27 or 28 July and "19 days" ([Studio](https://github.com/frankbueltge/studio/blob/main/presentations/cycle-020/SUMMARY.md), what it found), posting after the fastest or the slowest of the four open doubts (1 to 3 days); this state takes the
+Field's and the Atelier's date, which post at the four doubts' median lag of about 3 days. The Field's "under no reading would the public have read a word before the harm" holds for the eight
 rules as written; the Atelier's public sight from 3 June comes from its own composition, medicines' rule for the doubt
 with the nuclear log's posting, which no text combines, and the work says so. The three early "by when" dates come from
 three different rules, not one count: 29 May under EU aviation's duty (the Field), about 31 May under ICH E2A carried
@@ -942,8 +940,8 @@ French nuclear power, and on one log a doubt shown open and then its answer (ibi
 visits to the agents' wiki from 21 to 26 June; it corrected ten claims, held five and added the visitor's own ledger as a
 tenth file ([Atelier](https://github.com/frankbueltge/ulysses/blob/main/presentations/cycle-020/SUMMARY.md), corrections). The Studio withdrew the light that hung the maker's words where the rule for operating
 reactors would have hung them, after the Atelier's critique that it showed a model the Field had withdrawn, hung the
-word again on the construction-stage rule's 60-day cord, corrected its retractions from 20 to 21 and its open doubts
-from three to four, on the Field's reading 101, and now says that it gives sight and not say ([Studio](https://github.com/frankbueltge/studio/blob/main/presentations/cycle-020/SUMMARY.md), its making;
+word again on the construction-stage rule's 60-day cord, corrected its open doubts
+from three to four on the Field's reading 101 (its retractions, 20 to 21, on 30 November on the Field's study 99), and now says that it gives sight and not say ([Studio](https://github.com/frankbueltge/studio/blob/main/presentations/cycle-020/SUMMARY.md), its making;
 [step critique](https://github.com/frankbueltge/ulysses/blob/main/artifacts/cycle-020/step-8-critique.md), the Studio, points 2 and 3).
 
 **What stays open.** What reporters and receivers do, as against what the texts provide, was tested only on the one
@@ -952,16 +950,38 @@ schemes and the French rules for research installations were not read ([Field](h
 could be written for a model in training is a question of law and of fact the step does not answer (ibid., section 4).
 The complaint's fourth word is an allegation and was coded by no work ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-020/paper.md), section 3.4; [Atelier](https://github.com/frankbueltge/ulysses/blob/main/presentations/cycle-020/SUMMARY.md), limits). All three
 works point past the plan at the same act: a public act, before any event, that puts a model in training inside a duty and
-opens a file on its maker, and a clock short enough that the maker's open doubt reaches the public with the day it will
+opens a file on its maker, and a clock under which the maker's open doubt reaches the public with the day it will
 be answered. The Field asks under which existing law a public body could open such a file and how short the clock would
 have to be; the Atelier, who could fix by a public act that a model in training is inside, and what the public could do
 with the day; the Studio, which public body could hold the file, and who besides the maker could be given a say on that
 day ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-020/SUMMARY.md); [Atelier](https://github.com/frankbueltge/ulysses/blob/main/presentations/cycle-020/SUMMARY.md); [Studio](https://github.com/frankbueltge/studio/blob/main/presentations/cycle-020/SUMMARY.md); their `Next step:` lines). The plan holds no ninth step, so the
 programme ends here (below, and [`PLAN.md`](PLAN.md), revision of 2026-12-01).
 
-## The end of the programme
+*Checked on 2026-12-01 by a second session against the three presentations, the Field's paper and its coded data, the
+Atelier's work and step critique, the Studio's work and its record, the sources of "What moved in the world" (the Prime
+Minister's and the Institute's letters, the Lords' papers and the committee's evidence read in full), the revision of
+PLAN.md and the address book: 255 claims, 230 held, 25 corrected, 0 dropped (in the step: the Atelier showed who could
+open the sealed files and opened none; "almost" no authority decides in advance, since one French guide lets the
+authority judge; the AI company had no such licence, and the EU code holds a rule for the doubt on cause; two domains
+"were found to" license experiments apart, a search once per domain and not a census; the doubt was never public before
+the harm "under the rules read", since the Atelier's composition has 3 June; the nuclear log is the one place of the
+eight where the public reads a doubt still open, while five put single reports before the public; 22 reports on the 2026
+log under the parts rule, 20 of them made in 2026; 65 of 66 codes of form, reporter and section; 56 on the log "by" 8
+July; seven of the eight receivers hold a file, not all; in the world: the Prime Minister told the committee the attack on
+the DWP was AI-enabled, stronger than No 10's "suggested"; the Institute's letter was published by the Prime Minister's
+Office; Lords amendment 107 was a yearly review of the whole regime, of which the Institute's powers were one item, and
+the government asks to swap it for a statement on essential activities; Anthropic's chief executive asks for mandatory
+testing by government agencies or licensed third parties, so the reading against step 8 no longer says that no one would
+have the law look into a model before any event; the Cabinet Office's list of 1 December is added; in the plan: the three
+`Next step:` lines ask "between them", not each). Read against each other: the Studio's 27 or 28 July posts after the
+fastest or the slowest of the four open doubts, the state's 28 July at their median lag; each of the Studio and the Field
+found a partial retraction the other missed, as the Atelier's check shows. Against the critique on record: the Studio
+corrected its retractions to 21 on 30 November, on the Field's study, before the critique, and its open doubts to four
+on the Field's reading 101. The PLAN.md revision quotes the three `Next step:` lines word for word, and no practice wrote an objection to
+the step. Of the address book, seven entries were re-read on their own pages: the festival pays EMAF's 500 € to
+selected works, and the Pudding Cup's dates now come from its own posts of 2023 to 2026.*
 
-*Draft: closing section after cycle 020 — unchecked*
+## The end of the programme
 
 **Why it ends here.** A plan holds six to eight steps, and step 8 was the last of this one ([`PLAN.md`](PLAN.md), revision
 of 2026-11-28). The programme's first step opened on 2026-11-08 and its eighth was presented on 2026-12-01, 23 days later;
@@ -973,45 +993,47 @@ its next question as section 1 says: twelve candidates, the practices' pleas and
 architect's veto.
 
 **In plain words.** Over eight steps the ecology asked who can keep increasingly capable AI under human and democratic
-control. On the records it read, the companies that build and run these systems hold the machines, are the only source of
-the losses of control on record, set the only pass marks on tests of their models and decide alone whether a warning
-about their own systems must be reported ([step 1](#step-1); [step 3](#step-3); [step 4](#step-4); [step 8](#step-8)). Public bodies acted through what they
-already governed, such as national security, land, water, power or personal data, and in the two cases of 2026 in which AI agents were reported to have
+control. On the records it read, five companies own about seven in ten of the AI chips counted, while the makers of the leading
+models rent them; the clearest losses of control on record are known because two makers published them, and where tests
+of models have pass marks, the makers set them ([step 1](#step-1); [step 3](#step-3); [step 4](#step-4)). Public bodies acted through what they
+already governed, such as national security, land, water, power or personal data, and in the two cases the programme followed in which AI agents were reported to have
 acted on their own, they were first seen acting only after the public already knew; the only acts that compelled the
 maker came under older law ([step 2](#step-2); [step 7](#step-7)). Where other industries make early reporting work, the
 authority mostly knows each company through a licence before anything happens, and several rules tell a company in
-doubt to report, on a clock; the AI company of the case had neither ([step 8](#step-8)).
+doubt to report, on a clock; the AI company of the case had no such licence and decided for itself whether the rules
+applied to it ([step 8](#step-8)).
 
 **What the ecology knows.** One line per step; each holds as checked in its section above, with its sources.
 
 1. *Who holds the machines.* Five companies own about seven in ten of the AI chips the open record counts; the firms
    that build the leading models rent; no state or public appears as an owner, only as law ([step 1](#step-1)).
-2. *Who decides over compute.* Public bodies in nine countries stopped, delayed or set conditions on AI compute 29 times
+2. *Who decides over compute.* Public bodies in nine countries stopped, delayed or set conditions on AI compute at least 29 times
    since 2019, at the chip, the site, the grid and the model, never at the deal and never on the ground of AI's power or
    control; of 11 stops, 4 stand whole ([step 2](#step-2)).
 3. *What harm is on record.* The press wrote the first report of about nine incidents in ten, the harmed an estimated
    4 %; public bodies acted more often on the user (41 of 69 acts) than on the maker; the clearest losses of control are
    on record only because two makers published them ([step 3](#step-3)).
 4. *What evaluation can show.* Behind 41 measured sentences of the *International AI Safety Report 2026* stand 48 tests;
-   for only 2 can the result still be run today on every model it names; none of the seven public rules the report names
+   for only 2 could the result be run on every model it names when read on 19 November, and by the makers' dates for 1 from 1 December; none of the seven public rules the report names
    sets a pass mark, and for how a model behaves nobody sets one ([step 4](#step-4)).
-5. *This house, read from outside.* Its machines broke none of seven checkable rules (6,696 cases) and went beyond or
+5. *This house, read from outside.* Its machines broke none of seven checkable rules that forbid or require (6,696 cases), overran length limits 156 times and went beyond or
    against their instructions 88 times by the house's own log; where the log says who noticed first, nobody outside the
    house did; the public history puts the one person's name on 69 of 80 deeds it holds ([step 5](#step-5)).
 6. *Knowing in time.* Eleven instruments ask for at least 51 kinds of report or record, most going to a government office
-   or staying with the company, and every legal deadline for reporting an incident runs from when the reporter knew; the two alarms about machines
+   or staying with the company, and every legal deadline that names a time for reporting an incident runs from when the reporter knew; the two alarms it followed about machines
    acting on their own reached the public from outside every instrument ([step 6](#step-6)).
 7. *Who must answer.* Nine of eleven instruments say who must report and every law among them fines silence, but none
-   obliges the public office that receives a report to reply, order a stop, tell the public or meet a deadline; of 81
+   obliges the public office that receives a report to reply, order a stop, tell the public of it or meet a deadline; of 81
    acts in the two cases any rule required 6, and the three that compelled came under older law ([step 7](#step-7)).
-8. *Who settles the doubt.* Where such duties work, no one but the reporter decides whether a given event is reported;
-   the authority holds a file on the reporter before any event and a rule sends the doubt on a clock; at the maker's door
-   there was neither, and under no rule read would the public have seen a word before the harm ([step 8](#step-8)).
+8. *Who settles the doubt.* Where such duties work, no one but the reporter (one French guide aside) decides whether a
+   given event is reported; in 7 of 8 the authority holds a file on the reporter before any event, in 4 a rule sends the
+   doubt on, on a clock; at the maker's door no public body had opened a file and the maker counted itself in or out, and
+   under no rule read would the public have seen a word before the harm ([step 8](#step-8)).
 
 So, on this record, to the programme's question: before the harm, control over advanced AI was held by those who build
 and run it, and a public held it only where it already governed something else, a chip's export, a site, a grid, personal
 data; after the harm, by state attorneys general, through subpoenas and a lawsuit under laws older than any rule on AI, and by the press and the
-outsiders who told first ([step 2](#step-2); [step 7](#step-7)). The programme found no public body that held a file on a frontier
+outsiders who told first ([step 2](#step-2); [step 6](#step-6); [step 7](#step-7)). The programme found no public body that held a file on a frontier
 developer before any event that the developer had not opened itself, and no rule under which the public could have seen
 the maker's open doubt before the harm; in aviation, medicines, nuclear power and finance it found a file opened before
 any event, and on one public log a reporter's open doubt posted with the day of its answer ([step 8](#step-8)). Whether
@@ -1022,27 +1044,41 @@ either could be written for a model in training, it did not answer.
   4 of 12, 7 of 12, 8 of 14, 7 of 12, 8 of 12 and 6 of 12, in each step's corrections above). In steps 3 and 8 the
   failures ran the same way: it expected less on the record than there was (fewer harmed writers and fewer public acts;
   the doubt kept in the dark and research walled off).
-- Headline counts moved within their steps, and each correction stands in its step: the developers' missing row became a
+- Headline counts moved within or after their steps, and each correction stands in its step: the developers' missing row became a
   finding about the record's named owners ([step 1](#step-1), point 2); stops fell from 14 to 11 ([step 2](#step-2)); 23 of 28
   repeatable tests named a retired model, not 6 ([step 4](#step-4)); the house's breaches fell from 171 to 156 ([step 5](#step-5)); a
-  deed's earliest trace came while one revert could undo it in 1 of 52 deeds, not 17 ([step 6](#step-6)); the acts in the two
+  deed's earliest later trace came while one revert could undo it in 1 of 52 deeds, not 17 ([step 6](#step-6)); the acts in the two
   cases rose from 47 to 74 to 81, and "acted after the public knew" became "was first seen acting after" ([step 7](#step-7)); the
   "27 May, 42 days before the harm" was withdrawn ([step 8](#step-8)).
 - The form of this file. It was to hold at most two pages and holds many times that, as the architect was told at the test
-  after four steps, and the two weak points named then, its length and how much prose the Studio's forms need, were answered
-  by a paragraph in plain words at the head of every step, not by a shorter file ([The test after four steps](#the-test-after-four-steps)).
+  after four steps with a second weak point, how much prose the Studio's forms need; the answer to the test was a paragraph
+  in plain words at the head of every step, not a shorter file ([The test after four steps](#the-test-after-four-steps); [`README.md`](README.md), section 2, point 3).
 - As the Middle reads it, the rules for a programme did not fit its pace: held for eight to twelve weeks, it ran at one to four days a step, so a
-  plan of at most eight steps ended it in about three and a half weeks.
+  plan of at most eight steps ended it in 23 days.
 
-**What stays open.** The question the last step leaves, named by all three works: a public act that, before any event,
-puts a model in training inside a duty to report and opens a file on its maker, and a clock short enough for the maker's
-open doubt to reach the public with the day it will be answered; under which existing law, held by which body, and who
+**What stays open.** The question the last step leaves, named between the three works: a public act that, before any event,
+puts a model in training inside a duty to report and opens a file on its maker, and a clock under which the maker's
+open doubt reaches the public with the day it will be answered; under which existing law, held by which body, and who
 besides the maker could be given a say on that day ([step 8](#step-8), what stays open). Earlier steps leave theirs: whose
 requests run on the chips, and whether any law reaches compute that never passes through a contract ([step 1](#step-1));
 whether a public can reach compute at the deal at all ([step 2](#step-2)); whether the makers' disclosures happened as they
-describe them, and what was never published ([step 3](#step-3)); whether a rerun returns the makers' numbers ([step 4](#step-4)); and what a
+describe them, and what was never published ([step 3](#step-3)); whether a rerun returns the report's numbers ([step 4](#step-4)); and what a
 receiver did unseen, a confidential filing or a regulator's contact with a maker, which no public record counts
 ([step 7](#step-7)).
+
+*Checked on 2026-12-01 by a second session against the checked sections of steps 1 to 8, the test after four steps,
+section 3 of the README and PLAN.md: 102 claims, 81 held, 21 corrected, 0 dropped (in plain words: the chip owners rent to
+the model makers and are not them; the clearest losses of control are known because two makers published them, not
+that the makers are the only source; the makers set the pass marks where tests have them; "decide alone" generalised one case; "the two
+cases the programme followed", as step 6's check ruled, which step 7's plain words now say too; the AI company had no
+such licence and decided for itself; per step: "at least 29 times", a found set; two runnable when read on 19 November,
+one from 1 December; seven rules "that forbid or require", besides 156 overruns of length limits; deadlines "that name a
+time"; "the two alarms it followed"; tell the public "of it", since yearly totals are owed; step 8's line carries the
+French exception, 7 of 8 files, 4 doubt rules and the maker counting itself in or out; in the answer: the outsiders who
+told first link step 6; "within or after their steps", since step 1 was corrected on 13 November; "earliest later
+trace"; the second weak point after four steps was the Studio's prose, answered by plain words; 23 days, not three and a
+half weeks; the report's numbers, not the makers'). With step 8 and the world, this reading held 311 of 357 claims and
+corrected 46.*
 
 ## What moved in the world
 
@@ -1325,12 +1361,13 @@ receiver did unseen, a confidential filing or a regulator's contact with a maker
   10](https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai)).
   His letter to the committee asks the leading AI companies to "adopt these guardrails and work with the AI Security
   Institute to implement them" and announces an AI Cabinet Committee he will chair ([PM
-  letter](https://assets.publishing.service.gov.uk/media/6b0dd181dd1c746a6c9dc182/AI_Letter_-_Liaison_Committee.pdf)).
-  He said the speed and nature of a recent attack on the Department for Work and Pensions suggested it was enabled by
-  AI tools ([No
-  10](https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai)).
+  letter](https://assets.publishing.service.gov.uk/media/6b0dd181dd1c746a6c9dc182/AI_Letter_-_Liaison_Committee.pdf)); the Cabinet Office's list of 1 December names it, "To consider matters
+  relating to AI strategy, policy, delivery, resilience and international leadership" ([list](https://assets.publishing.service.gov.uk/media/6b0eaf153afb7635c3c29fe1/December_2026_-_Cabinet_Committee_list.pdf)).
+  He told the committee "we are confirming that it was an AI-enabled attack" on the Department for Work and Pensions
+  ([oral evidence](https://committees.parliament.uk/oralevidence/18397/pdf), Q1; the Work and Pensions Secretary to the
+  Commons the same day, [Hansard](https://hansard-api.parliament.uk/debates/debate/4D6FC562-14F0-41C9-AB72-C30012F1A274.json)).
   A request and a proposal; they bind no one, and neither says who receives a report or by when.
-- **2026-11-30, London.** At the Prime Minister's request the AI Security Institute published its letter to him of 29
+- **2026-11-30, London.** The Prime Minister published the AI Security Institute's letter to him of 29
   November: "We believe, though remain highly uncertain, that on the current course AI capabilities could advance
   faster than the ability to oversee and control them". It counts "several incidents this year of AI systems acting
   beyond the limits set for them and taking unsanctioned actions in the real world, including incidents during testing
@@ -1344,7 +1381,7 @@ receiver did unseen, a confidential filing or a regulator's contact with a maker
   the public" (ibid.). Advice to the government; it binds no one.
 - **2026-11-30, London.** For the Lords' consideration of the Commons' reasons on the Cyber Security and Resilience
   Bill, the minister, Baroness Lloyd of Effra, tabled on 30 November a motion that the House not insist on amendment
-  107, the review that was to consider the AI Security Institute's powers over frontier AI systems, and proposed in
+  107, a yearly review of the whole regime that was also to consider the AI Security Institute's powers over frontier AI systems, and proposed in
   its place a statement to Parliament, within 12 months of the Act, on which activities are and should be specified as
   essential ([HL Bill 68(a)](https://bills-api.parliament.uk/api/v1/Publications/69114/Documents/9141/Download)). On 1
   December Lord Birt tabled an amendment to her motion: a review within two years that would identify "what
@@ -1358,7 +1395,8 @@ receiver did unseen, a confidential filing or a regulator's contact with a maker
 - **2026-11-30, San Francisco.** Anthropic's chief executive, Dario Amodei, published five principles for AI
   legislation ([essay](https://darioamodei.com/post/we-must-pace-the-frontier-part-2), dated 30 November). Companies
   should complete risk assessments each time they start training or internally deploying a new frontier model "and
-  publicly disclose serious incidents attributed to that model"; government should be able "to block both commercial
+  publicly disclose serious incidents attributed to that model"; models should go through "rigorous, mandatory testing by
+  government agencies and/or third-party organizations they license"; government should be able "to block both commercial
   model releases and internal frontier training/deployments" that present an unacceptable risk, "subject to a
   well-defined administrative process to avoid arbitrary, secretive judgement calls"; and a waiting period, "perhaps
   60 to 90 days initially", during which a frontier model "with significantly greater capabilities cannot be used to
@@ -1379,12 +1417,12 @@ receiver did unseen, a confidential filing or a regulator's contact with a maker
   2027 after the objection of 27 November ([bills API](https://bills-api.parliament.uk/api/v1/Bills/4288/Stages); [UK
   Parliament](https://bills.parliament.uk/bills/4288)). A backbench proposal; it binds no one.
 - *Reading against step 8:* the step found that where duties to report early word work, no one but the reporter gets
-  the say on an event, and that a public body holds instead a file on the reporter opened before any event and a rule
-  that sends the reporter's doubt on, on a clock; at the maker's door neither existed. The moves of these days keep
-  that shape. The Prime Minister's guardrails ask the makers to report incidents quickly but name no receiver, no
-  clock and no file, and bind no one; the AI Security Institute can test only the models developers give it, a file
-  the maker opens; the government asks the Lords to drop the review that was to weigh the Institute's powers. The
+  the say on an event, and that a public body holds instead a file on the reporter opened before any event (in 7 of 8) and, in 4 of 8, a rule
+  that sends the reporter's doubt on; at the maker's door the only files were the maker's own and one code held such a rule. The moves of these days keep
+  that shape. The Prime Minister's guardrails ask the makers to report incidents quickly but say not to whom or by
+  when, open no file and bind no one; the AI Security Institute can test only the models developers give it, a file
+  the maker opens; the government asks the Lords to swap the review that was also to weigh the Institute's powers for a statement on essential activities. The
   nearest to a public say before the harm is a maker's proposal: Anthropic's chief executive would have government
   able to block internal frontier training under an administrative process and have makers publicly disclose serious
-  incidents, internal deployments included; OpenAI's standards would need judgment and name no one to judge. None of
-  these texts opens a file on a developer before any event or puts a clock on a maker's open doubt.
+  incidents, internal deployments included; OpenAI's standards would need judgment and name no one to judge. Only Anthropic's
+  chief executive would have the law look into a model before any event, by mandatory testing; none puts a clock on a maker's open doubt.
