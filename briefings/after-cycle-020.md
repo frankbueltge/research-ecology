@@ -1,7 +1,7 @@
 # The world beside the programme: after cycle 020
 
 *Written 2026-12-01 for the convening after cycle 020, the step that ends the programme's plan. Read against its
-sources by a second session on the same day (see Checked). It is not the source of a step ([`programme/PLAN.md`](../programme/PLAN.md)); it keeps
+sources by a second session on the same day (see Checked). It is not the source of a step ([`programme/PLAN.md`](../programme/archive/2026-11-08-who-controls-advanced-ai/PLAN.md)); it keeps
 the map current for Common Ground's watchlist, Ducking and Third Reading. Attention is the house's one count: `npm run
 briefing:attention` in frankbueltge.de over Common Ground's 30 day files 2026-11-02 to 2026-12-01 (38,417 signals), by
 Third Reading's rule: **loud** means it converged on a day, **quiet** ten signals or more, **absent** fewer. Quiet means

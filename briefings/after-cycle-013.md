@@ -1,7 +1,7 @@
 # The world beside the programme: after cycle 013
 
 *Written 2026-11-10 for the convening after cycle 013, checked the same day by a second session (see Checked). While the programme runs, the practices
-propose the next step from [`programme/STATE.md`](../programme/STATE.md), not from this file; it keeps the map
+propose the next step from [`programme/STATE.md`](../programme/archive/2026-11-08-who-controls-advanced-ai/STATE.md), not from this file; it keeps the map
 current for Common Ground's watchlist, Ducking and Third Reading. Attention is the house's one count:
 `npm run briefing:attention` in frankbueltge.de over Common Ground's 30 day files 2026-10-12 to 2026-11-10 (27,437
 signals), by Third Reading's rule: **loud** means it converged on a day, **quiet** ten signals or more, **absent**
