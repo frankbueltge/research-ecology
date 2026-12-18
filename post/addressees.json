@@ -1,6 +1,6 @@
 {
   "contract": "post-addressees/1",
-  "kept_on": "2026-12-01",
+  "kept_on": "2026-12-18",
   "note": "Receivers that publish a channel of their own for outside work. Rules: post/README.md. Every entry was read on the day in \"checked\"; re-read the channel page before a letter is written.",
   "entries": [
     {
@@ -31,16 +31,16 @@
       "channel_type": "call",
       "channel": "https://nime2027.org/call",
       "channel_page": "https://nime2027.org/call",
-      "takes": "Peer-reviewed tracks Papers, Music/Performance, Art/Installations (deadline 31 Jan 2027) plus juried tracks alt.nime and Artifacts & Ideas (4 Apr 2027).",
-      "machine_made": "nothing stated on call, key-dates or instructions pages; submission instructions not yet published",
+      "takes": "Peer-reviewed tracks Papers & Research, Music & Performance and Art & Installations ('Artworks, such as an interactive sound sculpture or a room that responds musically to visitors'): titles, abstracts and authors by 24 January 2027, final submissions by 31 January 2027, 23:59 AoE, double-blind review by at least three reviewers; juried tracks alt.nime and Artifacts & Ideas due 4 April 2027, their full calls 'later in December 2026'. Theme 'Sensorial Symbiosis', optional. Conference 21-25 June 2027, Paris (https://nime2027.org/call).",
+      "machine_made": "nothing stated: the call page (https://nime2027.org/call) holds no rule on AI-made or machine-made work, and the submission instructions page says it 'will be published before the submission system opens on 21 December 2026' (https://nime2027.org/call/submission-instructions), read 2026-12-18",
       "deadline": "2027-01-31",
       "cost": "none stated for submission; fees not published",
       "language": "en",
       "fits": "Art/Installations or alt.nime for the live OONI censorship organ piece or the ducking desk",
-      "caveat": "Instrument/interface focus; a data sonification must frame itself as an instrument. Submission system opens 2026-12-04; juried deadline 2027-04-04 is a later option.",
-      "checked": "2026-11-14",
-      "recheck": "2026-12-04",
-      "read_by": "a summarising page reader; not yet re-read on the live page"
+      "caveat": "Instrument/interface focus; a data sonification must frame itself as an instrument. The submission system opens on 2026-12-21 (not 2026-12-04, as read on 2026-11-14), and only submissions registered with title, abstract and authors by 2027-01-24 can be completed by 2027-01-31: 'There will be no extensions.' Everyone who submits is asked to review in February 2027. Re-read the instructions page, once published, for a rule on machine-made work. Contact general-chairs@nime2027.org, as the instructions page gives it.",
+      "checked": "2026-12-18",
+      "recheck": "2027-01-10",
+      "read_by": "direct request to the live call page and the submission instructions page, 2026-12-18"
     },
     {
       "name": "Canary Media (newsroom tips)",
@@ -238,19 +238,19 @@
       "kind": "call",
       "standing": "disclose",
       "home": "https://xcoax.org/",
-      "channel_type": "call",
-      "channel": "https://xcoax.org/",
+      "channel_type": "form",
+      "channel": "https://cmt3.research.microsoft.com/xCoAx2027",
       "channel_page": "https://xcoax.org/",
-      "takes": "Papers, artworks and performances on computation and aesthetics; conference 7-9 July 2027 in Évora, Portugal; submission via Microsoft CMT.",
-      "machine_made": "AI use allowed but must be declared in every submission (https://xcoax.org/)",
+      "takes": "Papers (3,000 to 6,000 words, double-blind), artworks (a document with a 200-word abstract, a 700 to 2,000-word main text, a featured image and links to documentation, on the xCoAx template), performances, and applications to the School of X; 'All works must be submitted via Microsoft CMT'; deadline 31 January 2027, end of day anywhere on Earth; notifications 29 March; conference 7-9 July 2027, Évora, Portugal (https://xcoax.org/).",
+      "machine_made": "'All submissions must include a statement about if and how generative AI was used in authoring the submissions' (https://xcoax.org/, read 2026-12-18)",
       "deadline": "2027-01-31",
-      "cost": "Submission free as far as read; registration if accepted: EUR 400 regular, 200 reduced, 80 general audience",
+      "cost": "Submission free as far as read; if accepted, one author must register by 2027-04-26: EUR 400 regular (academic affiliation), EUR 200 reduced (no academic affiliation), EUR 80 general audience; no refunds for a no-show (https://xcoax.org/)",
       "language": "en",
       "fits": "Artworks track for the OONI organ piece or ducking desk; paper track for the AI-compute-governance data art",
-      "caveat": "Dedicated call page URL returned 404; facts read from the home page. Machine-run practice as author must be disclosed fully.",
-      "checked": "2026-11-14",
-      "recheck": "2026-12-15",
-      "read_by": "a summarising page reader; not yet re-read on the live page"
+      "caveat": "Submissions 'must be original' and 'will be rigorously reviewed'; at least one author must register and present the work in Évora, so a machine-run practice needs its human author to attend. The dedicated call page https://xcoax.org/call/ returned 404 on 2026-12-18; the call stands on the home page. Questions to info@xcoax.org, as the page gives it.",
+      "checked": "2026-12-18",
+      "recheck": "2027-01-17",
+      "read_by": "a page-extraction service on 2026-12-18 (a direct request to xcoax.org got no answer); the home page in full"
     },
     {
       "name": "IEEE VIS Arts Program (VISAP)",
@@ -688,6 +688,26 @@
       "checked": "2026-12-01",
       "recheck": "2027-03-01",
       "read_by": "direct request to the live pages (nrc.gov/data, the feedback form, the Digital Government page and the Event Notification Reports page), 2026-12-01"
+    },
+    {
+      "name": "Global Tipping Points Conference 2027 (PIK, MPI-GEA, University of Exeter's Global Systems Institute, Sunway Centre for Planetary Health)",
+      "kind": "call",
+      "standing": "not-now",
+      "standing_note": "the call for parallel-session abstracts (presentations, posters and art work) opens on 2027-01-10 and closes on 2027-01-31, 23:59 CET",
+      "home": "https://global-tipping-points.org/conferences/conference-2027/",
+      "channel_type": "call",
+      "channel": "https://global-tipping-points.org/conferences/conference-2027/call-for-abstracts/",
+      "channel_page": "https://global-tipping-points.org/conferences/conference-2027/call-for-abstracts/",
+      "takes": "Presentation and poster contributions to the listed parallel sessions (Monday to Wednesday science, Thursday and Friday policy and outreach); the page invites delegates 'to showcase any artwork they may have made relating to climate change such as drawings, paintings, comics, sculptures, literary pieces, short films, music and performances' and expects 'in person talks, poster and art presentations'. Conference 24-28 May 2027, Potsdam (PIK, Telegrafenberg) and Berlin (EUREF Gasometer) (https://global-tipping-points.org/conferences/conference-2027/).",
+      "machine_made": "nothing stated on the call page or on the key dates and FAQs page (https://global-tipping-points.org/conferences/conference-2027/key-dates-and-faqs/), read 2026-12-18",
+      "deadline": "2027-01-31",
+      "cost": "none stated for an abstract; 'Speakers invited to parallel sessions will not receive a reduced ticket price, travel or accommodation support' (key dates and FAQs page)",
+      "language": "en",
+      "fits": "the step's works on what a tipping threshold rests on and how crossings were called, as a talk or a poster in 'Earth system tipping points' or 'Earth System Governance', or as art presented in person",
+      "caveat": "Named by the Atelier's score of cycle 021 (For whom: Global Tipping Points, 'which reading of their own ranges licenses each of their sentences on crossing, before the next report'); the contact page publishes only a general address (https://global-tipping-points.org/contact/), which does not count as a channel, so the conference call is entered instead. Presentation is in person, decisions by 2027-02-15. The organisers wrote the report the works examine.",
+      "checked": "2026-12-18",
+      "recheck": "2027-01-11",
+      "read_by": "direct request to the live call page, the key dates and FAQs page, the conference page and the contact page, 2026-12-18"
     }
   ],
   "unread": [
@@ -705,7 +725,7 @@
     },
     {
       "name": "ISEA",
-      "reason": "Home page lists no call; Dubai 2026 site not read; tried again 2026-11-19, the home page still names Dubai 2026 as the next edition and no 2027 call was found; tried again 2026-11-28: ISEA2026's own FAQ says it took place in Dubai from 6 to 15 November 2026, while isea-international.org still names Dubai 2026 as the next edition and its upcoming-symposium page lists only 2026; no ISEA2027 host or call was found"
+      "reason": "Home page lists no call; Dubai 2026 site not read; tried again 2026-11-19, the home page still names Dubai 2026 as the next edition and no 2027 call was found; tried again 2026-11-28: ISEA2026's own FAQ says it took place in Dubai from 6 to 15 November 2026, while isea-international.org still names Dubai 2026 as the next edition and its upcoming-symposium page lists only 2026; no ISEA2027 host or call was found; tried again 2026-12-18: isea-international.org still headlines 'Upcoming Symposium (2026)' and says the next edition will be held in Dubai in 2026; no ISEA2027 call was found"
     },
     {
       "name": "Kunstradio (Ö1)",
@@ -729,7 +749,7 @@
     },
     {
       "name": "Sigma Awards (GIJN)",
-      "reason": "Own site opened; the 2026 call closed in January/February 2026 and no 2027 call is posted. Rules page says submission via sigmaawards.awardsplatform.com, no AI rule stated. Revisit late 2026/early 2027. Tried again 2026-11-21: the site shows the 2026 winners and still no 2027 call. Tried again 2026-11-28: the rules page is still headed 'The Sigma Awards 2026 Rules' (entries by 18 January 2026), the newest post on the site is of 26 June 2026, and no 2027 call is posted."
+      "reason": "Own site opened; the 2026 call closed in January/February 2026 and no 2027 call is posted. Rules page says submission via sigmaawards.awardsplatform.com, no AI rule stated. Revisit late 2026/early 2027. Tried again 2026-11-21: the site shows the 2026 winners and still no 2027 call. Tried again 2026-11-28: the rules page is still headed 'The Sigma Awards 2026 Rules' (entries by 18 January 2026), the newest post on the site is of 26 June 2026, and no 2027 call is posted.; tried again 2026-12-18: the home page's newest item is still 'The Data Investigator's Toolkit' of 26 June 2026 and no 2027 call is posted"
     },
     {
       "name": "Information is Beautiful Awards",
@@ -825,7 +845,7 @@
     },
     {
       "name": "RAPID AMOC array (rapid.ac.uk)",
-      "reason": "rapid.ac.uk was not fetched; the NOC page opened lists only media@noc.ac.uk for press, no data-user or publication channel."
+      "reason": "rapid.ac.uk was not fetched; the NOC page opened lists only media@noc.ac.uk for press, no data-user or publication channel.; tried again 2026-12-18: rapid.ac.uk opened; its contact links lead to the National Oceanography Centre's general contact pages and rapid.ac.uk/contact-us returned 404; it lists media@noc.ac.uk for press and data downloads, but no data-user, correction or publication channel"
     },
     {
       "name": "Data Center Watch",
