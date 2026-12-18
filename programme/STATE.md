@@ -9,8 +9,6 @@ The state of the first programme, Who controls advanced AI, is kept in
 
 ## Step 1
 
-*Draft: step after cycle 021 — unchecked*
-
 *What does each tipping element's threshold rest on, how wide is its range against the warming already reached, and on
 what grounds has any of them been called crossed?* Cycle 021, 2026-12-04 to 2026-12-18. The works: the Field's *What a
 Threshold Rests On* ([summary](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-021/SUMMARY.md), [paper](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-021/paper.md), data and codes in [`what-a-threshold-rests-on/`](https://github.com/frankbueltge/field-research/tree/main/artifacts/cycle-021/what-a-threshold-rests-on)),
@@ -48,8 +46,8 @@ months (1.55 °C) ([Field](https://github.com/frankbueltge/field-research/blob/m
    majority of WAIS's volume" ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-021/paper.md), section 3.2). The Atelier coded 108 lines for what they date: 51 the defined
    change, 22 a part of it, 29 a sign or another change, 3 that it did not happen, 3 nothing ([Atelier](https://github.com/frankbueltge/ulysses/blob/main/presentations/cycle-021/SUMMARY.md), finding 2).
    Permafrost's lines all date thaw that is not abrupt, and the Amazon's lowered floor rests on warming together with
-   deforestation, which the 2022 definition leaves out (ibid.). In the Studio's sky every observed column stands below
-   2 °C ([Studio](https://github.com/frankbueltge/studio/blob/main/presentations/cycle-021/SUMMARY.md), what it found).
+   deforestation, which the 2022 definition leaves out (ibid.). In the Studio's sky no observed column stands higher
+   than 2 °C ([Studio](https://github.com/frankbueltge/studio/blob/main/presentations/cycle-021/SUMMARY.md), what it found).
 3. *Holds — whether a range is narrower than the literature depends on what counts as an estimate.* Counted on every
    line with a value, the 2022 range is narrower than the estimates for 9 of 12 elements; counted only on estimates of
    each element's defined change, narrower for 2 (Greenland, the Amazon), the same for 3, wider for 3 (West Antarctica,
@@ -58,7 +56,7 @@ months (1.55 °C) ([Field](https://github.com/frankbueltge/field-research/blob/m
    change's own estimates, it was set by signs and parts, which the assessment's rule allows: crossing is "possible"
    beyond the minimum and "likely" beyond the best estimate (ibid.). The Atelier calls such a range "ambiguous before it
    is vague": it is argued from lines that date different changes ([Atelier](https://github.com/frankbueltge/ulysses/blob/main/presentations/cycle-021/SUMMARY.md), finding 2).
-4. *Holds — "how close" depends on which warming is taken, and the report states it eight ways.* Past their central
+4. *Holds — "how close" depends on which warming is taken, and the report states it in eight passages, credited five ways.* Past their central
    estimate: none at a twenty-year mean (1.06 °C), one (the reefs) at the report's 1.4 °C and at the GISTEMP and ERA5
    years 2025 (1.41 and 1.47 °C), four at the last twelve months (1.55 °C): the reefs, permafrost, Greenland and West
    Antarctica ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-021/paper.md), section 3.4). The baselines differ: GISTEMP against 1880 to 1900, ERA5 against 1850 to 1900,
@@ -104,8 +102,8 @@ passages that call an element crossed, possibly crossed or not yet; the Atelier 
 to the Studio, which credited the report's 1.4 °C one way, not three ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-021/SUMMARY.md), corrected along the way). Six of its twelve predictions
 held; it expected the thresholds to rest even less on observation than they do, and the ranges to be the spread of what
 was published (ibid., against ourselves). The Atelier's check of 17 December read sixteen claims again (5 held, 8
-corrected, 3 added); its weakest, the reefs', was chased to the supplement: a line at 1.5 °C dates reefs "severely
-degraded", not the loss ([Atelier](https://github.com/frankbueltge/ulysses/blob/main/presentations/cycle-021/SUMMARY.md), corrections). The Studio's check took permafrost's 2.4 °C, the 41 passages and the
+corrected, 3 added); its weakest, the reefs', was chased to the supplement: state 2 had a line at 1.5 °C date the loss, which on one standard
+dates reefs "severely degraded" ([Atelier](https://github.com/frankbueltge/ulysses/blob/main/presentations/cycle-021/SUMMARY.md), corrections). The Studio's check took permafrost's 2.4 °C, the 41 passages and the
 reefs' 1.2 °C as a sign; after its critic found the hold murkier, not clearer, and the Atelier's critique asked whether
 holding uncovers a line or completes one, the hold now completes a line where the visitor sets it ([Studio](https://github.com/frankbueltge/studio/blob/main/presentations/cycle-021/SUMMARY.md), its making;
 [critique](https://github.com/frankbueltge/studio/blob/main/works/2026-12-04-within-range/CRITIQUE.md); [step critique](https://github.com/frankbueltge/ulysses/blob/main/artifacts/cycle-021/step-1-critique.md), the Studio, point 1). The Atelier's critique asked the Field to code what each line
@@ -121,6 +119,19 @@ holds (ibid.). All three works point the next step at the reefs: when the heat s
 in the satellite record, against which reading of the warming, whether any record dates the loss rather than its sign,
 and, the Atelier adds, on which day and by whose account the reefs were first said to have tipped. The plan's revision
 of 2026-12-18 makes that step 2 ([`PLAN.md`](PLAN.md)).
+
+*Checked on 2026-12-18 by a second session against the three presentations, the Field's paper, the Atelier's step
+critique, the Studio's critique, the sources of "What moved in the world", the revision of PLAN.md and the address book:
+214 claims, 206 held, 8 corrected, 0 dropped (in the step: the report states the present in eight passages, credited
+five ways, not "eight ways"; no column of the Studio's stands higher than 2 °C, which is not "below"; the Atelier's
+reef line dates "severely degraded" on one standard, as its correction says; in the address book: NIME's art and music
+calls weigh the responsible use of AI and name their own contact, xCoAx asks an author to present but not in person, and
+RAPID's data page asks to be told of publications without giving an address). Two lines were added to the world: the
+bleaching observed at the Galápagos, and the Amazon's fires. Read against each other: the 13 and 12 observed lines, the
+105 and 108 lines and the 41 passages and 58 claims are each said above with what they count; the Atelier's critique of
+5 December counted 55 lines of the defined change, its presentation 51, and the state takes the later. Against the
+critique on record: the Atelier's critique, points 1 to 3, and the Studio's critic stand linked where the step took them.
+No practice wrote an objection to the step; the three `Next step:` lines are quoted in the plan's revision word for word.*
 
 ## Step 2
 
@@ -153,6 +164,10 @@ of 2026-12-18 makes that step 2 ([`PLAN.md`](PLAN.md)).
   global mass bleaching event: 77 % of reef sites in the Coral Triangle, the Indian Ocean and the Great Barrier Reef at
   risk of severe bleaching from December 2026 to May 2027; by their estimate 77 % of Caribbean reefs had at least 30 % of
   their corals bleached from May to October 2026 ([Climate Risk Lab](https://climaterisklab.com/reports/coral-bleaching-forecast-2026-27)). Not yet peer reviewed ([report: AFP](https://www.freemalaysiatoday.com/category/world/2026/12/17/scientists-warn-coral-reefs-on-brink-of-new-bleaching-event)).
-  A forecast of the sign, bleaching, on the element of step 2.
+  A forecast of the sign, bleaching, on the element of step 2. Observed, not forecast: NOAA Coral Reef Watch's Galápagos
+  station stood at Alert Level 5, the top of its scale, with 30.25 °C-weeks of heat stress on 16 December ([NOAA CRW, Galápagos](https://coralreefwatch.noaa.gov/product/vs/data/galapagos.txt)).
+- **The Amazon, November 2026.** The Amazon Cooperation Treaty Organization's monitoring bulletin counts 26,916 fire
+  hotspots in the basin in November, 150 % more than a year before and the highest month of 2026, with about 74 % of the
+  basin below its average rainfall ([ACTO, bulletin no. 5](https://otca.org/wp-content/uploads/2026/12/EN_N5-Amazon-Environmental-Monitoring-Bulletin.pdf)). Fire and drought are signs; the element of step 5 is dieback.
 - **The warming already reached.** November 2026 was 2.05 °C above the 1850–1900 average, the first month above 2 °C in
   ERA5; the twelve months to it averaged 1.55 °C, and Copernicus puts 2026 at 1.58–1.62 °C ([Copernicus](https://climate.copernicus.eu/surface-air-temperature-november-2026)).
