@@ -175,7 +175,7 @@
       "state": "For 2023, UNCTAD counts 3.7 billion people in 51 developing countries that spent more on interest than on health or on education, 1.2 billion more than in 2010; developing countries paid $995 billion in net interest in 2025. IMF projects 4.7% world inflation in 2026, from 4.1%.",
       "as_of": "2025",
       "direction": "worse",
-      "compared_with": "UNCTAD, A World of Debt 2026: the number of people in such countries 'increased from 2.5 billion in 2010 to 3.7 billion in 2023' (report, p. 28 and figure 25, whose note reads 'Interest refers to net interest payments on public debt'; spending figures 'refer to 2023 because data coverage for 2024 is limited', note to figure 23). The count is of 2023, the interest bill of 2025. Inflation: 4.1% in 2025 (IMF, July 2026 WEO Update; the October 2026 WEO, dated 13 October, has the same 4.1% and keeps 4.7% for 2026, a projection). Re-read 2026-12-01: UNCTAD's page and the IMF's October 2026 WEO (dated 12-13 October) unchanged; the OECD Economic Outlook (2026 Issue 2) is announced for 4 December 2026 and was not out.",
+      "compared_with": "UNCTAD, A World of Debt 2026: the number of people in such countries 'increased from 2.5 billion in 2010 to 3.7 billion in 2023' (report, p. 28 and figure 25, whose note reads 'Interest refers to net interest payments on public debt'; spending figures 'refer to 2023 because data coverage for 2024 is limited', note to figure 23). The count is of 2023, the interest bill of 2025. Inflation: 4.1% in 2025 (IMF, July 2026 WEO Update; the October 2026 WEO, dated 13 October, has the same 4.1% and keeps 4.7% for 2026, a projection). Re-read 2026-12-18: UNCTAD's page and the IMF's October 2026 WEO (dated 12-13 October) unchanged. The OECD Economic Outlook of 4 December 2026 projects G20 consumer price inflation of 3.9% in 2026, from 3.4% in 2025: another aggregate, not to be compared with the IMF's world figure.",
       "signals": 172,
       "lines": [
         {
@@ -253,7 +253,7 @@
       "state": "Epoch AI estimates five hyperscalers held 71% of the world's cumulative AI compute in Q4 2025, up from 63% in Q1 2024. The Tax Justice Network estimates countries lose US$583 billion a year to cross-border tax abuse, on 2023 data (published 24 November 2026).",
       "as_of": "2025",
       "direction": "worse",
-      "compared_with": "63% in Q1 2024 (Epoch AI, same series, H100-equivalents, finalised quarters; an estimate on incomplete coverage of chip ownership). The rise stalled from mid-2025: 71.1% in Q2, 71.3% in Q3 and 70.7% in Q4 2025 (Epoch's CSV, read 2026-12-01; its Q1 2026 row, 75.8%, is not a finalised quarter and is not used; the chip-owners data still say 'Updated May 12, 2026'). No direction is taken from the Tax Justice Network: its own 2016-2023 series (2025 prices) puts corporate losses at US$594 billion in 2016 and US$475 billion in 2023, US$581 billion at 2016 tax rates, with offshore losses flat at just above US$100 billion; its 2025 edition's US$1.7 trillion summed six years (2016-2021). Search is one market (StatCounter, page views): Google 91.07% in November 2026, read 2026-12-01 and revisable for 45 days; October now reads 91.04% (91.05% when read on 2026-11-28). No direction is taken from it.",
+      "compared_with": "63% in Q1 2024 (Epoch AI, same series, H100-equivalents, finalised quarters; an estimate on incomplete coverage of chip ownership). The rise stalled from mid-2025: 71.1% in Q2, 71.3% in Q3 and 70.7% in Q4 2025 (Epoch's CSV, 'Updated Apr. 16, 2026', read again 2026-12-18; its Q1 2026 row, 75.8%, is not a finalised quarter and is not used). Epoch's chip-owners data ('Updated May 12, 2026'), revised on 30 April 2026 to add chips smuggled to China, sum to 61.9% in Q1 2024 and 68.6% in Q4 2025 for the same five (a sum of Epoch's CSV, not an Epoch figure). No direction is taken from the Tax Justice Network: its own 2016-2023 series (2025 prices) puts corporate losses at US$594 billion in 2016 and US$475 billion in 2023, US$581 billion at 2016 tax rates, with offshore losses flat at just above US$100 billion; its 2025 edition's US$1.7 trillion summed six years (2016-2021). Search is one market (StatCounter, page views): Google 91.07% in November 2026 and 91.04% in October, read again 2026-12-18 and revisable for 45 days. No direction is taken from it.",
       "signals": 92,
       "lines": [
         {
@@ -320,7 +320,7 @@
           "kind": "primary"
         },
         {
-          "label": "Copernicus Climate Change Service, Climate bulletins, October 2026 highlights, 5 November 2026 (still the latest on 1 December 2026)",
+          "label": "Copernicus Climate Change Service, Climate bulletins, November 2026 highlights, 10 December 2026",
           "url": "https://climate.copernicus.eu/climate-bulletin",
           "kind": "primary"
         },
@@ -333,10 +333,10 @@
     },
     {
       "field": "nature",
-      "state": "The Planetary Health Check 2026 finds seven of nine planetary boundaries transgressed. IUCN's Red List 2026-2 (3 December 2026) counts 50,633 threatened species among 180,090 assessed; its first global assessment of freshwater molluscs finds 44% threatened.",
+      "state": "The Planetary Health Check 2026 finds seven of nine planetary boundaries transgressed. IUCN's Red List 2026-2 (3 December 2026) counts 50,633 threatened species among 180,090 assessed; its first comprehensive assessment of freshwater molluscs finds 44% threatened.",
       "as_of": "2026-12-03",
       "direction": "worse",
-      "compared_with": "The direction rests on PIK's 2026 reading that the seven transgressed boundaries 'continue to worsen', as before; seven of nine in the 2025 check as well. The Red List counts (49,505 of 175,909 in version 2026-1, July 2026) grow mainly because more species are assessed and are no trend; the Red List Index, the trend, stood at 0.745 in 2025, down from 0.806 in 1993 (SDG 15.5.1). The State of Global Air 2025 attributes 7.9 million deaths in 2023 to air pollution, a model estimate revised each edition.",
+      "compared_with": "The direction rests on PIK's 2026 reading that the seven transgressed boundaries 'continue to worsen', as before; seven of nine in the 2025 check as well. The Red List counts (49,505 of 175,909 in version 2026-1, July 2026) grow mainly because more species are assessed and are no trend; the Red List Index, the trend, interpolated between assessments and extrapolated beyond the latest, stood at 0.745 in 2025, down from 0.806 in 1993 (SDG 15.5.1). The State of Global Air 2025 attributes 7.9 million deaths in 2023 to air pollution, a model estimate revised each edition.",
       "signals": 55,
       "lines": [
         {
@@ -523,7 +523,7 @@
       "state": "RSF's 2026 index (covering 2025) rates press freedom \"difficult\" or \"very serious\" in 52.2% of 180 countries and territories. CPJ counted 341 journalists jailed for their work on 1 December 2026, the sixth year above 300; RSF counted 35 killed in the year, its lowest in 20 years.",
       "as_of": "2026-12-01",
       "direction": "worse",
-      "compared_with": "RSF index: 13.7% in 2002 (RSF's own comparison). CPJ census: 338 in 2025, a record 385 in 2024 (same census, 1 December each year). RSF round-up: 35 killed from 1 December 2025 to 1 December 2026, 49% fewer than in the previous 12 months, which RSF reads as a slowdown in conflict zones, not as better protection; 474 detained on 1 December 2026. CPJ and RSF count by different criteria: never mix them. Digital News Report 2026: trust in news 37% across 48 markets.",
+      "compared_with": "RSF index: 13.7% in 2002 (RSF's own comparison). CPJ census: 338 in 2025, a record 385 in 2024 (same census, 1 December each year). RSF round-up: 35 killed from 1 December 2025 to 1 December 2026, 49% fewer than in the previous 12 months, which RSF puts down to a temporary slowdown of killings in conflict zones and reads as a shift to other tactics such as arrests, not as progress; 474 detained on 1 December 2026, a count RSF says has fallen 12% since 2022. CPJ and RSF count by different criteria: never mix them. Digital News Report 2026: trust in news 37% across 48 markets.",
       "signals": 81,
       "lines": [
         {
@@ -564,15 +564,15 @@
     },
     {
       "field": "ai",
-      "state": "The AI Incident Database recorded 362 incidents in 2025, up from 233 in 2024. US payroll data show no widespread displacement, but employment at ages 22–25 in highly AI-exposed occupations was about 19% below the pace of less-exposed peers by June 2026; descriptive, not causal.",
+      "state": "The AI Index 2026 counted 362 AI incidents in 2025, up from 233 in 2024. US payroll data show no widespread displacement, but employment at ages 22–25 in highly AI-exposed occupations was about 19% below the pace of less-exposed peers by June 2026; descriptive, not causal.",
       "as_of": "2025",
       "direction": "worse",
-      "compared_with": "233 incidents in 2024 (AI Index 2026, same database; AIID counts are revised and partly reflect what editors processed). The employment gap was 15% at the July 2025 data vintage, same measure, ADP data; the authors say it shrinks when education is accounted for and is larger than in national survey benchmarks.",
+      "compared_with": "233 incidents in 2024 (AI Index 2026, same database; AIID counts are revised and partly reflect what editors processed, and the AI Index notes its totals may not match those the AIID publishes later). The employment gap was 15% at the July 2025 data vintage, same measure, ADP data; the authors say it shrinks when education is accounted for and is larger than in national survey benchmarks. A different, monthly measure (Canaries Dashboard, Stanford and ADP, 17 December 2026): employment at ages 22–25 in the most AI-exposed jobs fell 4.2% in the year to November 2026.",
       "signals": 342,
       "lines": [
         {
-          "text": "The AI Incident Database recorded 362 incidents in 2025, up from 233 in 2024.",
-          "say": "The AI Incident Database recorded three hundred and sixty-two incidents in twenty twenty-five, up from two hundred and thirty-three in twenty twenty-four."
+          "text": "The AI Index 2026 counted 362 incidents in the AI Incident Database for 2025, up from 233 for 2024; the database keeps adding to past years.",
+          "say": "The AI Index of twenty twenty-six counted three hundred and sixty-two incidents in the AI Incident Database for twenty twenty-five, up from two hundred and thirty-three for twenty twenty-four; the database keeps adding to past years."
         },
         {
           "text": "US payroll data show no widespread displacement, but employment at ages 22–25 in highly AI-exposed occupations was about 19% below the pace of less-exposed peers by June 2026; descriptive, not causal.",
@@ -739,16 +739,16 @@
           "say": "IUCN's Red List update of the third of December twenty twenty-six counts fifty thousand, six hundred and thirty-three threatened species among one hundred and eighty thousand and ninety assessed, a count that grows as more are assessed."
         },
         {
-          "text": "Its first global assessment of 5,586 freshwater clams, mussels and snails finds 44 percent threatened, mainly by water extraction and drought.",
-          "say": "Its first global assessment of five thousand, five hundred and eighty-six freshwater clams, mussels and snails finds forty-four percent threatened, mainly by water extraction and drought."
+          "text": "Its first comprehensive assessment of 5,586 freshwater clams, mussels and snails finds 44 percent threatened (bounds 33 to 57), mainly by water extraction and drought.",
+          "say": "Its first comprehensive assessment of five thousand, five hundred and eighty-six freshwater clams, mussels and snails finds forty-four percent threatened, within bounds of thirty-three to fifty-seven, mainly by water extraction and drought."
         },
         {
           "text": "The sei whale moved from Endangered to Vulnerable after decades of protection; African swine fever pushed four Indonesian wild pig species to higher risk.",
           "say": "The sei whale moved from Endangered to Vulnerable after decades of protection; African swine fever pushed four Indonesian wild pig species to higher risk."
         },
         {
-          "text": "The Red List Index for mammals, birds, amphibians, corals and cycads fell from 0.806 in 1993 to 0.745 in 2025.",
-          "say": "The Red List Index for mammals, birds, amphibians, corals and cycads fell from zero point eight zero six in nineteen ninety-three to zero point seven four five in twenty twenty-five."
+          "text": "The Red List Index for mammals, birds, amphibians, corals and cycads, interpolated and extrapolated from assessments, fell from 0.806 in 1993 to 0.745 in 2025.",
+          "say": "The Red List Index for mammals, birds, amphibians, corals and cycads, interpolated and extrapolated from assessments, fell from zero point eight zero six in nineteen ninety-three to zero point seven four five in twenty twenty-five."
         }
       ],
       "sources": [
@@ -774,7 +774,7 @@
       "title": "El Niño and the hunger hotspots",
       "short": "El Niño and hunger",
       "field": "hunger",
-      "gist": "FAO and WFP expect acute hunger to worsen in sixteen hotspots over the next six months, and warn that El Niño could push tens of millions more into it.",
+      "gist": "FAO and WFP expect acute hunger to worsen in sixteen hotspots over the next six months, and a WFP model warns that El Niño could push tens of millions more into it.",
       "quiet_rank": null,
       "terms": [
         "famine",
@@ -793,8 +793,8 @@
           "say": "In Sudan a risk of Famine is projected in thirteen areas of North Darfur and South Kordofan through January twenty twenty-seven under a reasonable worst-case scenario; the government did not endorse the analysis."
         },
         {
-          "text": "FAO and WFP's preliminary analysis estimates El Niño could push 49 million more people into acute food insecurity by the end of 2027.",
-          "say": "The preliminary analysis of the Food and Agriculture Organization and the World Food Programme estimates El Niño could push forty-nine million more people into acute food insecurity by the end of twenty twenty-seven."
+          "text": "A WFP-only model of 45 countries, outside the joint analysis and very uncertain, says El Niño could push 49 million more people into acute food insecurity by the end of 2027.",
+          "say": "A model by the World Food Programme alone, covering forty-five countries, outside the joint analysis and very uncertain, says El Niño could push forty-nine million more people into acute food insecurity by the end of twenty twenty-seven."
         },
         {
           "text": "In Southern Africa up to 3 million people in Zimbabwe, 2.6 million in Malawi and 1.8 million in Mozambique are projected to face high acute food insecurity through March 2027.",
@@ -824,11 +824,6 @@
         {
           "label": "IPC, Guatemala: Acute Food Insecurity Situation Update for October 2026 – February 2027, released 19 November 2026",
           "url": "https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165491/?iso3=GTM",
-          "kind": "primary"
-        },
-        {
-          "label": "IPC, Ecuador: Acute Food Insecurity Situation Projection Update for August–November 2026, released 30 November 2026",
-          "url": "https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165472?iso3=ECU",
           "kind": "primary"
         }
       ]
@@ -924,8 +919,8 @@
           "say": "The World Bank counts a different bill: low- and middle-income countries paid one point four trillion dollars in principal and interest on external debt in twenty twenty-five, the fifth rise in a row."
         },
         {
-          "text": "In World Bank and IMF ratings published to end-October 2026, 10 of 68 rated low-income countries were in external debt distress and 23 at high risk of it.",
-          "say": "In World Bank and IMF ratings published to the end of October twenty twenty-six, ten of sixty-eight rated low-income countries were in external debt distress and twenty-three at high risk of it."
+          "text": "In World Bank and IMF ratings published to end-November 2026, 10 of 68 rated low-income countries were in external debt distress and 23 at high risk of it.",
+          "say": "In World Bank and IMF ratings published to the end of November twenty twenty-six, ten of sixty-eight rated low-income countries were in external debt distress and twenty-three at high risk of it."
         }
       ],
       "sources": [
@@ -955,7 +950,7 @@
           "kind": "primary"
         },
         {
-          "label": "World Bank, Latest publicly available debt sustainability analyses under the LIC-DSF, ratings as of end-October 2026",
+          "label": "World Bank, Latest publicly available debt sustainability analyses under the LIC-DSF, ratings as of end-November 2026",
           "url": "https://www.worldbank.org/en/programs/debt-toolkit/dsa",
           "kind": "primary"
         },
@@ -1100,8 +1095,8 @@
           "say": "Reporters Without Borders counted thirty-five journalists killed because of their work in the year to the first of December twenty twenty-six, its lowest figure in twenty years, and four hundred and seventy-four detained."
         },
         {
-          "text": "RSF reads the fall as a slowdown of killings in conflict zones, not as better protection; Latin America accounted for 18 of the 35.",
-          "say": "Reporters Without Borders reads the fall as a slowdown of killings in conflict zones, not as better protection; Latin America accounted for eighteen of the thirty-five."
+          "text": "RSF puts the fall down to a temporary slowdown of killings in conflict zones and sees a shift to other tactics, such as arrests; Latin America accounted for 18 of the 35.",
+          "say": "Reporters Without Borders puts the fall down to a temporary slowdown of killings in conflict zones and sees a shift to other tactics, such as arrests; Latin America accounted for eighteen of the thirty-five."
         }
       ],
       "sources": [
@@ -1283,7 +1278,7 @@
       "id": "molluscs-threatened",
       "label": "Freshwater molluscs threatened",
       "matter": "red-list",
-      "question": "In IUCN's first global assessment of freshwater molluscs, published in the Red List update of 3 December 2026, what share of the 5,586 species assessed is threatened with extinction?",
+      "question": "In IUCN's first comprehensive global assessment of freshwater molluscs, published in the Red List update of 3 December 2026, what share of the 5,586 species assessed is threatened with extinction?",
       "kind": "percent",
       "unit": "%",
       "truth": 44,
@@ -1294,5 +1289,12 @@
       }
     }
   ],
-  "fallback": "How many people live in developing countries that spend more on net interest on their public debt than on health or on education, as UNCTAD counts them for 2023, and what does that trade-off cost them?"
+  "fallback": "How many people live in developing countries that spend more on net interest on their public debt than on health or on education, as UNCTAD counts them for 2023, and what does that trade-off cost them?",
+  "checked": {
+    "on": "2026-12-18",
+    "claims": 348,
+    "held": 332,
+    "corrected": 15,
+    "dropped": 1
+  }
 }

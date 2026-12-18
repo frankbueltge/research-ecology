@@ -1,7 +1,7 @@
 # The world beside the programme: after cycle 021
 
-*Written 2026-12-18 for the convening after cycle 021, the first step of the programme on tipping points; unchecked
-until a second session reads it against its sources. It is not the source of a step ([`programme/PLAN.md`](../../programme/PLAN.md)); it keeps
+*Written 2026-12-18 for the convening after cycle 021, the first step of the programme on tipping points. Read
+against its sources by a second session on the same day (see Checked). It is not the source of a step ([`programme/PLAN.md`](../programme/PLAN.md)); it keeps
 the map current for Common Ground's watchlist, Ducking and Third Reading. Attention is the house's one count: `npm run
 briefing:attention` in frankbueltge.de over Common Ground's 30 day files 2026-11-19 to 2026-12-18 (42,782 signals), by
 Third Reading's rule: **loud** means it converged on a day, **quiet** ten signals or more, **absent** fewer. Quiet means
@@ -25,12 +25,12 @@ tipping threshold rests on; matters 1 and 2 say what moved on its subject.*
 | Inequality | World Inequality Lab estimates, 2025: the global top 10% took 53% of income and held 75% of wealth, the bottom half 8% and 2%. The top 0.001% held nearly 6.1% of wealth, up from around 3.8% in 1995. Average income in North America & Oceania is about 13 times Sub-Saharan Africa's. [1](https://wir2026.wid.world/insight/executive-summary/) · [2](https://wir2026.wid.world/www-site/uploads/2026/09/World_Inequality_Report_2026.pdf) | 2025 | unclear | 17 |
 | Concentration of money and power | Epoch AI estimates five hyperscalers held 71% of the world's cumulative AI compute in Q4 2025, up from 63% in Q1 2024. The Tax Justice Network estimates countries lose US$583 billion a year to cross-border tax abuse, on 2023 data (published 24 November 2026). [1](https://epoch.ai/data-insights/hyperscalers-control-most-compute) · [2](https://taxjustice.net/reports/the-state-of-tax-justice-2026/) · [3](https://taxjustice.net/wp-content/uploads/2026/11/State-of-Tax-Justice-2026-report-Tax-Justice-Network.pdf) · [4](https://gs.statcounter.com/search-engine-market-share) | 2025 | worse | 92 |
 | Climate and disasters | November 2026 was 2.05°C above pre-industrial, the first month above 2°C in Copernicus's ERA5 record and the fourth in a row above 1.5°C; the 12 months to it stood at 1.55°C. Copernicus puts 2026 at 1.58–1.62°C, virtually certain above 1.5°C. [1](https://climate.copernicus.eu/surface-air-temperature-november-2026) · [2](https://climate.copernicus.eu/climate-bulletin) · [3](https://wmo.int/secretariat/celeste-saulo/statement-el-nino-forecasts-impacts-and-preparedness) | 2026-11 | worse | 548 |
-| Nature, air and water | The Planetary Health Check 2026 finds seven of nine planetary boundaries transgressed. IUCN's Red List 2026-2 (3 December 2026) counts 50,633 threatened species among 180,090 assessed; its first global assessment of freshwater molluscs finds 44% threatened. [1](https://www.pik-potsdam.de/en/news/latest-news/planetary-health-check-2026-finds-mounting-pressures-across-earth2019s-life-support-systems) · [2](https://www.planetaryhealthcheck.org/) · [3](https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red) · [4](https://www.iucnredlist.org/statistics) · [5](https://www.stateofglobalair.org/news-events/2025/new-state-global-air-2025-report-shows-nearly-nine-ten-global-air-pollution-deaths) · [6](https://www.healthdata.org/sites/default/files/2025-10/soga-2025-report.pdf) | 2026-12-03 | worse | 55 |
+| Nature, air and water | The Planetary Health Check 2026 finds seven of nine planetary boundaries transgressed. IUCN's Red List 2026-2 (3 December 2026) counts 50,633 threatened species among 180,090 assessed; its first comprehensive assessment of freshwater molluscs finds 44% threatened. [1](https://www.pik-potsdam.de/en/news/latest-news/planetary-health-check-2026-finds-mounting-pressures-across-earth2019s-life-support-systems) · [2](https://www.planetaryhealthcheck.org/) · [3](https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red) · [4](https://www.iucnredlist.org/statistics) · [5](https://www.stateofglobalair.org/news-events/2025/new-state-global-air-2025-report-shows-nearly-nine-ten-global-air-pollution-deaths) · [6](https://www.healthdata.org/sites/default/files/2025-10/soga-2025-report.pdf) | 2026-12-03 | worse | 55 |
 | Health and epidemics | UN IGME estimates 4.9 million children died before age five in 2024, and the pace of decline has slowed by more than 60% since 2015. Congo's Bundibugyo Ebola outbreak had 13,392 confirmed cases, including 6,710 deaths, on data to 15 December 2026 (INSP). [1](https://data.unicef.org/resources/levels-and-trends-in-child-mortality-2025/) · [2](https://www.who.int/news/item/18-03-2026-progress-in-reducing-child-deaths-slows-as-4.9-million-children-die-before-age-five) · [3](https://insp.cd/wp-content/uploads/2026/12/SitRep_N215_15-12-2026_VF.pdf) · [4](https://insp.cd/wp-content/uploads/2026/11/SitRep_N199_29-11-2026_corrige_VF.pdf) | 2024 | unclear | 316 |
 | Displacement and humanitarian need | UNHCR estimates 118.2 million people forcibly displaced at end-June 2026, one in 70 people. The 2026 Global Humanitarian Overview was 46.8% funded on 18 December; the 2027 overview counts 234 million people in need and asks US$37 billion. [1](https://www.unhcr.org/us/mid-year-trends) · [2](https://www.unhcr.org/sites/default/files/docs/default/2026-11/mid-year-trends-report-2026.pdf) · [3](https://www.unhcr.org/about-unhcr/overview/figures-glance) · [4](https://fts.unocha.org/plans/overview/2026) · [5](https://humanitarianaction.info/document/global-humanitarian-overview-2027/article/gho-2027-at-a-glance) | 2026-06 | steady | 155 |
 | Democracy and rights | V-Dem's best estimate is 92 autocracies and 87 democracies at end-2025, with 74% of people living in autocracies. CIVICUS's ratings of December 2026 downgrade 12 countries and upgrade none; 87 countries and territories are rated repressed or closed. [1](https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf) · [2](https://freedomhouse.org/article/new-report-global-freedom-declined-20th-consecutive-year-2025) · [3](https://monitor.civicus.org/globalfindings_2026) · [4](https://civicusmonitor.contentfiles.net/media/documents/GlobalFindings2026.EN.pdf) | 2026-10-31 | worse | 151 |
 | Information and manipulation | RSF's 2026 index (covering 2025) rates press freedom "difficult" or "very serious" in 52.2% of 180 countries and territories. CPJ counted 341 journalists jailed for their work on 1 December 2026, the sixth year above 300; RSF counted 35 killed in the year, its lowest in 20 years. [1](https://rsf.org/en/2026-rsf-index-press-freedom-25-year-low) · [2](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary) · [3](https://cpj.org/special-reports/journalist-jailings-rise-to-341-in-2026/) · [4](https://rsf.org/en/fewer-journalists-killed-2026-deceptive-sign-progress) | 2026-12-01 | worse | 81 |
-| AI and its harms | The AI Incident Database recorded 362 incidents in 2025, up from 233 in 2024. US payroll data show no widespread displacement, but employment at ages 22–25 in highly AI-exposed occupations was about 19% below the pace of less-exposed peers by June 2026; descriptive, not causal. [1](https://hai.stanford.edu/ai-index/2026-ai-index-report) · [2](https://digitaleconomy.stanford.edu/news/canariesaug26/) | 2025 | worse | 342 |
+| AI and its harms | The AI Index 2026 counted 362 AI incidents in 2025, up from 233 in 2024. US payroll data show no widespread displacement, but employment at ages 22–25 in highly AI-exposed occupations was about 19% below the pace of less-exposed peers by June 2026; descriptive, not causal. [1](https://hai.stanford.edu/ai-index/2026-ai-index-report) · [2](https://digitaleconomy.stanford.edu/news/canariesaug26/) | 2025 | worse | 342 |
 
 ## The matters
 
@@ -52,17 +52,17 @@ programme's next step. Open question: whether any record dates the loss of reefs
 Watch. Attention: **loud** (11 signals, 1 converged day).
 
 **3. Freshwater molluscs at risk** (nature). IUCN's update of 2026-12-03 counts 50,633 threatened species among 180,090
-assessed, a count that grows as more are assessed; its first global assessment of 5,586 freshwater molluscs finds 44 %
-threatened, mainly by water extraction and drought, while the sei whale moved from Endangered to Vulnerable ([IUCN](https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red)). The
-trend is the Red List Index: 0.745 in 2025, down from 0.806 in 1993 ([UN SDG Global Database](https://unstats.un.org/sdgapi/v1/sdg/Series/Data?seriesCode=ER_RSK_LST&areaCode=1&pageSize=100)). Open question: which of
+assessed, a count that grows as more are assessed; its first comprehensive assessment of 5,586 freshwater molluscs finds 44 %
+threatened (IUCN's best estimate, bounded at 33–57 % by its [statistics](https://www.iucnredlist.org/statistics)), mainly by water extraction and drought, while the sei whale moved from Endangered to Vulnerable ([IUCN](https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red)). The
+trend is the Red List Index, interpolated between assessments and extrapolated beyond the latest: 0.745 in 2025, down from 0.806 in 1993 ([UN SDG Global Database](https://unstats.un.org/sdgapi/v1/sdg/Series/Data?seriesCode=ER_RSK_LST&areaCode=1&pageSize=100)). Open question: which of
 the changes are real deterioration rather than new knowledge. Data: the Red List, SDG series ER_RSK_LST. Attention:
 **absent** (9 signals).
 
 **4. El Niño and the hunger hotspots** (hunger). On 2026-11-27 FAO and WFP named 16 hotspots where acute food insecurity
 is expected to worsen from December 2026 to May 2027, up from 13 in June; in Sudan a risk of Famine is projected in 13
-areas through January 2027 under a reasonable worst case, on an analysis its government did not endorse; their
-preliminary analysis says El Niño could push 49 million more people into acute food insecurity by the end of 2027
-([FAO and WFP](https://doi.org/10.4060/ce2526en)). Up to 3 million people in Zimbabwe, 2.6 million in Malawi and 1.8 million in Mozambique face high
+areas through January 2027 under a reasonable worst case, on an analysis its government did not endorse; a WFP-only
+model of 45 countries, outside the joint analysis and very uncertain, says El Niño could push 49 million more people into acute food insecurity by the end of 2027
+([FAO and WFP](https://doi.org/10.4060/ce2526en)). Up to 3 million people in Zimbabwe, 2.6 million in Malawi and 1.8 million in Mozambique are projected to face high
 acute food insecurity through March 2027 ([WFP](https://www.wfp.org/news/el-nino-adds-new-hunger-hotspots-conflict-continues-drive-risk-famine-warn-fao-and-wfp)). Open question: how much acting before the worst effects reduces
 the later response. Data: IPC, FEWS NET. Attention: **loud** (162 signals, 9 converged days).
 
@@ -98,7 +98,7 @@ from the air does to who is killed. Data: ACLED, UCDP Candidate Events. Attentio
 **9. Fewer killed, as many jailed** (information). CPJ counted 341 journalists imprisoned for their work on 2026-12-01,
 up from 338 a year earlier and below the record 385 of 2024, 56 % on anti-state charges; China held 45, Israel 37, all
 Palestinian ([CPJ](https://cpj.org/special-reports/journalist-jailings-rise-to-341-in-2026/); [CPJ, release](https://cpj.org/2026/12/number-of-jailed-journalists-climbs-to-341-in-2026-the-majority-on-anti-state-charges/)). RSF counted 35 journalists killed in the year to 1 December, its lowest in 20
-years, which it reads as a slowdown in conflict zones, not better protection, and 474 detained ([RSF](https://rsf.org/en/fewer-journalists-killed-2026-deceptive-sign-progress)). The two count by
+years, which it puts down to a temporary slowdown in conflict zones and a shift in tactics, and 474 detained ([RSF](https://rsf.org/en/fewer-journalists-killed-2026-deceptive-sign-progress)). The two count by
 different criteria. Open question: whether prison is replacing killing as the way to silence. Data: CPJ's database, RSF's
 barometer. Attention: **absent** (6 signals).
 
@@ -126,3 +126,35 @@ The programme's subject (matters 1 and 2) is not ranked.
 5. **Fewer killed, as many jailed**: 341 journalists jailed (2026-12-01), 6 signals.
 
 Fallback question: How many people live in developing countries that spend more on net interest on their public debt than on health or on education, as UNCTAD counts them for 2023, and what does that trade-off cost them?
+
+## Checked
+
+*Checked on 2026-12-18 by a second session: 348 claims, 332 held, 15 corrected, 1 dropped. Every source opened again
+that day; the attention script run again on the corrected file gave every count above unchanged.*
+
+- Hunger, matter 4: the 49 million is a WFP-only model of 45 countries, outside the joint FAO–WFP analysis and "subject
+  to substantial uncertainty" (footnote 137), not FAO and WFP's analysis; the gist says so too. Southern Africa's figures
+  are projections. The Ecuador source no line used is taken out.
+- Economy, matter 6: the World Bank and IMF table is now dated end-November 2026, its counts unchanged (10 and 23 of 68).
+  The OECD Economic Outlook came out on 4 December (G20 inflation 3.9 % in 2026), another aggregate than the IMF's.
+- Climate: the newest Copernicus bulletin is the November edition of 10 December. Nothing else moves: the ERA5 daily
+  anomaly stayed above 2 °C to 3 December and fell to 1.72 °C on 16 December (preliminary), as matter 1 warns of a month.
+- Nature, map and matter 3: IUCN calls the mollusc assessment its "first comprehensive" one, and its best estimate of
+  44 % is bounded at 33.2–57.2 %. The Red List Index is interpolated between assessments and extrapolated beyond the
+  latest (SDG 15.5.1 metadata), as the briefing after cycle 020 said; the caveat is back.
+- Power: Epoch revised its chip-owners data on 30 April 2026 to add chips smuggled to China, after the April file the
+  71 % rests on; summed on the current file, the five hold 68.6 % in Q4 2025 (not an Epoch figure). Added to
+  `compared_with`; StatCounter's October reading of 28 November is dropped, as it cannot be read again.
+- Information, map and matter 9: RSF puts the fall in killings down to "a temporary slowdown" in conflict zones and a
+  shift in tactics such as arrests; it says nothing of "protection". Its count of detained journalists has fallen 12 %
+  since 2022, so "as many jailed" rests on CPJ's count alone.
+- AI: 362 and 233 are the AI Index 2026's counts of the AI Incident Database in spring 2026; the Index itself says the
+  database adds to past years later. A third-party count of the database's exports of December gives about 480 for
+  2025; it could not be confirmed from the database and is not used.
+- Displacement, matter 5: OCHA's FTS read at 09:54 UTC gave US$16.42 billion (still 46.8 %) and Syria's regional plan
+  23.5 %; three payments to that plan entered before the draft's read, so the 09:32 snapshot stands as of its time.
+- Neglected-crises lists: no new edition of NRC's (4 June 2026) or CARE's (28 January 2026). The IRC's Emergency
+  Watchlist 2027 came out on 15 December ([IRC](https://www.rescue.org/watchlist)): Sudan stands here through matter 4,
+  Yemen through matter 5, DR Congo through matter 11, Myanmar through matter 8. Ethiopia (third), South Sudan, the
+  occupied Palestinian territory, Haiti, Lebanon and Somalia are left out: the map's global sources carry them only in
+  their totals. Urgent but quiet stands.
