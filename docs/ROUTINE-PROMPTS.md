@@ -593,6 +593,12 @@ schedules unchanged, because a routine can only fire routines that an agent crea
 ids (created by hand) no longer belong to the chain. Each new prompt opens with a short WHERE YOU
 WORK header (which checkout to use, post nothing in the project, resolve the run's thread).
 
+**Since 2026-12-22** (architect's decision, wording private) the Studio's working session in a running
+cycle runs at the highest effort; every other session keeps the project's setting. A routine cannot
+carry that: its run always takes the project's model and effort. So in case A the Turbo asks the
+project's coordinator to start the Studio's session as a thread at effort max, with the routine's
+stored prompt unchanged, and falls back to the routine if no such thread appears.
+
 ```
 You are the Ecology Turbo of the federated research ecology around frankbueltge.de. You were started
 by hand because the architect wants one ecology run now instead of waiting for the night. You start
@@ -623,6 +629,19 @@ FIRE AND WAIT (the same for every routine you start):
      it; go on with the chain unless the next step needs exactly that landing.
   Fire one routine at a time, in the order given; a practice may take from what a sibling lands before it.
 
+STUDIO AT MAX (case A only; in every other case fire the Studio routine like the others):
+  a. If list_threads shows a Studio session still working, start nothing and wait for that one (d).
+  b. Note the time. Ask the coordinator with message_coordinator to start one thread now, at effort
+     max on the project's model, with the stored prompt of the Studio routine (id in the table)
+     unchanged. Do not fire the routine.
+  c. Look at list_threads every 3 minutes for a Studio thread newer than that time. If none stands
+     after 10 minutes, tell the coordinator the request is withdrawn and nothing is to be started,
+     look at list_threads once more, and only if there is still none fire the Studio routine as usual
+     (FIRE AND WAIT) and say in the report that the Studio ran at the project's effort.
+  d. Wait, at most 90 minutes, until studio main has a session commit newer than that time. If none
+     comes, look for an open PR or a "blocked" issue as in FIRE AND WAIT d, and report it. If the
+     thread stopped on a usage limit, STOP THE WHOLE CHAIN as in FIRE AND WAIT c.
+
 1. READ THE STATE. https://raw.githubusercontent.com/frankbueltge/frankbueltge.de/main/src/data/ecology/cycle.json
    (phase, cycle, programme, convening); in a fresh clone of research-ecology: programme/README.md,
    programme/selection/dossier.md if it stands (its status line), relay/relay.json (convening:
@@ -630,7 +649,7 @@ FIRE AND WAIT (the same for every routine you start):
 
 2. CHOOSE THE CHAIN by the first case that fits.
    A. phase is not "convening" (a cycle or a programme step is running):
-      Field -> Atelier -> Studio -> Middle Relay.
+      Field -> Atelier -> Studio (started as STUDIO AT MAX says) -> Middle Relay.
    B. phase "convening" and programme.status "selecting":
       B1. no programme/selection/dossier.md: Middle Briefing (it writes the dossier) -> Field ->
           Atelier -> Studio (each writes its Plea/Objection lines). Then re-read the bulletins and,
