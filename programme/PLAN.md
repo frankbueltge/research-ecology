@@ -80,7 +80,9 @@ date, and name who would count when it comes?
   2004 to March 2024, delivered without an account on 2026-12-23). A newer release, version 2024-2, runs to November 2024
   ([DOI](https://doi.org/10.5285/5c39bf4e-5140-5546-e063-7086abc027bc); [data paper, preprint in review](https://doi.org/10.5194/essd-2026-922)); its file stands behind a form that asks for an
   e-mail address ([RAPID, data](https://rapid.ac.uk/data/data-download)), while its input data and code are open ([inputs](https://doi.org/10.5281/zenodo.23363394),
-  [code](https://doi.org/10.5281/zenodo.23217740)). Say which version a figure rests on.
+  [code](https://doi.org/10.5281/zenodo.23217740)). Say which version a figure rests on, and what
+  it does at the end of the record: since the Florida Straits cable failed in November 2023 that part is filled from pressure
+  gauges and altimetry, and the error series ends in October 2015 (data paper, sections 2 and 3).
 
 ## Step 4 — Ice
 

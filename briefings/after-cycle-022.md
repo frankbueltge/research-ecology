@@ -1,7 +1,7 @@
 # The world beside the programme: after cycle 022
 
-*Written 2026-12-23 for the convening after cycle 022, the second step of the programme on tipping points. A draft: the
-next session checks it against its sources. It is not the source of a step ([`programme/PLAN.md`](../../programme/PLAN.md)); it keeps
+*Written 2026-12-23 for the convening after cycle 022, the second step of the programme on tipping points. Checked
+against its sources the same day by a second session (see Checked). It is not the source of a step ([`programme/PLAN.md`](../programme/PLAN.md)); it keeps
 the map current for Common Ground's watchlist, Ducking and Third Reading. Attention is the house's one count: `npm run
 briefing:attention` in frankbueltge.de over Common Ground's 30 day files 2026-11-24 to 2026-12-23 (42,788 signals), by
 Third Reading's rule: **loud** means it converged on a day, **quiet** ten signals or more, **absent** fewer. Quiet means
@@ -36,10 +36,10 @@ overturning, matter 1.*
 
 **1. The Atlantic current, twenty years on record** (climate). The direct record of the Atlantic overturning (AMOC) at
 26.5°N, kept since 2004, now runs to November 2024: a trend of −0.7 ± 0.6 Sv per decade if the months are independent,
-± 0.9 if they are not, so that it "may be regarded as no longer significant at the 95% level" ([data paper, preprint in review, 2026-11-19](https://doi.org/10.5194/essd-2026-922)).
+± 0.9 if they are not, so that it "may be regarded as no longer significant at the 95% level"; since a cable failed in November 2023, its Florida Straits part is filled from other instruments ([data paper, preprint in review, 2026-11-19](https://doi.org/10.5194/essd-2026-922)).
 On 2026-12-16 a study in *Nature* linked 60 to 80 % of the weakening two ocean models project for this century to
-numerical mixing, not physics ([Sidorenko et al.](https://doi.org/10.1038/s41586-026-11446-y)); a preprint of 2026-12-17 finds no measure of resilience that changes the same way in
-all four models it compares ([Morr et al.](https://arxiv.org/abs/2612.29312)). The programme's next step. Open question: how often the methods that warn would warn
+numerical mixing, not physics ([Sidorenko et al.](https://doi.org/10.1038/s41586-026-11446-y)); a preprint of 2026-12-17 finds, as CO₂ rises in the models, no measure of resilience that changes the same way in
+all four it compares ([Morr et al.](https://arxiv.org/abs/2612.29312)). The programme's next step. Open question: how often the methods that warn would warn
 falsely. Data: RAPID ([download](https://rapid.ac.uk/data/data-download)). Attention: **absent** (6 signals).
 
 **2. El Niño near its peak** (climate). On 2026-12-03 the WMO called this El Niño the strongest since modern measurements
@@ -50,9 +50,9 @@ measures. Open question: how far the event lifts the global mean after its peak.
 Attention: **loud** (76 signals, 2 converged days).
 
 **3. A November of fire in the Amazon** (nature). INPE counted 21,638 fire hotspots in Brazil's Amazon biome in November
-2026, more than twice the 9,568 of a year before, the highest November since 2004 and the third highest since 1998; from
+2026, more than twice the 9,568 of a year before, the highest November since 2004 and the third highest since the present reference satellite took over in 2002; from
 1 January to 22 December it counted 77,373, against 42,287 in the same days of 2025 and 139,383 of 2024 ([INPE](https://data.inpe.br/queimadas/estatisticas/); [monthly
-data](https://data.inpe.br/queimadas/estatisticas/media/estatistica/aqua_m-t/paises/brasil.json), summed over the biome here). A hotspot is a detection, not a fire counted or an area burnt. Brazil's federal prosecutors say
+data](https://data.inpe.br/queimadas/estatisticas/media/estatistica/aqua_m-t/paises/brasil.json) and [December 2024](https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/mensal/Brasil/focos_mensal_br_202412.csv), summed over the biome here). A hotspot is a detection, not a fire counted or an area burnt. Brazil's federal prosecutors say
 most forest fires in Pará, the state with the most, are criminal ([report: Agência Brasil](https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/queimadas-amazonia-tem-o-pior-mes-de-novembro-em-22-anos)). The programme's step 5 is this
 forest. Open question: how much of the burnt land was standing forest. Data: INPE. Attention: **absent** (5 signals).
 
@@ -67,14 +67,14 @@ Data: WHO's malaria report and its annexes. Attention: **absent** (2 signals).
 **5. Ebola in Congo, now in Nord-Kivu** (health). Congo's institute counted 13,759 confirmed cases, including 6,917
 deaths, on data to 2026-12-21, 367 more cases and 207 more deaths than on 15 December; Ituri holds 63.7 % of all cases, but
 182 of the 266 new ones notified from 18 to 21 December came from Nord-Kivu, where 57.2 % of confirmed cases have died;
-contact follow-up stood at 78.6 %, against a target of 95 % (INSP, SitReps [221](https://insp.cd/wp-content/uploads/2026/12/SitRep_N221_21-12-2026_VF.pdf), [220](https://insp.cd/wp-content/uploads/2026/12/SitRep_N220_20-12-2026_VF.pdf), [219](https://insp.cd/wp-content/uploads/2026/12/SitRep_N219_19-12-2026_VF.pdf), [218](https://insp.cd/wp-content/uploads/2026/12/SitRep_N218_18-12-2026_VF.pdf), [215](https://insp.cd/wp-content/uploads/2026/12/SitRep_N215_15-12-2026_VF.pdf)). Cycle
-012's subject. Open question: why more of the sick die in Nord-Kivu. Data: INSP SitReps, WHO AFRO. Attention: **quiet**
+contact follow-up stood at 78.6 %, against a target of 95 % (INSP, SitReps [221](https://insp.cd/wp-content/uploads/2026/12/SitRep_N221_21-12-2026_VF.pdf), [220](https://insp.cd/wp-content/uploads/2026/12/SitRep_N220_20-12-2026_VF.pdf), [219](https://insp.cd/wp-content/uploads/2026/12/SitRep_N219_19-12-2026_VF.pdf), [218](https://insp.cd/wp-content/uploads/2026/12/SitRep_N218_18-12-2026_VF.pdf), [215](https://insp.cd/wp-content/uploads/2026/12/SitRep_N215_15-12-2026_VF.pdf)). In Mabalako, in Nord-Kivu, cases have doubled since armed attacks in November drove patients and contacts to flee ([WHO AFRO](https://afro.who.int/fr/countries/democratic-republic-of-congo/news/linsecurite-un-obstacle-la-reponse-ebola-en-republique-democratique-du-congo)). Cycle
+012's subject. Open question: why more of the confirmed cases die in Nord-Kivu, and how much of it is late or missed finding. Data: INSP SitReps, WHO AFRO. Attention: **quiet**
 (142 signals).
 
 **6. Famine projected in Jonglei** (hunger). On 2026-12-21 the IPC projected Famine in Nyirol, Uror and Akobo West, in
 Jonglei State, South Sudan, before the end of March 2027; nearly 7.3 million people face high acute food insecurity
-through March, more than 152,000 of them in Catastrophe, and its Famine Review Committee says that number may already have been higher
-than estimated in the autumn ([IPC](https://www.ipcinfo.org/ipcinfo-website/countries-in-focus-archive/issue-166/en/); [WHO](https://www.who.int/news/item/22-12-2026-ipc-south-sudan-food-insecurity-and-malnutrition--analysis)). The Norwegian Refugee Council says that restrictions on access hold back aid ([NRC](https://www.nrc.no/news/2026/south-sudan-famine-projected-as-access-restrictions-hold-back-aid)).
+through March, more than 152,000 of them in Catastrophe, and its Famine Review Committee says that the number in Catastrophe from
+September to November may have been higher than estimated ([IPC](https://www.ipcinfo.org/ipcinfo-website/countries-in-focus-archive/issue-166/en/); [WHO](https://www.who.int/news/item/22-12-2026-ipc-south-sudan-food-insecurity-and-malnutrition--analysis)). The Norwegian Refugee Council says that restrictions on access hold back aid ([NRC](https://www.nrc.no/news/2026/south-sudan-famine-projected-as-access-restrictions-hold-back-aid)).
 Cycle 011's subject. Open question: what a projection changes before a famine is declared. Data: IPC, FEWS NET.
 Attention: **quiet** (136 signals).
 
@@ -117,8 +117,8 @@ subject. Open question: who outside a lab would have learned of it, and when. Da
 **loud** (236 signals, 6 converged days).
 
 **12. Appeals at the year's end** (displacement). At about 15:54 UTC on 2026-12-23 the 2026 Global Humanitarian Overview had
-received US$16.90 billion of US$35.07 billion, 48.2 %, against 46.8 % five days before; Niger's plan stood at 23.8 %, Syria's
-regional plan at 23.7 %, Yemen's at 25.5 %, Honduras's flash appeal at 4.8 %; the United States gave 32.3 % ([OCHA FTS](https://fts.unocha.org/plans/overview/2026)). For 2027
+received US$16.90 billion of US$35.07 billion, 48.2 %, against 46.8 % five days before; five plans stood below a quarter: Honduras 4.8 %,
+Viet Nam 8.8 %, Venezuela's regional plan 14.5 %, Syria's regional plan 23.7 %, Niger 23.8 %; the United States gave 32.3 % ([OCHA FTS](https://fts.unocha.org/plans/overview/2026)). For 2027
 the UN and partners ask US$37 billion, to reach 148 million of 234 million people in need ([OCHA, GHO 2027](https://humanitarianaction.info/document/global-humanitarian-overview-2027/article/gho-2027-at-a-glance)). Open question:
 which plans end the year below a quarter funded. Data: OCHA FTS API, HDX. Attention: **loud** (135 signals, 2 converged days).
 
@@ -133,3 +133,35 @@ The programme's subject (matters 1 and 2) is not ranked.
 5. **A November of fire in the Amazon**: 21,638 hotspots (November 2026), 5 signals.
 
 Fallback question: Why did more people die of malaria in 2025 than the year before, and which of the reasons, missing money, resistant parasites, conflict or weather, can be measured where they died?
+
+## Checked
+
+*Checked on 2026-12-23 by a second session: 426 claims, 415 held, 11 corrected, 0 dropped. The attention script run
+again on the corrected file gave every count above unchanged.*
+
+- Tipping points, matter 1: the preprint by Morr and others finds its result in models under a forcing that mimics
+  rising CO₂; the line now says so.
+- Tipping points, matter 1: the Atlantic record is not one unbroken instrument. The Florida Straits cable failed in
+  November 2023, and that part has been filled from pressure gauges and satellite altimetry since. New line.
+- Amazon, matter 3: this November is the third highest since the present reference satellite took over in 2002, not
+  "since 1998", when another satellite did the counting.
+- Amazon, matter 3: the total for the same days of 2024 had no source; INPE's open data for December 2024 is added, and
+  the sum comes out the same.
+- Malaria: the gist now names whose estimate it is, the World Health Organization's.
+- Ebola, matter 5: that cases in Mabalako doubled after the November attacks is WHO's Regional Office for Africa's
+  finding, now named and linked; it says patients and contacts fled, and the open question keeps to that.
+- Hunger, matter 6: the Famine Review Committee's doubt is about the number in Catastrophe from September to November,
+  not about the 152,000 projected.
+- Hunger, matter 6: the 2.16 million children "will need treatment" by June 2027; they are a projection, not a count.
+- Sudan, matter 9: the gist now carries the months counted, January to October, and says the sites were targets.
+- Aid, matter 12: the gist gave away the figure of the estimate below; it now says that two plans have received less than
+  a tenth.
+- Aid, matter 12: the list of plans below a quarter was incomplete and held one above it. Yemen (25.5 %) is out;
+  Venezuela's and Syria's regional plans and Niger are in.
+- Not opened again today, and standing as read by the second reader on 2026-12-18: the IMF's October outlook, the full
+  text of UNHCR's mid-year report (its page, read today, has the same one in 70), UNCTAD's full report (its page says
+  "close to $1 trillion" where the report has $995 billion) and the OECD's outlook of 4 December.
+- Neglected-crises lists: no new edition of NRC's (4 June 2026), CARE's (January 2026) or the IRC's Watchlist 2027
+  (15 December). Sudan stands here through matter 9, DR Congo through matter 5, South Sudan through matter 6 and Honduras
+  through matter 12. Left out, and carried only in the map's totals: Yemen, Ethiopia, Colombia, Afghanistan, the Central
+  African Republic, the occupied Palestinian territory, Haiti, Lebanon, Myanmar and Somalia. Urgent but quiet stands.
