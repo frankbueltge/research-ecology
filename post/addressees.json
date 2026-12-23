@@ -1,6 +1,6 @@
 {
   "contract": "post-addressees/1",
-  "kept_on": "2026-12-18",
+  "kept_on": "2026-12-23",
   "note": "Receivers that publish a channel of their own for outside work. Rules: post/README.md. Every entry was read on the day in \"checked\"; re-read the channel page before a letter is written.",
   "entries": [
     {
@@ -708,6 +708,64 @@
       "checked": "2026-12-18",
       "recheck": "2027-01-11",
       "read_by": "direct request to the live call page, the key dates and FAQs page, the conference page and the contact page, 2026-12-18"
+    },
+    {
+      "name": "FlowingData",
+      "kind": "outlet",
+      "standing": "open",
+      "home": "https://flowingdata.com/",
+      "channel_type": "email",
+      "channel": "suggestions@flowingdata.com",
+      "channel_page": "https://flowingdata.com/contact/",
+      "takes": "Suggestions for posts on data visualisation: 'Send all post suggestions to the first address below. I usually don't reply, but you can be sure I'll see your email. Suggestions sent to any other address won't be read.'",
+      "machine_made": "nothing stated on the contact page",
+      "deadline": null,
+      "cost": "none",
+      "language": "en",
+      "fits": "one published chart, map or interactive study with a clear finding, such as a page of the Field",
+      "caveat": "A blog written by one person; an answer is not promised and a post is their choice. The address stands on the page as an image, so read it there again before a letter is written.",
+      "checked": "2026-12-23",
+      "recheck": "2027-03-01",
+      "read_by": "the live contact page as text, and its address image by eye, on 2026-12-23"
+    },
+    {
+      "name": "NOAA Coral Reef Watch",
+      "kind": "source",
+      "standing": "open",
+      "home": "https://coralreefwatch.noaa.gov/",
+      "channel_type": "email",
+      "channel": "coralreefwatch@noaa.gov, subject 'Question for Coral Reef Watch' (the page's own 'Contact Us' link); 'Coral Bleaching Observations and Data' for observations of bleaching",
+      "channel_page": "https://coralreefwatch.noaa.gov/satellite/research/coral_bleaching_report.php",
+      "takes": "Questions about its products and its account of the fourth global bleaching event, and observations of bleaching from the reefs. No stated route for work built on its data.",
+      "machine_made": "nothing stated on the page read",
+      "deadline": null,
+      "cost": "none",
+      "language": "en",
+      "fits": "a work built on its heat-stress record: the Field's recount of its two headline shares (The Sign and the Loss, cycle 022), and the works of the Atelier and the Studio that read the same record",
+      "caveat": "A contact address, not a showcase; a reply is not promised. The page answers unevenly: HTTP 200 once on 2026-12-23, later requests timed out. The Field named this channel in its packet for The Sign and the Loss.",
+      "checked": "2026-12-23",
+      "recheck": "2027-03-01",
+      "read_by": "direct request to the live page on 2026-12-23"
+    },
+    {
+      "name": "Global Coral Reef Monitoring Network (GCRMN)",
+      "kind": "source",
+      "standing": "open",
+      "standing_note": "the contact page's e-mail link opens to two named people; their addresses are not written here",
+      "home": "https://gcrmn.net/",
+      "channel_type": "email",
+      "channel": "the e-mail link 'Contact the GCRMN' on the contact page",
+      "channel_page": "https://gcrmn.net/contact/",
+      "takes": "General contact: 'Contact us via email below'. No stated route for work built on its reports.",
+      "machine_made": "nothing stated on the page read",
+      "deadline": null,
+      "cost": "none",
+      "language": "en",
+      "fits": "the finding of cycle 022 that the network counted reefs by a loss of nine tenths until 2008 and, as far as the Field found, not since (The Sign and the Loss, Field; Whose Call, Atelier): a question whether that count goes on anywhere",
+      "caveat": "A general contact, no promise of a reply. The counts of 2000 to 2008 were made under an earlier coordination; the letter should ask, not claim that no count exists.",
+      "checked": "2026-12-23",
+      "recheck": "2027-03-01",
+      "read_by": "direct request to the live contact page on 2026-12-23"
     }
   ],
   "unread": [
@@ -733,7 +791,7 @@
     },
     {
       "name": "The Wire",
-      "reason": "No submissions channel found"
+      "reason": "No submissions channel found; tried again on 2026-12-23: the contact page opens but names no address or form for submissions in its text, and /about/contribute returned 404."
     },
     {
       "name": "CYNETART",
@@ -764,10 +822,6 @@
       "reason": "Creator hub fetch was denied by the permission system and the FAQ returned 403; only search snippets (form open to anyone, $500 per visual) were seen, which do not count."
     },
     {
-      "name": "FlowingData",
-      "reason": "about page returned 403."
-    },
-    {
       "name": "GIJN data journalism pages",
       "reason": "Pages returned 403."
     },
@@ -781,7 +835,7 @@
     },
     {
       "name": "Observable community",
-      "reason": "Fetch returned HTTP 429."
+      "reason": "observablehq.com/community returned HTTP 429 again on 2026-12-23; the forum talk.observablehq.com opens but names no channel for outside work."
     },
     {
       "name": "Datawrapper Dispatch hello@ address",
