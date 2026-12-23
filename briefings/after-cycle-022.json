@@ -645,12 +645,16 @@
           "say": "It falls by zero point seven sverdrups per decade, give or take zero point six if the months are independent and zero point nine if they are not; then, its authors say, it may no longer count as significant."
         },
         {
+          "text": "Since a cable across the Florida Straits failed in November 2023, that part of the record is filled from pressure gauges and satellites.",
+          "say": "Since a cable across the Florida Straits failed in November twenty twenty-three, that part of the record is filled from pressure gauges and satellites."
+        },
+        {
           "text": "A study in Nature of 16 December 2026 links 60 to 80% of the weakening that two ocean models project for this century to mixing made by the computation itself.",
           "say": "A study in Nature of the sixteenth of December twenty twenty-six links sixty to eighty percent of the weakening that two ocean models project for this century to mixing made by the computation itself."
         },
         {
-          "text": "A preprint of 17 December 2026 finds no measure of the current's resilience that changes the same way in all four models it compares.",
-          "say": "A preprint of the seventeenth of December twenty twenty-six finds no measure of the current's resilience that changes the same way in all four models it compares."
+          "text": "A preprint of 17 December 2026, under rising carbon dioxide in models, finds no measure of the current's resilience that changes the same way in all four models it compares.",
+          "say": "A preprint of the seventeenth of December twenty twenty-six, under rising carbon dioxide in models, finds no measure of the current's resilience that changes the same way in all four models it compares."
         }
       ],
       "sources": [
@@ -766,8 +770,8 @@
           "say": "Brazil's space institute counted twenty-one thousand, six hundred and thirty-eight fire hotspots in the Amazon biome in November twenty twenty-six, more than twice the nine thousand, five hundred and sixty-eight of a year before."
         },
         {
-          "text": "It was the highest November since 2004 and the third highest since the counts began in 1998.",
-          "say": "It was the highest November since two thousand and four and the third highest since the counts began in nineteen ninety-eight."
+          "text": "It was the highest November since 2004 and the third highest since the present reference satellite took over in 2002.",
+          "say": "It was the highest November since two thousand and four and the third highest since the present reference satellite took over in two thousand and two."
         },
         {
           "text": "From 1 January to 22 December 2026 it counted 77,373, up from 42,287 in the same days of 2025 and below the 139,383 of 2024.",
@@ -789,6 +793,11 @@
           "kind": "primary"
         },
         {
+          "label": "INPE, Programa Queimadas, open data, all hotspots of December 2024 (reference satellite, 1 to 22 December, summed over the Amazon biome here)",
+          "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/mensal/Brasil/focos_mensal_br_202412.csv",
+          "kind": "primary"
+        },
+        {
           "label": "Agência Brasil on the November count, 1 December 2026",
           "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/queimadas-amazonia-tem-o-pior-mes-de-novembro-em-22-anos",
           "kind": "report"
@@ -800,7 +809,7 @@
       "title": "Malaria, moving the wrong way",
       "short": "Malaria on the rise again",
       "field": "health",
-      "gist": "Malaria killed more people last year than the year before, most of them young children and almost all of them in Africa, while money falls short and a main medicine meets resistance.",
+      "gist": "By the World Health Organization's estimate malaria killed more people last year than the year before, most of them young children and almost all of them in Africa, while money falls short and a main medicine meets resistance.",
       "quiet_rank": 1,
       "terms": [
         "malaria",
@@ -870,6 +879,10 @@
         {
           "text": "Of the contacts to be followed, 78.6% were seen that day; the target is 95%.",
           "say": "Of the contacts to be followed, seventy-eight point six percent were seen that day; the target is ninety-five percent."
+        },
+        {
+          "text": "In Mabalako, in Nord-Kivu, cases have doubled since armed attacks in November drove patients and contacts to flee, says WHO's office for Africa.",
+          "say": "In Mabalako, in Nord-Kivu, cases have doubled since armed attacks in November drove patients and contacts to flee, says the World Health Organization's office for Africa."
         }
       ],
       "sources": [
@@ -896,6 +909,11 @@
         {
           "label": "Institut National de Santé Publique (DR Congo), SitRep N°215, data of 15 December 2026, published 16 December 2026",
           "url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N215_15-12-2026_VF.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "WHO Regional Office for Africa, L'insécurité, un obstacle à la réponse à Ebola en République démocratique du Congo, December 2026",
+          "url": "https://afro.who.int/fr/countries/democratic-republic-of-congo/news/linsecurite-un-obstacle-la-reponse-ebola-en-republique-democratique-du-congo",
           "kind": "primary"
         }
       ]
@@ -931,8 +949,8 @@
           "say": "Nearly seven point three million people face high levels of acute food insecurity through March twenty twenty-seven, more than one hundred and fifty-two thousand of them in Catastrophe, the highest phase."
         },
         {
-          "text": "Acute malnutrition threatens 2.16 million children under five through June 2027.",
-          "say": "Acute malnutrition threatens two point one six million children under five through June twenty twenty-seven."
+          "text": "An estimated 2.16 million children under five will need treatment for acute malnutrition by June 2027.",
+          "say": "An estimated two point one six million children under five will need treatment for acute malnutrition by June twenty twenty-seven."
         },
         {
           "text": "The Norwegian Refugee Council said on 22 December that access restrictions hold back aid.",
@@ -1102,7 +1120,7 @@
       "title": "Killed from the air in Sudan",
       "short": "Killed from the air in Sudan",
       "field": "war",
-      "gist": "Most of the civilians the United Nations could confirm killed in Sudan this year died in drone strikes, on markets, vehicles, fuel depots and hospitals.",
+      "gist": "Most of the civilians the United Nations could confirm killed in Sudan from January to October died in drone strikes; markets, vehicles, fuel depots and hospitals were among the targets.",
       "quiet_rank": null,
       "terms": [
         "Sudan",
@@ -1255,7 +1273,7 @@
       "title": "Appeals at the year's end",
       "short": "Appeals at the year's end",
       "field": "displacement",
-      "gist": "With eight days left in the year, more than half of what the world's humanitarian appeals asked for in 2026 has not been paid.",
+      "gist": "With eight days left in the year, the world's humanitarian appeals for 2026 are far from paid, and two of the plans have received less than a tenth of what they asked for.",
       "quiet_rank": null,
       "terms": [
         "humanitarian aid",
@@ -1270,8 +1288,8 @@
           "say": "The twenty twenty-six humanitarian appeals were forty-eight point two percent funded on the twenty-third of December: about sixteen point nine of thirty-five point one billion dollars."
         },
         {
-          "text": "Niger's plan stood at 23.8%, Syria's regional plan at 23.7%, Yemen's at 25.5% and Honduras's flash appeal at 4.8%.",
-          "say": "Niger's plan stood at twenty-three point eight percent, Syria's regional plan at twenty-three point seven, Yemen's at twenty-five point five and Honduras's flash appeal at four point eight."
+          "text": "Five plans stood below a quarter: Honduras 4.8%, Viet Nam 8.8%, Venezuela's regional plan 14.5%, Syria's regional plan 23.7% and Niger 23.8%.",
+          "say": "Five plans stood below a quarter: Honduras at four point eight percent, Viet Nam at eight point eight, Venezuela's regional plan at fourteen point five, Syria's regional plan at twenty-three point seven and Niger at twenty-three point eight."
         },
         {
           "text": "For 2027 the UN and its partners ask 37 billion dollars, to reach 148 million of 234 million people in need.",
@@ -1369,5 +1387,12 @@
       }
     }
   ],
-  "fallback": "Why did more people die of malaria in 2025 than the year before, and which of the reasons, missing money, resistant parasites, conflict or weather, can be measured where they died?"
+  "fallback": "Why did more people die of malaria in 2025 than the year before, and which of the reasons, missing money, resistant parasites, conflict or weather, can be measured where they died?",
+  "checked": {
+    "on": "2026-12-23",
+    "claims": 426,
+    "held": 415,
+    "corrected": 11,
+    "dropped": 0
+  }
 }
