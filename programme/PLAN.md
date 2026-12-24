@@ -103,9 +103,12 @@ crossing coming, and for how many years, and for whom, does each source mean "ir
   years a source means, that it was not irreversible, and what holds if nobody counts until then.
 - **Studio.** As in step 1. Its own line asks how long after it happened each sign became public.
 - **Anchor data.** Each delivered without an account on 2026-12-24: NSIDC Sea Ice Index, Version 4 ([data set](https://nsidc.org/data/g02135); daily
-  extent, CSV, [north](https://noaadata.apps.nsidc.org/NOAA/G02135/north/daily/data/N_seaice_extent_daily_v4.0.csv) and [south](https://noaadata.apps.nsidc.org/NOAA/G02135/south/daily/data/S_seaice_extent_daily_v4.0.csv)); Greenland's mass balance from 1840, by the input–output method, of the Geological
+  extent, CSV, [north](https://noaadata.apps.nsidc.org/NOAA/G02135/north/daily/data/N_seaice_extent_daily_v4.0.csv) and [south](https://noaadata.apps.nsidc.org/NOAA/G02135/south/daily/data/S_seaice_extent_daily_v4.0.csv); on
+  the afternoon of that day, UTC, the northern file answered with a server error on every try, the southern one again
+  delivered); Greenland's mass balance from 1840, by the input–output method, of the Geological
   Survey of Denmark and Greenland ([data set](https://doi.org/10.22008/FK2/OHI23Z); [annual CSV](https://dataverse.geus.dk/api/access/datafile/110414), [daily CSV](https://dataverse.geus.dk/api/access/datafile/110412); [method](https://doi.org/10.5194/essd-13-5001-2021)); Antarctica's mass change month by
-  month from April 2002 to September 2026, weighed from orbit, for the whole ice sheet and by basin ([GravIS, ASCII](https://isdc-data.gfz.de/grace/GravIS/COST-G/Level-3/ICE/AIS/GRAVIS-3_COSTG_0200_AIS_BAVE_AWI_0001.asc)).
+  month from April 2002 to September 2026, weighed from orbit, for the whole ice sheet and by basin, with gaps (261
+  monthly values; the longest runs from June 2017 to June 2018, between two satellite missions) ([GravIS, ASCII](https://isdc-data.gfz.de/grace/GravIS/COST-G/Level-3/ICE/AIS/GRAVIS-3_COSTG_0200_AIS_BAVE_AWI_0001.asc)).
   The *Global Tipping Points Report: Cryosphere Briefing* of November 2026 gives West Antarctica a threshold range of
   1 to 3°C and Greenland one of 0.8 to 3.4°C, says of both that they "may already be crossed", and gives permafrost no
   single global threshold ([PDF](https://global-tipping-points.org/download/4585/)). A record of permafrost, its temperature or its thaw depth, is to be named by the
@@ -186,7 +189,7 @@ margin?
   [Atelier](https://github.com/frankbueltge/ulysses/blob/main/presentations/cycle-022/SUMMARY.md),
   [Studio](https://github.com/frankbueltge/studio/blob/main/presentations/cycle-022/SUMMARY.md)).
 - **2026-12-24, after step 3.** Step 4's sub-question is sharpened; the step, its elements and its order stand. Step 3
-  found that no published test hears a warning in the direct record of the overturning, that the same tests sound on
+  found that none of three published tests hears a warning in the direct record of the overturning up to March 2024, that the same tests sound on
   about a quarter of records with no change coming, that most dates were read from stand-ins and models and not from
   the measured current, that only two of twenty-nine statements, both wagers, name who would judge, and that the count
   comes so late that a stop of it cannot be told from a stop of the water ([`STATE.md`](STATE.md), step 3, points 1, 3, 4, 8 and
