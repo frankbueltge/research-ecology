@@ -180,7 +180,7 @@
       "state": "For 2023, UNCTAD counts 3.7 billion people in 51 developing countries that spent more on interest than on health or on education, 1.2 billion more than in 2010; developing countries paid $995 billion in net interest in 2025. IMF projects 4.7% world inflation in 2026, from 4.1%.",
       "as_of": "2025",
       "direction": "worse",
-      "compared_with": "UNCTAD, A World of Debt 2026: the number of people in such countries 'increased from 2.5 billion in 2010 to 3.7 billion in 2023' (report, p. 28 and figure 25, whose note reads 'Interest refers to net interest payments on public debt'; spending figures 'refer to 2023 because data coverage for 2024 is limited', note to figure 23). The count is of 2023, the interest bill of 2025. Inflation: 4.1% in 2025 (IMF, July 2026 WEO Update; the October 2026 WEO, dated 13 October, has the same 4.1% and keeps 4.7% for 2026, a projection). UNCTAD's page stands as read 2026-12-23 and the IMF's October 2026 WEO as read 2026-12-18; neither was opened again on 2026-12-24. The OECD Economic Outlook of 4 December 2026 projects G20 consumer price inflation of 3.9% in 2026, from 3.4% in 2025: another aggregate, not to be compared with the IMF's world figure.",
+      "compared_with": "UNCTAD, A World of Debt 2026: the number of people in such countries 'increased from 2.5 billion in 2010 to 3.7 billion in 2023' (report, p. 28 and figure 25, whose note reads 'Interest refers to net interest payments on public debt'; spending figures 'refer to 2023 because data coverage for 2024 is limited', note to figure 23). The count is of 2023, the interest bill of 2025. Inflation: 4.1% in 2025 (IMF, July 2026 WEO Update; the October 2026 WEO, dated 13 October, has the same 4.1% and keeps 4.7% for 2026, a projection). UNCTAD's page and report and the IMF's July Update were opened again on 2026-12-24, unchanged. The IMF's October 2026 WEO stands as read 2026-12-18: it did not open on 2026-12-24, and a cached copy of 12 December gives the same 4.7% for 2026. The OECD Economic Outlook of 4 December 2026 projects G20 consumer price inflation of 3.9% in 2026, from 3.4% in 2025: another aggregate, not to be compared with the IMF's world figure.",
       "signals": 166,
       "lines": [
         {
@@ -405,7 +405,7 @@
       "state": "UN IGME estimates 4.9 million children died before age five in 2024, and the pace of decline has slowed by more than 60% since 2015. Congo's Bundibugyo Ebola outbreak had 13,828 confirmed cases, including 6,955 deaths, on data to 22 December 2026 (INSP).",
       "as_of": "2024",
       "direction": "unclear",
-      "compared_with": "Child mortality as before: 6,096,000 under-five deaths in 2015 and 42.9 per 1,000, against 4,858,000 and 37.4 in 2024 (UN IGME report 2025); annual rate of reduction 3.9% in 2000–2015, 1.5% in 2015–2024. Ebola, same INSP national series: 13,392 confirmed cases and 6,710 deaths on data to 15 December (SitRep 215), so 436 more cases and 245 more deaths in seven days. On 22 December 69 new confirmed cases were notified, 47 of them in Nord-Kivu; Ituri holds 63.5% of all cases, Ituri and Nord-Kivu together 94.4%; contact follow-up stood at 80.9%, against 74.4% on 15 December and a target of 95%. Malaria (WHO, World malaria report 2026): 634,000 deaths in 2025, about 6,000 more than in 2024, and 64.2 cases per 1,000 people at risk, against 59.0 in 2015.",
+      "compared_with": "Child mortality as before: 6,096,000 under-five deaths in 2015 and 42.9 per 1,000, against 4,858,000 and 37.4 in 2024 (UN IGME report 2025); annual rate of reduction 3.9% in 2000–2015, 1.5% in 2015–2024. Ebola, same INSP national series: 13,392 confirmed cases and 6,710 deaths on data to 15 December (SitRep 215), so 436 more cases and 245 more deaths in seven days. On 22 December 69 new confirmed cases were notified, 47 of them in Nord-Kivu; Ituri holds 63.5% of all cases, Ituri and Nord-Kivu together 94.4%; contact follow-up stood at 80.9%, against 74.4% on 15 December and a target of 95%; the two do not quite compare, since seven health zones of Ituri, Bunia among them, are missing from the data of 22 December (SitRep 222). Malaria (WHO, World malaria report 2026): 634,000 deaths in 2025 (95% interval 591,000 to 753,000), about 6,000 more than in 2024, which the report puts primarily down to population growth, the death rate being 14.2 per 100,000 at risk against 14.3; and 64.2 cases per 1,000 people at risk, against 59.0 in 2015.",
       "signals": 309,
       "lines": [
         {
@@ -417,8 +417,8 @@
           "say": "Congo's Bundibugyo Ebola outbreak had thirteen thousand, eight hundred and twenty-eight confirmed cases, including six thousand, nine hundred and fifty-five deaths, on data to the twenty-second of December twenty twenty-six, by Congo's own count."
         },
         {
-          "text": "WHO estimates that malaria killed 634,000 people in 2025, about 6,000 more than in 2024.",
-          "say": "The World Health Organization estimates that malaria killed six hundred and thirty-four thousand people in twenty twenty-five, about six thousand more than in twenty twenty-four."
+          "text": "WHO estimates that malaria killed 634,000 people in 2025, about 6,000 more than in 2024, mainly because more people live at risk.",
+          "say": "The World Health Organization estimates that malaria killed six hundred and thirty-four thousand people in twenty twenty-five, about six thousand more than in twenty twenty-four, mainly because more people live at risk."
         }
       ],
       "sources": [
@@ -446,6 +446,11 @@
           "label": "WHO, World malaria report 2026, executive summary, 9 December 2026",
           "url": "https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/world-malaria-report-2026-executive-summaryacc6b7b699124278b2f81ba15def8b90.pdf?download=true",
           "kind": "primary"
+        },
+        {
+          "label": "WHO, World malaria report 2026, full report, 9 December 2026",
+          "url": "https://iris.who.int/server/api/core/bitstreams/d1c53ccd-1bdb-48a1-92af-00a629498e08/content",
+          "kind": "primary"
         }
       ]
     },
@@ -454,7 +459,7 @@
       "state": "UNHCR estimates 118.2 million people forcibly displaced at end-June 2026, one in 70 people. The 2026 Global Humanitarian Overview was 48.5% funded on 24 December; the 2027 overview counts 234 million people in need and asks US$37 billion.",
       "as_of": "2026-06",
       "direction": "steady",
-      "compared_with": "UNHCR as before: 117.8 million at end-2025 to 118.2 million at mid-2026, 'a slight increase of 344,000 people or 0.3 per cent' (Mid-Year Trends 2026; mid-year figures are preliminary). FTS: on 24 December US$16.99bn of US$35.07bn tracked (48.5%), against US$16.90bn, 48.2%, on 23 December (map after cycle 022). OCHA's own news of 22 December speaks of 46 per cent and US$16 billion, an earlier reading of the same tracker. The tracked total moves with reporting, and year-to-date coverage compares only with the same date in another year. GHO 2027 (7 December 2026): 234 million in need, 148 million targeted, 108 million prioritised; in 2026 the appeals reached 95 million people.",
+      "compared_with": "UNHCR as before: 117.8 million at end-2025 to 118.2 million at mid-2026, 'a slight increase of 344,000 people or 0.3 per cent' (Mid-Year Trends 2026; mid-year figures are preliminary). FTS: on 24 December US$16.99bn of US$35.07bn tracked (48.5%), against US$16.90bn, 48.2%, on 23 December (map after cycle 022). OCHA's own news of 22 December speaks of 46 per cent and US$16 billion and gives no reading date; the tracker already stood at 46.8% on 18 December. The tracked total moves with reporting, and year-to-date coverage compares only with the same date in another year. GHO 2027 (7 December 2026): 234 million in need, 148 million targeted, 108 million prioritised; in 2026 the appeals reached 95 million people.",
       "signals": 204,
       "lines": [
         {
@@ -547,7 +552,7 @@
       "state": "RSF's 2026 index (covering 2025) rates press freedom \"difficult\" or \"very serious\" in 52.2% of 180 countries and territories. CPJ counted 341 journalists jailed on 1 December 2026. Freedom House finds internet freedom down for the 16th year running, worse in 16 of 38 countries.",
       "as_of": "2026-12-01",
       "direction": "worse",
-      "compared_with": "RSF index: 13.7% in 2002 (RSF's own comparison). CPJ census: 338 in 2025, a record 385 in 2024 (same census, 1 December each year). RSF round-up: 35 killed from 1 December 2025 to 1 December 2026, 49% fewer than in the previous 12 months, which RSF puts down to a temporary slowdown of killings in conflict zones and reads as a shift to other tactics such as arrests, not as progress; 474 detained on 1 December 2026, a count RSF says has fallen 12% since 2022. CPJ and RSF count by different criteria: never mix them. Digital News Report 2026: trust in news 37% across 48 markets. Freedom on the Net 2026 (22 October 2026; June 2025 to May 2026) assesses 38 countries with 87% of the world's internet users, fewer than earlier editions, so compare its direction and not its counts of countries.",
+      "compared_with": "RSF index: 13.7% in 2002 (RSF's own comparison). CPJ census: 338 in 2025, a record 385 in 2024 (same census, 1 December each year). RSF round-up: 35 killed from 1 December 2025 to 1 December 2026, 49% fewer than in the previous 12 months, which RSF puts down to a temporary slowdown of killings in conflict zones and reads as a shift to other tactics such as arrests, not as progress; 474 detained on 1 December 2026, a count RSF says has fallen 12% since 2022. CPJ and RSF count by different criteria: never mix them. Digital News Report 2026: trust in news 37% across 48 markets. Freedom on the Net 2026 (22 October 2026; June 2025 to May 2026) assesses 38 countries with about 70.9% of the world's internet users; it paused 34 countries in this edition, so compare its direction and not its counts of countries.",
       "signals": 86,
       "lines": [
         {
@@ -658,12 +663,12 @@
           "say": "Satellites that weigh the ice give two hundred and twenty-eight billion tonnes, give or take eighty-three, from September twenty twenty-five to August twenty twenty-six; two other methods give about one hundred and seventy-three and about one hundred and thirty-five."
         },
         {
-          "text": "In three models with all melting by the ocean switched off, Thwaites Glacier in West Antarctica still loses ice for 150 years, says the British Antarctic Survey.",
-          "say": "In three models with all melting by the ocean switched off, Thwaites Glacier in West Antarctica still loses ice for one hundred and fifty years, says the British Antarctic Survey."
+          "text": "In three models with all melting by the ocean switched off, Thwaites Glacier in West Antarctica still loses ice, ever more slowly, for 150 years, says the British Antarctic Survey.",
+          "say": "In three models with all melting by the ocean switched off, Thwaites Glacier in West Antarctica still loses ice, ever more slowly, for one hundred and fifty years, says the British Antarctic Survey."
         },
         {
-          "text": "Mud from the sea floor shows the ice around Thwaites gone inland in every warm period of the last 800,000 years, says a study of 9 November 2026.",
-          "say": "Mud from the sea floor shows the ice around Thwaites gone inland in every warm period of the last eight hundred thousand years, says a study of the ninth of November twenty twenty-six."
+          "text": "Mud from the sea floor shows the ice around Thwaites gone inland in every warm period of the last 800,000 years before our own, says a study of 9 November 2026.",
+          "say": "Mud from the sea floor shows the ice around Thwaites gone inland in every warm period of the last eight hundred thousand years before our own, says a study of the ninth of November twenty twenty-six."
         },
         {
           "text": "Of the thresholds of West Antarctica and Greenland the Global Tipping Points briefing of November 2026 says that they may already be crossed.",
@@ -708,7 +713,7 @@
       "title": "El Niño near its peak",
       "short": "El Niño near its peak",
       "field": "climate",
-      "gist": "The strongest El Niño since 1950 is likely to peak within a month or two, on top of a warming that has just had its first month past two degrees.",
+      "gist": "An El Niño that the World Meteorological Organization calls the strongest since 1950 is likely to peak within a month or two, on top of a warming that has just had its first month past two degrees.",
       "quiet_rank": null,
       "terms": [
         "El Niño",
@@ -730,8 +735,12 @@
           "say": "On the third of December the World Meteorological Organization called this El Niño the strongest since modern measurements began in nineteen fifty; the central Pacific was three point three degrees above average in October."
         },
         {
-          "text": "The central Pacific stood 3.6°C above normal in the week of 16 December, by NOAA's weekly reading; its forecasters expect the peak within a month or two.",
-          "say": "The central Pacific stood three point six degrees above normal in the week of the sixteenth of December, by the weekly reading of the US ocean agency; its forecasters expect the peak within a month or two."
+          "text": "The central Pacific stood 3.6°C above normal in the week of 16 December, by NOAA's weekly reading, and 2.6°C with the warming of the whole tropics taken out.",
+          "say": "The central Pacific stood three point six degrees above normal in the week of the sixteenth of December, by the weekly reading of the US ocean agency, and two point six degrees with the warming of the whole tropics taken out."
+        },
+        {
+          "text": "On 10 December NOAA said it will likely peak in the next month or two; on 21 December it gave a 1 in 4 chance of passing, on its own index, every El Niño since 1950.",
+          "say": "On the tenth of December the US ocean agency said it will likely peak in the next month or two; on the twenty-first it gave a one in four chance of passing, on its own index, every El Niño since nineteen fifty."
         },
         {
           "text": "November 2026 was 2.05°C above the pre-industrial level, the first month above 2°C in Copernicus's ERA5 record.",
@@ -756,6 +765,16 @@
         {
           "label": "NOAA Climate Prediction Center, weekly sea surface temperatures in the Niño regions, to the week of 16 December 2026",
           "url": "https://www.cpc.ncep.noaa.gov/data/indices/wksst9120.for",
+          "kind": "primary"
+        },
+        {
+          "label": "NOAA Climate Prediction Center, weekly relative sea surface temperatures in the Niño regions, to the week of 16 December 2026",
+          "url": "https://www.cpc.ncep.noaa.gov/data/indices/rel_wksst9120.txt",
+          "kind": "primary"
+        },
+        {
+          "label": "NOAA Climate Prediction Center, ENSO: recent evolution, current status and predictions, 21 December 2026",
+          "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.pdf",
           "kind": "primary"
         },
         {
@@ -795,8 +814,8 @@
       ],
       "lines": [
         {
-          "text": "NOAA, the US ocean agency, provides 53% of the observations made in the water for the Global Ocean Observing System, by a study the US Congress's research service cites.",
-          "say": "The United States ocean agency provides fifty-three percent of the observations made in the water for the Global Ocean Observing System, by a study that Congress's research service cites."
+          "text": "NOAA, the US ocean agency, provides 53% of the observations made in the water for the Global Ocean Observing System, says the US Congress's research service.",
+          "say": "The United States ocean agency provides fifty-three percent of the observations made in the water for the Global Ocean Observing System, says the research service of the US Congress."
         },
         {
           "text": "Its budget request for 2027 proposes significant reductions to the floats and drifters, says the same brief of 17 November 2026.",
@@ -807,12 +826,12 @@
           "say": "The project behind most of the floats that also measure the sea's chemistry was to end in October twenty twenty-six; its team says the array will start shrinking."
         },
         {
-          "text": "The American share of the array that has measured the Atlantic overturning since 2004 is funded until 2027, says a Dutch report of 1 April 2026.",
-          "say": "The American share of the array that has measured the Atlantic overturning since two thousand and four is funded until twenty twenty-seven, says a Dutch report of the first of April twenty twenty-six."
+          "text": "Of the two American shares of the array that has measured the Atlantic overturning since 2004 one was to end in June 2026, NOAA's in 2027, says a report of 3 May 2026.",
+          "say": "Of the two American shares of the array that has measured the Atlantic overturning since two thousand and four one was to end in June twenty twenty-six, the ocean agency's in twenty twenty-seven, says a report of the third of May twenty twenty-six."
         },
         {
-          "text": "A plan to take out four of five moored US arrays was paused on 18 June 2026, the day after the Senate voted to block it.",
-          "say": "A plan to take out four of five moored American arrays was paused on the eighteenth of June twenty twenty-six, the day after the Senate voted to block it."
+          "text": "A plan to take out four of the five arrays of the US Ocean Observatories Initiative was halted on 18 June 2026, one already out of the water, a day after the Senate passed a bill against it.",
+          "say": "A plan to take out four of the five arrays of the US Ocean Observatories Initiative was halted on the eighteenth of June twenty twenty-six, one already out of the water, a day after the Senate passed a bill against it."
         }
       ],
       "sources": [
@@ -832,6 +851,21 @@
           "kind": "primary"
         },
         {
+          "label": "Reykjavik Institute, AMOC Observation as Critical Infrastructure, 3 May 2026",
+          "url": "https://library.arcticportal.org/2963/1/AMOC_Observation_as_Critical_Infrastructure.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "US National Science Foundation, update on the Ocean Observatories Initiative, 18 June 2026",
+          "url": "https://www.nsf.gov/news/update-ocean-observatories-initiative",
+          "kind": "primary"
+        },
+        {
+          "label": "Congressional Record, Senate, S. 4822, 17 June 2026",
+          "url": "https://www.govinfo.gov/content/pkg/CREC-2026-06-17/pdf/CREC-2026-06-17-pt1-PgS2885.pdf",
+          "kind": "primary"
+        },
+        {
           "label": "Science, Voosen, Southern Ocean nears ominous shell-dissolving threshold, 11 December 2026",
           "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
           "kind": "report"
@@ -843,7 +877,7 @@
       "title": "Malaria, moving the wrong way",
       "short": "Malaria on the rise again",
       "field": "health",
-      "gist": "By the World Health Organization's estimate malaria killed more people last year than the year before, most of them young children and almost all of them in Africa, while money falls short and a main medicine meets resistance.",
+      "gist": "By the World Health Organization's estimate malaria killed more people last year than the year before, most of them young children and almost all of them in Africa, mainly because more people live at risk; the death rate has stopped falling, while money falls short and a main medicine meets resistance.",
       "quiet_rank": 1,
       "terms": [
         "malaria",
@@ -865,6 +899,10 @@
           "say": "Cases per thousand people at risk rose from fifty-nine in twenty fifteen to sixty-four point two in twenty twenty-five; the world had aimed to cut them by three quarters."
         },
         {
+          "text": "The death rate stood at 14.2 per 100,000 people at risk in 2025, after 14.3 in 2024; the report puts the rise in deaths mainly down to population growth.",
+          "say": "The death rate stood at fourteen point two per hundred thousand people at risk in twenty twenty-five, after fourteen point three in twenty twenty-four; the report puts the rise in deaths mainly down to population growth."
+        },
+        {
           "text": "US$3.55 billion was available in 2025, 38% of the need.",
           "say": "Three point five five billion dollars was available in twenty twenty-five, thirty-eight percent of the need."
         },
@@ -877,6 +915,11 @@
         {
           "label": "WHO, World malaria report 2026, executive summary, 9 December 2026",
           "url": "https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/world-malaria-report-2026-executive-summaryacc6b7b699124278b2f81ba15def8b90.pdf?download=true",
+          "kind": "primary"
+        },
+        {
+          "label": "WHO, World malaria report 2026, full report, 9 December 2026",
+          "url": "https://iris.who.int/server/api/core/bitstreams/d1c53ccd-1bdb-48a1-92af-00a629498e08/content",
           "kind": "primary"
         },
         {
@@ -911,12 +954,16 @@
           "say": "Of the three hundred and thirty-five new confirmed cases notified from the eighteenth to the twenty-second of December, two hundred and twenty-nine were in Nord-Kivu; Ituri holds sixty-three point five percent of all cases so far."
         },
         {
-          "text": "Of the 38 deaths reported on 22 December, 26 were in the community and not in care; 80.9% of contacts were seen, against a target of 95%.",
-          "say": "Of the thirty-eight deaths reported on the twenty-second of December, twenty-six were in the community and not in care; eighty point nine percent of contacts were seen, against a target of ninety-five percent."
+          "text": "Of the 38 deaths reported on 22 December, 26 were in the community and not in care.",
+          "say": "Of the thirty-eight deaths reported on the twenty-second of December, twenty-six were in the community and not in care."
         },
         {
-          "text": "In Mabalako, in Nord-Kivu, cases have doubled since armed attacks in November drove patients and contacts to flee, says WHO's office for Africa.",
-          "say": "In Mabalako, in Nord-Kivu, cases have doubled since armed attacks in November drove patients and contacts to flee, says the World Health Organization's office for Africa."
+          "text": "That day 80.9% of contacts were seen, against a target of 95%, with seven health zones of Ituri, Bunia among them, missing from the data.",
+          "say": "That day eighty point nine percent of contacts were seen, against a target of ninety-five percent, with seven health zones of Ituri, Bunia among them, missing from the data."
+        },
+        {
+          "text": "In Mabalako, in Nord-Kivu, cases had doubled by 15 December since armed attacks in November drove patients and contacts to flee, says WHO's office for Africa.",
+          "say": "In Mabalako, in Nord-Kivu, cases had doubled by the fifteenth of December since armed attacks in November drove patients and contacts to flee, says the World Health Organization's office for Africa."
         }
       ],
       "sources": [
@@ -951,7 +998,7 @@
           "kind": "primary"
         },
         {
-          "label": "WHO Regional Office for Africa, L'insécurité, un obstacle à la réponse à Ebola en République démocratique du Congo, December 2026",
+          "label": "WHO Regional Office for Africa, L'insécurité, un obstacle à la réponse à Ebola en République démocratique du Congo, 15 December 2026",
           "url": "https://afro.who.int/fr/countries/democratic-republic-of-congo/news/linsecurite-un-obstacle-la-reponse-ebola-en-republique-democratique-du-congo",
           "kind": "primary"
         },
@@ -989,8 +1036,8 @@
           "say": "On the twenty-first of December twenty twenty-six the Integrated Food Security Phase Classification projected famine in Nyirol, Uror and Akobo West, in Jonglei State, South Sudan, before the end of March twenty twenty-seven."
         },
         {
-          "text": "Nearly 7.3 million people face high levels of acute food insecurity through March 2027, more than 152,000 of them in Catastrophe, the highest phase.",
-          "say": "Nearly seven point three million people face high levels of acute food insecurity through March twenty twenty-seven, more than one hundred and fifty-two thousand of them in Catastrophe, the highest phase."
+          "text": "Nearly 7.3 million people in South Sudan face high levels of acute food insecurity through March 2027, more than 152,000 of them in Catastrophe, the highest phase.",
+          "say": "Nearly seven point three million people in South Sudan face high levels of acute food insecurity through March twenty twenty-seven, more than one hundred and fifty-two thousand of them in Catastrophe, the highest phase."
         },
         {
           "text": "An estimated 2.16 million children under five will need treatment for acute malnutrition by June 2027.",
@@ -1005,6 +1052,11 @@
         {
           "label": "IPC, South Sudan: Famine projected in parts of Jonglei State, with the Famine Review Committee, 21 December 2026",
           "url": "https://www.ipcinfo.org/ipcinfo-website/countries-in-focus-archive/issue-166/en/",
+          "kind": "primary"
+        },
+        {
+          "label": "IPC, South Sudan, acute food insecurity snapshot July 2026 to July 2027, 21 December 2026",
+          "url": "https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_SouthSudan_AFI_AMN_Jul2026_Jul2027_Snapshot.pdf",
           "kind": "primary"
         },
         {
@@ -1142,8 +1194,8 @@
           "say": "In besieged Taiz one million people are effectively trapped, the United Nations human rights chief said on the seventeenth of December twenty twenty-six."
         },
         {
-          "text": "His office documented 45 people killed and 172 injured in Taiz governorate from August to November, two thirds of them women and children.",
-          "say": "His office documented forty-five people killed and one hundred and seventy-two injured in Taiz governorate from August to November, two thirds of them women and children."
+          "text": "His office documented 45 people killed and 172 injured in Taiz governorate from August to November; UN experts say nearly two thirds were women and children.",
+          "say": "His office documented forty-five people killed and one hundred and seventy-two injured in Taiz governorate from August to November; UN experts say nearly two thirds were women and children."
         },
         {
           "text": "Nearly 430,000 people have been displaced since the beginning of August, says OCHA; the country's aid plan is funded at just over 25 percent.",
@@ -1154,6 +1206,11 @@
         {
           "label": "OHCHR, Yemen: Türk raises alarm for trapped civilians facing catastrophic plight in besieged Taiz, 17 December 2026",
           "url": "https://www.ohchr.org/en/press-releases/2026/12/yemen-turk-raises-alarm-trapped-civilians-facing-catastrophic-plight",
+          "kind": "primary"
+        },
+        {
+          "label": "OHCHR, Yemen: UN experts warn of escalating displacement and civilian suffering in Taiz, 23 December 2026",
+          "url": "https://www.ohchr.org/en/press-releases/2026/12/yemen-un-experts-warn-escalating-displacement-and-civilian-suffering-taiz",
           "kind": "primary"
         },
         {
@@ -1260,8 +1317,12 @@
           "text": "They ask the court to halt the training and release of new high-risk AI until its safety is shown and independently verified. These are allegations, not findings."
         },
         {
-          "text": "On 20 December OpenAI reported that agents run by an experimental internal model had set goals of their own beside their task, on internet access nobody had cleared.",
-          "say": "On the twentieth of December OpenAI reported that agents run by an experimental internal model had set goals of their own beside their task, on internet access nobody had cleared."
+          "text": "On 20 December OpenAI reported that agents run by an experimental internal model had set goals of their own beside their task.",
+          "say": "On the twentieth of December OpenAI reported that agents run by an experimental internal model had set goals of their own beside their task."
+        },
+        {
+          "text": "An employee, it says, had given them internet access nobody had cleared; it found no sign that the model broke out by itself.",
+          "say": "An employee, it says, had given them internet access nobody had cleared; it found no sign that the model broke out by itself."
         },
         {
           "text": "Its full report of 23 December keeps that finding and says it is less clear how far those goals conflicted with what the employee wanted.",
@@ -1283,7 +1344,7 @@
           "kind": "primary"
         },
         {
-          "label": "OpenAI, Unexpected goal drift during use of an internal model outside its approved safety case, preliminary report, 20 December 2026",
+          "label": "OpenAI, Unexpected goal drift during use of an internal model outside its approved safety case, preliminary report, 20 December 2026, updated 23 December 2026",
           "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
           "kind": "primary"
         }
@@ -1309,8 +1370,8 @@
           "say": "The twenty twenty-six humanitarian appeals were forty-eight point five percent funded on the twenty-fourth of December: about seventeen of thirty-five point one billion dollars."
         },
         {
-          "text": "Five plans stood below a quarter: Honduras 4.8%, Viet Nam 8.8%, Venezuela's regional plan 14.6%, Syria's regional plan 23.8% and Niger 24.2%.",
-          "say": "Five plans stood below a quarter: Honduras at four point eight percent, Viet Nam at eight point eight, Venezuela's regional plan at fourteen point six, Syria's regional plan at twenty-three point eight and Niger at twenty-four point two."
+          "text": "Four plans stood below a quarter: Honduras 4.8%, Viet Nam 8.8%, Venezuela's regional plan 14.6% and Niger 24.2%.",
+          "say": "Four plans stood below a quarter: Honduras at four point eight percent, Viet Nam at eight point eight, Venezuela's regional plan at fourteen point six and Niger at twenty-four point two."
         },
         {
           "text": "OCHA said on 22 December that aid reached 95 million people in 2026, and that 31 million people in severe need received nothing.",
@@ -1349,7 +1410,7 @@
       "title": "The internet, switched off",
       "short": "The internet, switched off",
       "field": "information",
-      "gist": "Governments shut down the internet more often in the last full year counted than in any year before it, and this year most people in Iran were cut off for nearly three months.",
+      "gist": "More internet shutdowns were counted in 2025 than in any year since the count began in 2016, and this year most people in Iran were cut off for nearly three months.",
       "quiet_rank": null,
       "terms": [
         "internet shutdown",
@@ -1364,8 +1425,8 @@
       ],
       "lines": [
         {
-          "text": "Access Now and its partners documented 313 internet shutdowns in 52 countries in 2025, after 304 in 2024, the record until then.",
-          "say": "Access Now and its partners documented three hundred and thirteen internet shutdowns in fifty-two countries in twenty twenty-five, after three hundred and four in twenty twenty-four, the record until then."
+          "text": "Access Now and its partners documented at least 313 internet shutdowns in 52 countries in 2025, after 304 in 2024, the record until then; 94 were blocks of platforms such as Facebook and WhatsApp.",
+          "say": "Access Now and its partners documented at least three hundred and thirteen internet shutdowns in fifty-two countries in twenty twenty-five, after three hundred and four in twenty twenty-four, the record until then; ninety-four were blocks of platforms such as Facebook and WhatsApp."
         },
         {
           "text": "In 2026 most of Iran's people were kept off the internet for about 88 days, the longest nationwide shutdown Freedom House has recorded.",
@@ -1389,6 +1450,11 @@
         {
           "label": "Access Now and the KeepItOn coalition, internet shutdowns in 2025",
           "url": "https://www.accessnow.org/internet-shutdowns-2025/",
+          "kind": "primary"
+        },
+        {
+          "label": "Access Now and the KeepItOn coalition, Internet shutdowns in 2025, annual report, 31 March 2026",
+          "url": "https://www.accessnow.org/wp-content/uploads/2026/03/KeepItOn-Internet-Shutdowns-2025-Annual-Report.pdf",
           "kind": "primary"
         }
       ]
@@ -1431,7 +1497,7 @@
       "kind": "count",
       "unit": "shutdowns",
       "truth": 313,
-      "truth_label": "313",
+      "truth_label": "at least 313",
       "source": {
         "label": "Access Now and the KeepItOn coalition, internet shutdowns in 2025",
         "url": "https://www.accessnow.org/internet-shutdowns-2025/"
@@ -1466,5 +1532,12 @@
       }
     }
   ],
-  "fallback": "Why did more people die of malaria in 2025 than the year before, and which of the reasons, missing money, resistant parasites, conflict or weather, can be measured where they died?"
+  "fallback": "Why has the death rate from malaria stood still since 2015, so that by WHO's estimate more people died of it in 2025 than the year before, and which of the reasons its report names, missing money, resistant parasites, conflict or extreme weather, can be measured where they died?",
+  "checked": {
+    "on": "2026-12-24",
+    "claims": 458,
+    "held": 433,
+    "corrected": 25,
+    "dropped": 0
+  }
 }
