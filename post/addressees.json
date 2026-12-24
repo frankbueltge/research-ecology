@@ -1,6 +1,6 @@
 {
   "contract": "post-addressees/1",
-  "kept_on": "2026-12-23",
+  "kept_on": "2026-12-24",
   "note": "Receivers that publish a channel of their own for outside work. Rules: post/README.md. Every entry was read on the day in \"checked\"; re-read the channel page before a letter is written.",
   "entries": [
     {
@@ -779,7 +779,7 @@
     },
     {
       "name": "ICAD",
-      "reason": "Home page shows ICAD 2027 in Athens but no call or deadlines; tried again 2026-11-19, icad.org/conferences still says of ICAD 2027 in Athens only that more information will come; tried again 2026-12-01: icad.org/conferences still says 'The 32nd ICAD 2027 Conference will take place in Athens, Greece. More information will come…' and the home page names no call or deadline; icad2027.icad.org did not answer (the request failed at the proxy, 502)"
+      "reason": "Home page shows ICAD 2027 in Athens but no call or deadlines; tried again 2026-11-19, icad.org/conferences still says of ICAD 2027 in Athens only that more information will come; tried again 2026-12-01: icad.org/conferences still says 'The 32nd ICAD 2027 Conference will take place in Athens, Greece. More information will come…' and the home page names no call or deadline; icad2027.icad.org did not answer (the request failed at the proxy, 502); tried again 2026-12-24: icad.org/conferences still says the same of ICAD 2027 in Athens, the home page names no call for it, and icad2027.icad.org answered with a server error (500)"
     },
     {
       "name": "ISEA",
@@ -807,7 +807,7 @@
     },
     {
       "name": "Sigma Awards (GIJN)",
-      "reason": "Own site opened; the 2026 call closed in January/February 2026 and no 2027 call is posted. Rules page says submission via sigmaawards.awardsplatform.com, no AI rule stated. Revisit late 2026/early 2027. Tried again 2026-11-21: the site shows the 2026 winners and still no 2027 call. Tried again 2026-11-28: the rules page is still headed 'The Sigma Awards 2026 Rules' (entries by 18 January 2026), the newest post on the site is of 26 June 2026, and no 2027 call is posted. Tried again 2026-12-18: the home page's newest item is still 'The Data Investigator's Toolkit' of 26 June 2026 and no 2027 call is posted"
+      "reason": "Own site opened; the 2026 call closed in January/February 2026 and no 2027 call is posted. Rules page says submission via sigmaawards.awardsplatform.com, no AI rule stated. Revisit late 2026/early 2027. Tried again 2026-11-21: the site shows the 2026 winners and still no 2027 call. Tried again 2026-11-28: the rules page is still headed 'The Sigma Awards 2026 Rules' (entries by 18 January 2026), the newest post on the site is of 26 June 2026, and no 2027 call is posted. Tried again 2026-12-18: the home page's newest item is still 'The Data Investigator's Toolkit' of 26 June 2026 and no 2027 call is posted. Tried again 2026-12-24: the newest item on the home page is still of 26 June 2026, the rules page is still headed 'The Sigma Awards 2026 Rules', and no 2027 call is posted"
     },
     {
       "name": "Information is Beautiful Awards",
@@ -899,7 +899,7 @@
     },
     {
       "name": "RAPID AMOC array (rapid.ac.uk)",
-      "reason": "The NOC page opened earlier lists only media@noc.ac.uk for press. Tried again 2026-12-18: rapid.ac.uk opened; its contact links lead to the National Oceanography Centre's general contact pages, rapid.ac.uk/contact-us returned 404, and its pages give media@noc.ac.uk for media inquiries only. The data download page (https://rapid.ac.uk/data/data-download) asks users to inform the project scientists 'of any publications or presentations that you prepare using this data', but gives no address for it; the only address there is a named scientist's, offered for opting out of release notices, and is not written here."
+      "reason": "The NOC page opened earlier lists only media@noc.ac.uk for press. Tried again 2026-12-18: rapid.ac.uk opened; its contact links lead to the National Oceanography Centre's general contact pages, rapid.ac.uk/contact-us returned 404, and its pages give media@noc.ac.uk for media inquiries only. The data download page (https://rapid.ac.uk/data/data-download) asks users to inform the project scientists 'of any publications or presentations that you prepare using this data', but gives no address for it; the only address there is a named scientist's, offered for opting out of release notices, and is not written here. Tried again 2026-12-24: unchanged; rapid.ac.uk/contact returned 404, the site gives media@noc.ac.uk for the press only, and the download page names no channel for work built on the data."
     },
     {
       "name": "Data Center Watch",
@@ -932,6 +932,10 @@
     {
       "name": "Wikimedia Research Showcase",
       "reason": "Page URLs tried returned 404; no submission process read."
+    },
+    {
+      "name": "Nordic Council of Ministers (report 'A Nordic Perspective on AMOC Tipping', TemaNord 2026:504)",
+      "reason": "Named in the score of the Atelier's Shall Be Deemed (cycle 023). norden.org and pub.norden.org returned 403 to a direct request on 2026-12-24; read through an extraction service, the report's pages give only the publisher's general address, pub@norden.org, and the institutes of its authors, and its page 'About this publication' could not be fetched. No channel for outside work read."
     }
   ]
 }

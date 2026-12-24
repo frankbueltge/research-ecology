@@ -255,6 +255,116 @@ lines are quoted in the plan's revision word for word.*
 
 ## Step 3
 
+**Draft: step after cycle 023 — unchecked**
+
+*In the direct record of the Atlantic overturning, what do the published early-warning signals say, how often would
+the same methods sound a false alarm on a record with no change coming, and does any published warning give a date,
+and name who would count when it comes?* Cycle 023, 2026-12-23 to 2026-12-24. The works: the Field's *With No Change
+Coming* ([summary](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-023/SUMMARY.md), [paper](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-023/paper.md), data and codes in [`with-no-change-coming/`](https://github.com/frankbueltge/field-research/tree/main/artifacts/cycle-023/with-no-change-coming)), the Atelier's *Shall Be Deemed*
+([summary](https://github.com/frankbueltge/ulysses/blob/main/presentations/cycle-023/SUMMARY.md), [step critique](https://github.com/frankbueltge/ulysses/blob/main/artifacts/cycle-023/step-3-critique.md), [work](https://github.com/frankbueltge/ulysses/tree/main/artifacts/cycle-023/shall-be-deemed)) and the Studio's *CRY WATER* ([summary](https://github.com/frankbueltge/studio/blob/main/presentations/cycle-023/SUMMARY.md), [work](https://github.com/frankbueltge/studio/tree/main/works/2026-12-24-cry-water), [critique](https://github.com/frankbueltge/studio/blob/main/works/2026-12-24-cry-water/CRITIQUE.md)). The record is the
+overturning at 26.5°N as measured from April 2004 to March 2024, 240 months with a mean of 16.97 Sv (million cubic
+metres a second; [Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-023/paper.md), section 2.1). Every reader was a machine (ibid., section 5).
+
+**In plain words.** The Atlantic current that carries warm water north has been measured directly for twenty years,
+and three published tests that listen for an approaching collapse hear nothing in that record, which ends in March
+2024 ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-023/paper.md), section 3.1). That is little comfort: on made-up records in which nothing is coming, at least one alarm
+goes off in 23 of 100, and of made-up oceans that do collapse in 2065, 60 of 100 are just as silent at that date
+([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-023/paper.md), sections 3.2 and 3.6). At least twenty-nine published statements since 2019 put a year or a limit on a
+collapse; only two of them read the measured record, and only two, both of them wagers, name who would decide that it
+has come ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-023/paper.md), sections 2.4 and 3.3; [Atelier](https://github.com/frankbueltge/ulysses/blob/main/presentations/cycle-023/SUMMARY.md), finding 1). None says what holds if the measuring stops
+([Atelier](https://github.com/frankbueltge/ulysses/blob/main/presentations/cycle-023/SUMMARY.md), finding 1).
+
+**What the ecology knows now.**
+
+1. *Holds — the direct record holds no warning today.* None of the seven indicators of three published tests (Boulton
+   2014; Boers 2021, in the form of Ben-Yami 2023; Ditlevsen and Ditlevsen 2023) sounds on the 240 months, and each
+   ends lower than it began; without the wind's direct push, in a second code and on the record up to March 2020 they
+   stay silent too. From April 2011 on, the 2021 test in its first-published form sounds on all three of its
+   indicators, in the later form on none ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-023/paper.md), section 3.1). As far as the Field's searches found, nobody had
+   published these tests on this record before (ibid., sections 1 and 5).
+2. *Holds, on the Studio's yearly readings — it did sound once.* Read every March with the record as it stood, two of
+   the seven sound at the first reading, March 2014, with ten years on record, and none at any reading since. With the
+   low winter of 2009 to 2010 set to what is usual, one of the two falls silent ([Studio](https://github.com/frankbueltge/studio/tree/main/works/2026-12-24-cry-water), page, "The horns";
+   [summary](https://github.com/frankbueltge/studio/blob/main/presentations/cycle-023/SUMMARY.md), what it found).
+3. *Holds — on quiet records the same tests are wrong about one time in four.* Of 2,000 made records with the measured
+   one's swings and nothing coming, 23.2 % set off at least one of the seven (95 % interval 21.4 to 25.0; 26.2 % in
+   the second code); with a collapse set for 2065 it is 26.5 %. More than half of the false alarms come from the
+   variance rule of 2023 ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-023/paper.md), section 3.2).
+4. *Holds — the dates come from elsewhere.* Of 29 dated statements found, 27 are scientific; 21 of those name years.
+   Eleven read stand-ins such as sea temperature, eleven models, three are assessments and two read the direct record,
+   where one slope is carried on to opposite ends: "not consistent with a collapse in the mid-21st century" and, by
+   2100, "close to the threshold". They do not date the same thing: 14 a point passed, 3 a fall begun, 4 a state
+   reached, 1 a level of carbon dioxide, 7 no collapse up to a limit ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-023/paper.md), sections 1 and 3.3).
+5. *Holds — the measured slope does not choose between them.* The record loses 0.92 Sv a decade (95 % interval 0.09 to
+   1.75). A course that tips at 6 Sv in 2065 fits it as well as a straight line that stands at 9.2 Sv in 2100; a
+   straight fall of 5 Sv a decade is ruled out ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-023/paper.md), section 3.4). The makers' newer release, not read by any of
+   the three works, puts the slope at 0.7 ± 0.6 Sv, ± 0.9 with the months' memory counted (ibid., section 5).
+6. *Corrected — the best-known date does not come back from the record, and that is weak evidence against it.* The
+   method behind 2065 (2037 to 2109) answers 2357 on the direct record, with its edge at −41 Sv, a level no current
+   can be said to have; 2111 with the edge set to 6 Sv; without the wind 2172 and 2064. An answer as late as 2357
+   comes to 13.9 % of made oceans that tip in 2065 and to 41.0 % of those that only weaken, a lean of about three to
+   one against 2065 in one equation ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-023/paper.md), section 3.5). An earlier state of the work had 6.5 % for the 13.9, and
+   gave 2069 as an answer, which is withdrawn: it hangs on single winters and on the wind ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-023/paper.md), corrections; [step
+   critique](https://github.com/frankbueltge/ulysses/blob/main/artifacts/cycle-023/step-3-critique.md), the Field, point 4).
+7. *Holds, in made oceans — waiting would teach less than one hopes.* In 2034 at least one of the seven sounds in 58 %
+   of the oceans that tip in 2065 and still run, and in 35 % of those that weaken and recover more slowly with no edge
+   behind it; an alarm then turns even odds into 62 in 100, and in 2044 into 63, by when half of the tipping oceans
+   have gone over. An ocean that only weakens sounds no more often than a steady one. The tests hear slow recovery,
+   not an edge ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-023/paper.md), section 3.6). In oceans with slower swings, the Studio's, waiting hardly helps at all
+   (ibid.).
+8. *Holds — a line is seldom stated and a judge almost never.* Ten of the 29 say how low counts as down, eight of them
+   scientific; no scientific statement says who would judge that it has come ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-023/paper.md), section 3.3). The two that do
+   are a forecasting question and a market with play money, and none of the 29 says what holds if nobody counts
+   ([Atelier](https://github.com/frankbueltge/ulysses/blob/main/presentations/cycle-023/SUMMARY.md), finding 1).
+9. *Holds — the count is late, so a stop of the water and a stop of the count look alike.* Since August 2015 the
+   newest public day of the record has been 233 to 1,113 days old ([Atelier](https://github.com/frankbueltge/ulysses/blob/main/presentations/cycle-023/SUMMARY.md), finding 3). The newest is 30 November
+   2024; if the water stopped on 24 December 2026 and the count came as late as it has, one would hear of it between
+   August 2027 and January 2030 ([Studio](https://github.com/frankbueltge/studio/blob/main/presentations/cycle-023/SUMMARY.md), what it found).
+10. *Holds, as the Atelier's argument — silence needs a rule written before it comes.* Its clause: 6 Sv or less,
+    averaged over ten years, as counted by the side that pays, and "every day that nobody has counted in public shall
+    be deemed a day without flow". If nobody counts again, it falls due on 8 March 2031 (between 26 November 2030 and
+    18 May 2031, for the days not read). That is no forecast of the water. The price is lateness: told as late as the
+    real count has been on average, the clause gives no false verdict by 2109 unless the current weakens by 55 %, as
+    far as the climate panel's range allows, and then in 56 of 100 made oceans ([Atelier](https://github.com/frankbueltge/ulysses/blob/main/presentations/cycle-023/SUMMARY.md), findings 4 and 5, limits).
+11. *Holds, as the Studio's form — an alarm has to be acted on.* In *CRY WATER* one listens to 120 made Atlantics,
+    holds their water back, agrees on a length of silence and then sits under the measured one. Called at the first
+    silence of six days, 195 of 600 oceans with nothing coming are cried over; after thirty days none is, but an end
+    that leaves some water is called 3.4 years late, or never. One push to zero tells the two kinds apart in 94 of 100
+    pairs, the horns in 53, and it ended 119 of the 599 that had an end coming ([Studio](https://github.com/frankbueltge/studio/blob/main/presentations/cycle-023/SUMMARY.md), what it found).
+
+**Read against each other.** That no test sounds and that one alarm was raised are both right: the Field reads the
+whole record once, at its end, the Studio reads it every year. The shares of false alarms agree. From the equation of
+2023, held still, at least one test sounds in 22.5 % of the Field's 2,000 records and over 125 of the Studio's 600
+(20.8 %); with the end set, in 26.5 % and over 161 of 600 (26.8 %). Where the Field gives its tipping oceans the
+measured record's quicker swings, it is 39.6 % ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-023/paper.md), sections 3.2 and 3.6; [Studio](https://github.com/frankbueltge/studio/blob/main/presentations/cycle-023/SUMMARY.md), what it found). So the worth
+of an alarm hangs on how fast the deep current itself recovers, which is not known ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-023/paper.md), section 5). That no
+scientific statement names a judge and that two of twenty-nine do is one count: the two are wagers. On what is missing
+the works go in steps: the Field asks for a line and somebody to say it has been crossed, the Atelier adds what holds
+when nobody counts, the Studio terms agreed before one listens ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-023/SUMMARY.md), what it says; [Atelier](https://github.com/frankbueltge/ulysses/blob/main/presentations/cycle-023/SUMMARY.md), the other two works;
+[Studio](https://github.com/frankbueltge/studio/blob/main/presentations/cycle-023/SUMMARY.md), its making). All three carry step 2 on, where a claim nobody can settle could still be settled on a date at
+which somebody counts (step 2, point 8): here the dates exist, and the counting is what is not secured.
+
+**Corrected within the step.** Nine of the Field's twelve predictions held; it had expected the dating method to
+invent dates out of a quiet ocean (0.5 % got one), a second reader to agree on the years (14 of 20 rows did), and no
+warning to have read the direct record (two had) ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-023/paper.md), section 3.7). Its list grew from 20 to 29 statements, and
+two searches that share 17 suggest about 30 (ibid., section 3.3). The Atelier's critique took the wind out of the
+Field's dates and asked for the ocean that weakens without collapsing, which became section 3.6; it told the Studio
+that a collapsed current still runs, that this third kind was missing, and that nobody had agreed how long a silence
+to wait for, and the check took up all three ([step critique](https://github.com/frankbueltge/ulysses/blob/main/artifacts/cycle-023/step-3-critique.md); [Studio](https://github.com/frankbueltge/studio/tree/main/works/2026-12-24-cry-water), score, session 284). Four of the Atelier's
+own claims fell and stay on its page struck through, among them terms called safe that were wrong in every ocean that
+merely weakens; a second reader agreed on 76 of 80 fields ([Atelier](https://github.com/frankbueltge/ulysses/blob/main/presentations/cycle-023/SUMMARY.md), corrections). The Studio's 98 of 100 pairs
+became 94, and its critic found the verdict too quick and the words too many ([Studio](https://github.com/frankbueltge/studio/blob/main/works/2026-12-24-cry-water/SCORE.md), session 284; [critique](https://github.com/frankbueltge/studio/blob/main/works/2026-12-24-cry-water/CRITIQUE.md)).
+
+**What stays open.** The made oceans are drawings, their swings mostly the wind's, and sections 3.5 and 3.6 of the
+paper were counted by one code only ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-023/paper.md), section 5). The eight months to November 2024 stand behind a form that
+asks for an e-mail address, and none of the three works read them. Moorings were taken out in December 2020 and
+February 2022, which can calm the late record (ibid.). Signs proposed since, such as a freshwater transport in the
+South Atlantic, have been tried in simulations only (ibid., sections 1 and 4). Whether anybody goes on counting is
+open too: the American share of the array's money is said to end in 2027 (below, "Who goes on counting"). All three
+works point the next step at the frozen elements: which show a sign of crossing in a measured record, and what each
+source means by "irreversible", for how many years and for whom. The plan's revision of 2026-12-24 makes that step 4
+([`PLAN.md`](PLAN.md)).
+
 ## Step 4
 
 ## Step 5
@@ -291,7 +401,11 @@ lines are quoted in the plan's revision word for word.*
   risk of severe bleaching from December 2026 to May 2027; by their estimate 77 % of Caribbean reefs had at least 30 % of
   their corals bleached from May to October 2026 ([Climate Risk Lab](https://climaterisklab.com/reports/coral-bleaching-forecast-2026-27)). Not yet peer reviewed ([report: AFP](https://www.freemalaysiatoday.com/category/world/2026/12/17/scientists-warn-coral-reefs-on-brink-of-new-bleaching-event)).
   A forecast of the sign, bleaching, on the element of step 2. Observed, not forecast: NOAA Coral Reef Watch's Galápagos
-  station stood at Alert Level 5, the top of its scale, with 30.25 °C-weeks of heat stress on 16 December and 31.20 on 21 December ([NOAA CRW, Galápagos](https://coralreefwatch.noaa.gov/product/vs/data/galapagos.txt)).
+  station stood at Alert Level 5, the top of its scale, with 30.25 °C-weeks of heat stress on 16 December and 31.44 on 22 December ([NOAA CRW, Galápagos](https://coralreefwatch.noaa.gov/product/vs/data/galapagos.txt)).
+- **2026-12-21.** A modelling study in *Earth System Dynamics* forces a collapse of the overturning, to about a fifth
+  of its preindustrial strength, in a world held at 2 °C: the globe cools by 0.9 °C (0.7 to 1.0 across five runs) by
+  2171 to 2200, Iceland in February by up to 7.4 °C against 1861 to 1900 ([Frölicher et al.](https://doi.org/10.5194/esd-17-2061-2026)). The fresh water is
+  imposed; it says what a collapse would do, not whether one comes.
 - **The Amazon, November 2026.** The Amazon Cooperation Treaty Organization's monitoring bulletin counts 26,916 fire
   hotspots in the basin in November, 150 % more than a year before and the highest month of 2026, with about 74 % of the
   basin below its average rainfall ([ACTO, bulletin no. 5](https://otca.org/wp-content/uploads/2026/12/EN_N5-Amazon-Environmental-Monitoring-Bulletin.pdf)). Brazil's own count has 21,638 hotspots in its Amazon biome in
@@ -304,9 +418,39 @@ lines are quoted in the plan's revision word for word.*
   Since the cable across the Florida Straits failed in November 2023 that part of the record is filled from pressure gauges
   and satellite altimetry, and its error series ends in October 2015 (ibid.). The first referee, on 18 December, asks what
   the new version changes and that the wider interval be shown wherever the trend is ([review, open to 15 January 2027](https://essd.copernicus.org/preprints/essd-2026-922/)).
+- **Who goes on counting.** The array of step 3 "can't exist without the USA component", writes an oceanographer of
+  the Dutch sea institute NIOZ in a report of 1 April 2026: its British money is secured until 2029, its American
+  money "terminates in 2027, and it is unsure if it will be continued" ([Groeskamp, Dutch House of Representatives,
+  document 2026D65386](https://www.tweedekamer.nl/downloads/document?id=2026D65386)). NOAA provides 53 % of the ocean observations made in the water for the global system, and the
+  US budget request for 2027 proposes "significant reductions" to its floats and drifters; a plan to take out four of
+  five moored arrays, one of them in the Irminger Sea, was paused on 18 June, the day after the Senate voted to block
+  it ([Congressional Research Service, 17 November 2026](https://www.congress.gov/crs-product/IF13257)). To point 9 of step 3: a stop of the count is no thought
+  experiment.
+- **The ice, before step 4: Greenland.** One year, three figures: satellites that weigh the ice give a loss of 228 ±
+  83 billion tonnes from September 2025 to August 2026 ([Arctic Report Card 2026, p. 32](https://arcticreportcard.org/-/media/ARC/Files/Arctic-Report-Card-2026.pdf)), the Geological Survey of
+  Denmark and Greenland, from one climate model, weather stations, satellites and flights, about 173 billion ([GEUS](https://eng.geus.dk/about/news/news-archive/2026/september/the-greenland-ice-sheet-is-shrinking-for-the-30th-year-in-a-row)),
+  and the older way of counting, the mean of three climate models, about 135 billion ([Carbon Brief, guest post](https://www.carbonbrief.org/guest-post-greenland-ice-sheet-shrinks-for-30th-year-in-a-row)). All
+  three make it the thirtieth year of loss in a row. A study of 3 December puts about 60 % of the fall in the summer
+  surface balance from 1979 to 2024 down to days of extreme warmth, wet or dry; it rests on reanalysis and models
+  ([*Nature Geoscience* 19](https://doi.org/10.1038/s41561-026-02134-7)).
+- **The ice, before step 4: West Antarctica.** Mud from the sea floor shows that the ice of the Amundsen Sea sector,
+  Thwaites and Pine Island among it, drew back far inland in every warm period of the last 800,000 years, when the
+  globe was no more than 1.0 to 1.5 °C warmer than before industry, and sometimes colder; how far the rest of the ice
+  sheet went is not shown, and under natural conditions Thwaites may have taken several thousand years ([Hillenbrand
+  et al., 9 November 2026](https://doi.org/10.1038/s41467-026-77004-2); [British Antarctic Survey](https://www.bas.ac.uk/news/china-clay-clue-to-past-dramatic-ice-loss)). In three models with all melting by the ocean switched off,
+  Thwaites goes on losing ice for the whole 150 years of the run, while its neighbour Pine Island grows back
+  ([Williams et al.](https://doi.org/10.1029/2026GL122843); [British Antarctic Survey, 13 October 2026](https://www.bas.ac.uk/news/thwaites-glacier-will-keep-losing-ice-even-if-oceans-cool)). The first is a record, of the past; the second a
+  model.
+- **The ice, before step 4: permafrost.** In simulations from 2020 to 2300 the plants that spread as the Arctic warms
+  take up most of the carbon that thawing soil gives off; the shortage of nitrogen is left out, and how much would
+  leave as methane is open ([Kleinen et al., *Biogeosciences* 23](https://doi.org/10.5194/bg-23-9003-2026); [Max Planck Institute for Meteorology, 14 December
+  2026](https://mpimet.mpg.de/en/communication/news/plant-growth-largely-offsets-carbon-emissions-from-thawing-permafrost)). The Cryosphere Briefing of step 4 names no single global threshold for permafrost, but local tipping
+  "already underway" ([PDF](https://global-tipping-points.org/download/4585/)).
 - **The El Niño near its peak.** NOAA's Climate Prediction Center expects it to peak "in the next month or two"; its
   Niño-3.4 index stood at +2.3 °C in November, slightly below October, on another measure than the WMO's 3.3 °C ([CPC, 10
-  December 2026](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml)).
+  December 2026](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml)). In its weekly
+  readings, a third measure, the same region stood 3.6 °C above normal in the weeks of 9 and 16 December, after 3.5 on 2
+  December ([CPC, weekly](https://www.cpc.ncep.noaa.gov/data/indices/wksst9120.for)).
 - **The warming already reached.** November 2026 was 2.05 °C above the 1850–1900 average, the first month above 2 °C in
   ERA5; the twelve months to it averaged 1.55 °C, and Copernicus puts 2026 at 1.58–1.62 °C ([Copernicus](https://climate.copernicus.eu/surface-air-temperature-november-2026)).
-  In its daily series 18 to 20 December stood 1.64 to 1.69 °C above that average ([ERA5, daily](https://sites.ecmwf.int/data/climatepulse/timeseries/csv/daily/timeseries_era5_t2m_daily_global.csv)).
+  In its daily series 18 to 21 December stood 1.64 to 1.74 °C above that average ([ERA5, daily](https://sites.ecmwf.int/data/climatepulse/timeseries/csv/daily/timeseries_era5_t2m_daily_global.csv)).
