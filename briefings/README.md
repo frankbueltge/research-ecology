@@ -71,6 +71,8 @@ search result alone is not a source.
 A header with the date and the method of the attention count, then **The map**: a table of the thirteen
 fields of [`MAP.md`](MAP.md), in that order, each row saying where the field stands (a dated figure from
 the original source, linked), its direction and its signals. A field without news still has its row.
+Once the checked briefing is on main, a workflow copies these thirteen lines from its `.json` into `MAP.md`, which is the
+page the site links: nobody edits that table by hand.
 A direction is only what the source's own comparison shows: worse, better, steady, or unclear where it
 offers none on the same definition.
 
@@ -92,8 +94,9 @@ in Common Ground, best first. The first of them is the convening's fallback.
 
 Beside `after-cycle-NNN.md` stands `after-cycle-NNN.json`, the same matters as data, contract `briefing/2`.
 The rules are in the site's `src/lib/briefing/briefing.ts` and `map.ts`; `npm run briefing:check -- <file>`
-in frankbueltge.de says what is wrong with it. `after-cycle-011.json` is the model for the matters, under
-`briefing/1`, and [`map-2026-11-01.json`](map-2026-11-01.json) for the map. For each matter:
+in frankbueltge.de says what is wrong with it. The newest `after-cycle-NNN.json` here is the model for both, the matters
+and the map. ([`map-2026-11-01.json`](map-2026-11-01.json) is the map's first edition, with the eleven fields of its day: an
+archive, not a model.) For each matter:
 
 - `id`: a stable slug, the same when a matter returns; `title`, and `short` (28 characters at most);
 - `field`: its field on the map;
