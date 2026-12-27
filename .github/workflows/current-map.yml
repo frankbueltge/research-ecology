@@ -1,0 +1,52 @@
+name: Current map
+
+# briefings/MAP.md is what the site links as "the map". Its table is copied here from the newest checked
+# briefing, so that the page cannot fall behind it again (tools/current-map.mjs says how it once did).
+# Free: no secrets, a few seconds.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'briefings/after-cycle-*.json'
+      - 'briefings/MAP.md'
+      - 'tools/current-map.mjs'
+      - '.github/workflows/current-map.yml'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: current-map
+  cancel-in-progress: false
+
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Copy the newest checked map
+        run: node tools/current-map.mjs
+      - name: Commit when it moved
+        run: |
+          if git diff --quiet -- briefings/MAP.md; then
+            echo "Nothing moved."; exit 0
+          fi
+          git config user.name "Middle Relay"
+          git config user.email "relay@research-ecology.invalid"
+          git commit -m "map: the newest checked briefing" -- briefings/MAP.md
+          for i in 1 2 3 4 5; do
+            if git pull --rebase origin main && git push origin HEAD:main; then
+              echo "Pushed."; exit 0
+            fi
+            echo "Push attempt $i failed, retrying …"; sleep 5
+          done
+          echo "::error::Push failed after 5 attempts"; exit 1
