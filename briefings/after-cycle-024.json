@@ -5,11 +5,11 @@
   "map": [
     {
       "field": "war",
-      "state": "ACLED's Conflict Index finds political violence up 16% in the year to 30 November 2026. UCDP counted about 244,600 people killed in organised violence in 2025, up from about 187,000 in 2024. On 28 December 2026 US jets hit a military site and a shipyard in Havana.",
+      "state": "ACLED's Conflict Index finds political violence up 16% in the year to 30 November 2026. UCDP counted about 244,600 people killed in organised violence in 2025, up from about 187,000 in 2024. On 28 December 2026 US jets hit a military site and shipyard in Havana.",
       "as_of": "2026-11-30",
       "direction": "worse",
-      "compared_with": "ACLED's own comparison with its previous 12 months (\"Political violence rose by 16 % in 2026\"; air and drone strikes up 63%; 1 in 6 people exposed to conflict), on its event data for 1 December 2025 to 30 November 2026. ACLED counts differently from UCDP: never mix the two. UCDP: about 187,000 killed in organised violence in 2024 (same series), the rise from one-sided violence, 14,300 in 2024 to 76,500 in 2025. SIPRI: $2,887 billion of military spending in 2025, up 2.9% in real terms; revenues of the 100 largest arms producers up 7.7% to $766 billion in 2025 (7 December 2026). The attack on Havana is an event and no measure: the direction does not rest on it. The UN Secretary-General calls it a violation of international law; the US president says it destroyed weapons that Cuba was secretly developing, Cuba denies having any such weapons, and no independent check of the site was found.",
-      "signals": 1567,
+      "compared_with": "ACLED's own comparison with its previous 12 months (\"Political violence rose by 16% in 2026\"; over 1,200 events a day on average, up 10%; air and drone strikes up 63%; 1 in 6 people exposed to conflict), on its event data for 1 December 2025 to 30 November 2026. ACLED counts differently from UCDP: never mix the two. UCDP: about 187,000 killed in organised violence in 2024 (same series), the rise from one-sided violence, 14,300 in 2024 to 76,500 in 2025. SIPRI: $2,887 billion of military spending in 2025, up 2.9% in real terms; revenues of the 100 largest arms producers up 7.7% to $766 billion in 2025 (7 December 2026). The attack on Havana is an event and no measure: the direction does not rest on it. The UN Secretary-General calls it a violation of international law; the US president says it destroyed weapons that Cuba was secretly developing; Cuba says it has neither acquired nor developed offensive weapons to attack US territory. Satellite pictures read by AFP show at least two buildings partly or completely destroyed; no independent check of what they held was found.",
+      "signals": 1629,
       "lines": [
         {
           "text": "ACLED's Conflict Index finds political violence rose 16 percent in the year to 30 November 2026, and 1 in 6 people were exposed to conflict.",
@@ -20,8 +20,8 @@
           "say": "The Uppsala Conflict Data Program counted about two hundred and forty-four thousand six hundred people killed in organised violence in twenty twenty-five, up from about one hundred and eighty-seven thousand in twenty twenty-four, and a record sixty-five state-based conflicts."
         },
         {
-          "text": "On 28 December 2026 US jets hit a military site and a shipyard in Havana; the UN Secretary-General called it a violation of international law.",
-          "say": "On the twenty-eighth of December twenty twenty-six US jets hit a military site and a shipyard in Havana; the United Nations Secretary-General called it a violation of international law."
+          "text": "On 28 December 2026 US jets hit a military site and shipyard in Havana; the UN Secretary-General called it a violation of international law.",
+          "say": "On the twenty-eighth of December twenty twenty-six US jets hit a military site and shipyard in Havana; the United Nations Secretary-General called it a violation of international law."
         }
       ],
       "sources": [
@@ -64,16 +64,21 @@
           "label": "UN News, Security Council on the US attack on Cuba, 29 December 2026",
           "url": "https://news.un.org/en/story/2026/12/1169085",
           "kind": "primary"
+        },
+        {
+          "label": "AFP in the Jamaica Observer, satellite analysis of the Havana shipyard, 29 December 2026",
+          "url": "https://www.jamaicaobserver.com/2026/12/29/least-two-buildings-destroyed-us-hit-havana-port-satellite-analysis/",
+          "kind": "report"
         }
       ]
     },
     {
       "field": "hunger",
-      "state": "SOFI 2026 nowcasts 645 million people undernourished in 2025 (7.8%); 266 million in 47 food-crisis countries faced high acute food insecurity in 2025. On 21 December 2026 the IPC projected Famine in parts of Jonglei, South Sudan, by the end of March 2027.",
+      "state": "SOFI 2026 nowcasts 645 million people undernourished in 2025 (7.8%); 266 million in 47 food-crisis countries faced high acute food insecurity in 2025. On 21 December 2026 the IPC projected Famine (reasonable evidence) in parts of Jonglei, South Sudan, by the end of March 2027.",
       "as_of": "2025",
       "direction": "unclear",
-      "compared_with": "658.8 million (8.1%) in 2024 (SOFI 2026, Table 2.2, same revised series; full text opened on 31 December 2026). 2025 is a nowcast, and SOFI says it may not fully reflect the worsening situation in humanitarian crises. For the first time Africa has the most people facing hunger: 309 million, against 292 million in Asia. The acute figure has no like comparison: 296 million in 53 countries in 2024, and the GRFC says the fall mainly reflects fewer countries covered. Mid-year Update, data to 31 August 2026: of 33 comparable countries and territories 17 improved, 15 worsened. For 2026 there is no world figure yet: WFP says on 29 December that needs remained at very high levels and that the number of people in Catastrophe fell sharply from 1.4 million in 2025, with improvements in Gaza and Sudan, on data of early December, before South Sudan's newest analysis and with one on Sudan still to come. South Sudan, 21 December 2026: Famine projected in Nyirol, Uror and Akobo West; a projection for one country, which does not move the world figures.",
-      "signals": 89,
+      "compared_with": "658.8 million (8.1%) in 2024 (SOFI 2026, Table 2.2, same revised series; full text opened on 31 December 2026). 2025 is a nowcast, and SOFI says it may not fully reflect the worsening situation in humanitarian crises. For the first time Africa has the most people facing hunger: 309 million, against 292 million in Asia. The acute figure has no like comparison: 296 million in 53 countries in 2024, and the GRFC says the fall mainly reflects fewer countries covered. Mid-year Update, data to 31 August 2026: of 33 comparable countries and territories 17 improved, 15 worsened. For 2026 there is no world figure yet: WFP's report of December, published on the 29th, says that needs remained at very high levels and that the number of people in Catastrophe fell sharply from 1.4 million in 2025, with improvements in Gaza and Sudan. It rests on the peak analyses available in early December, before the IPC's projection of 21 December for South Sudan and with an analysis of Sudan still to come. The Mid-year Update expected about 327,000 people in Catastrophe during 2026. South Sudan, 21 December 2026: Famine projected in Nyirol, Uror and Akobo West, in the committee's words \"with reasonable evidence\"; a projection for one country, which does not move the world figures.",
+      "signals": 91,
       "lines": [
         {
           "text": "SOFI 2026 nowcasts 645 million people undernourished in 2025 (7.8%, range 608–696 million), about 14 million fewer than in 2024.",
@@ -84,8 +89,8 @@
           "say": "Separately, two hundred and sixty-six million people in forty-seven food-crisis countries and territories faced high acute food insecurity in twenty twenty-five, twenty-two point nine percent of those analysed."
         },
         {
-          "text": "On 21 December 2026 the IPC's review committee projected Famine in three areas of Jonglei State, South Sudan, by the end of March 2027.",
-          "say": "On the twenty-first of December twenty twenty-six the review committee of the Integrated Food Security Phase Classification projected famine in three areas of Jonglei State, South Sudan, by the end of March twenty twenty-seven."
+          "text": "On 21 December 2026 the IPC's review committee projected Famine, with reasonable evidence, in three areas of Jonglei State, South Sudan, by the end of March 2027.",
+          "say": "On the twenty-first of December twenty twenty-six the review committee of the Integrated Food Security Phase Classification projected famine, with reasonable evidence, in three areas of Jonglei State, South Sudan, by the end of March twenty twenty-seven."
         }
       ],
       "sources": [
@@ -110,13 +115,13 @@
           "kind": "primary"
         },
         {
-          "label": "Global Network Against Food Crises, Mid-Year Update of the 2026 GRFC now available, 21 September 2026",
-          "url": "https://www.fightfoodcrises.net/articles/mid-year-update-2026-grfc-now-available",
+          "label": "Global Network Against Food Crises, 2026 Global Report on Food Crises, Mid-year Update, September 2026",
+          "url": "https://openknowledge.fao.org/3/ce1690en/ce1690en.pdf",
           "kind": "primary"
         },
         {
           "label": "WFP, Acute Food Insecurity in 2026: global trends, shifts, and key drivers, 29 December 2026 (on ReliefWeb)",
-          "url": "https://reliefweb.int/report/world/acute-food-insecurity-2026-global-trends-shifts-and-key-drivers",
+          "url": "https://reliefweb.int/attachments/8f76f7c1-165b-4143-bc96-25ebf2784ff0/WFP-0000177549.pdf",
           "kind": "primary"
         },
         {
@@ -136,7 +141,7 @@
       "state": "The World Bank nowcasts about 811 million people, 1 in 10, below $3.00 a day (2021 PPP) in 2026; 2024, the latest year with sufficient data, stands at 824 million. UNDP and OPHI count 1.2 billion (18.9%) in acute multidimensional poverty in 108 countries, surveys of 2014–2025.",
       "as_of": "2026",
       "direction": "steady",
-      "compared_with": "824 million (10.1%) in 2024 and 837 million (10.8%) in 2019, itself a projection (PIP, September 2026 version, still the newest on 31 December 2026). The Bank's report, opened in full on 31 December, calls the rate \"unchanged since 2019\" (p. xxi), though PIP's own 2026 nowcast is 9.8%; steady rests on the Bank's words. By region the number has risen since 2019 in the Middle East, North Africa, Afghanistan and Pakistan (86 to 122 million) and in Sub-Saharan Africa (500 to 586 million, at about the same rate) and fallen in South Asia (140 to 29 million); the 2026 values are nowcasts. A figure of 826 million for 2026 also circulates: it is the March version of the same database. UNDP-OPHI's count rose 51.5 million on its previous update, like for like; 15.8 million of that is population growth in 95 countries with no new survey, and it compares two editions, not two years.",
+      "compared_with": "824 million (10.1%) in 2024 and 837 million (10.8%) in 2019, itself a projection, because surveys of that year cover less than half the people of low- and lower-middle-income economies (PIP, September 2026 version, still the newest on 31 December 2026; report, p. xxii). By PIP the rate rose to 11.4% in 2020 and has fallen a little every year since, to nowcasts of 9.95% for 2025 and 9.8% for 2026. The Bank's report, opened in full on 31 December, calls it \"unchanged since 2019\" (p. xxi) and \"essentially unchanged since 2020\" (p. 12), while its own table has 11% for 2019 to 2022 and 10% since (p. 58); steady rests on the Bank's words. By region the number has risen since 2019 in the Middle East, North Africa, Afghanistan and Pakistan (86 to 122 million) and in Sub-Saharan Africa (500 to 586 million, at about the same rate) and fallen in South Asia (140, a projection, to 29 million); the 2026 values are nowcasts. A figure of 826 million for 2026 also circulates: it is the March version of the same database. UNDP-OPHI's count rose 51.5 million on its previous update, like for like; 15.8 million of that is population growth in 95 countries with no new survey, and it compares two editions, not two years.",
       "signals": 8,
       "lines": [
         {
@@ -185,8 +190,8 @@
       "state": "For 2023, UNCTAD counts 3.7 billion people in 51 developing countries that spent more on interest than on health or on education, 1.2 billion more than in 2010; developing countries paid $995 billion in net interest in 2025. IMF projects 4.7% world inflation in 2026, from 4.1%.",
       "as_of": "2025",
       "direction": "worse",
-      "compared_with": "UNCTAD, A World of Debt 2026, as read on 24 December: the number of people in such countries 'increased from 2.5 billion in 2010 to 3.7 billion in 2023' (report, p. 28 and figure 25, net interest on public debt; spending figures of 2023). The count is of 2023, the interest bill of 2025. UNCTAD's pages refused every request on 31 December 2026. Inflation: 4.1% in 2025, 4.7% in 2026 and 4.1% in 2027, the last two projections (IMF, World Economic Outlook, October 2026, chapter 1, opened on 31 December). Debt: 11 of 68 rated low-income countries in external debt distress on the World Bank's list read 31 December, 10 on the list of end-November; the new one is Senegal. FAO's Food Price Index stood at 132.0 points in November 2026, 5.4% above a year before: prices of traded commodities, not of shops.",
-      "signals": 125,
+      "compared_with": "UNCTAD, A World of Debt 2026, as read on 24 December: the number of people in such countries 'increased from 2.5 billion in 2010 to 3.7 billion in 2023' (report, p. 28 and figure 25, net interest on public debt; spending figures of 2023). The count is of 2023, the interest bill of 2025. UNCTAD's pages refused every request on 31 December 2026; UN Geneva's briefing of 4 December has the 3.7 billion too. Inflation: 4.1% in 2025, 4.7% in 2026 and 4.1% in 2027, the last two projections (IMF, World Economic Outlook, October 2026, chapter 1, opened on 31 December). Debt: 11 of 68 rated low-income countries in external debt distress on the World Bank's list read 31 December, 10 in the last briefing; the new one is Senegal, rated in December 2026 (the page's footnote still says end-November). FAO's Food Price Index stood at 132.0 points in November 2026, 5.4% above a year before: prices of traded commodities, not of shops.",
+      "signals": 130,
       "lines": [
         {
           "text": "For 2023, UNCTAD counts 3.7 billion people in 51 developing countries that spent more on interest than on health or on education, 1.2 billion more than in 2010.",
@@ -210,6 +215,11 @@
         {
           "label": "UNCTAD, A World of Debt 2026, full report (UNCTAD/OSG/INF/2026/11), 27 October 2026 (edition launched 7 October)",
           "url": "https://unctad.org/system/files/official-document/osginf2026d11_en.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "UN Geneva, press briefing on UNCTAD's report, 4 December 2026",
+          "url": "https://www.ungeneva.org/en/news-media/press-briefing/2026/12/un-geneva-press-briefing-0",
           "kind": "primary"
         },
         {
@@ -239,7 +249,7 @@
       "state": "World Inequality Lab estimates, 2025: the global top 10% took 53% of income and held 75% of wealth, the bottom half 8% and 2%. The top 0.001% held nearly 6.1% of wealth, up from around 3.8% in 1995. Average income in North America & Oceania is about 13 times Sub-Saharan Africa's.",
       "as_of": "2025",
       "direction": "unclear",
-      "compared_with": "Top 0.001% held around 3.8% of wealth in 1995 (World Inequality Report 2026, Figure 2, same series). The bottom half's share has stagnated at around 2% since the early 2000s. Income points the other way since 2000: top 10% 58% to 53% (Figure 1.9), within a share the report says fluctuated around 50% to 60% between 1820 and 2025. Read again on 31 December 2026, unchanged. A bank's list, not to be mixed with these estimates: UBS counts 3,302 billionaires and puts their wealth at a record $19.7 trillion in 2026, nearly 25% more than the year before, in nominal dollars (3 December 2026).",
+      "compared_with": "Top 0.001% held around 3.8% of wealth in 1995 (World Inequality Report 2026, Figure 2, same series). The bottom half's share has stagnated at around 2% since the early 2000s. Income points the other way since 2000: top 10% 58% to 53% (Figure 1.9), within a share the report says fluctuated around 50% to 60% between 1820 and 2025. Read again on 31 December 2026, unchanged. A bank's list, not to be mixed with these estimates: UBS counts 3,302 billionaires in 47 markets and puts their wealth at a record $19.7 trillion in 2026, nearly 25% more than the year before, in US dollars (3 December 2026).",
       "signals": 15,
       "lines": [
         {
@@ -270,15 +280,20 @@
           "label": "UBS, Billionaire Ambitions Report 2026, news release, 3 December 2026",
           "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
           "kind": "primary"
+        },
+        {
+          "label": "UBS, Billionaire Ambitions Report 2026, full report",
+          "url": "https://www.ubs.com/content/dam/assets/wm/static/bar/billionaire-ambitions-report-en-2026.pdf",
+          "kind": "primary"
         }
       ]
     },
     {
       "field": "power",
-      "state": "Epoch AI estimates five hyperscalers held 71% of the world's cumulative AI compute in Q4 2025, up from 63% in Q1 2024. The Tax Justice Network estimates countries lose US$583 billion a year to cross-border tax abuse, on 2023 data (published 24 November 2026).",
+      "state": "Epoch AI estimates five hyperscalers held 71% of the world's cumulative AI compute in Q4 2025, up from 63% in Q1 2024. The Tax Justice Network estimates countries lose US$583 billion a year to cross-border tax abuse, on 2023 data in 2025 prices (published 24 November 2026).",
       "as_of": "2025",
       "direction": "worse",
-      "compared_with": "63% in Q1 2024 (Epoch AI, same series, H100-equivalents, finalised quarters; an estimate on incomplete coverage of chip ownership). The rise stalled from mid-2025: 71.1% in Q2, 71.3% in Q3 and 70.7% in Q4 2025 (Epoch's CSV, read 2026-12-23). No newer complete quarter on 31 December 2026: the rows for Q1 2026 in Epoch's file of chip owners are marked incomplete and are not used. No direction is taken from the Tax Justice Network: its own 2016-2023 series (2025 prices) puts corporate losses at US$594 billion in 2016 and US$475 billion in 2023, with offshore losses flat at just above US$100 billion. Search is one market (StatCounter, page views): Google 91.07% in November 2026 on its page, 91.09% in its CSV, both read on 31 December and open to revision for 45 days. No direction is taken from it.",
+      "compared_with": "63% in Q1 2024 (Epoch AI, same series, H100-equivalents, finalised quarters; an estimate on incomplete coverage of chip ownership). The rise stalled from mid-2025: 71.1% in Q2, 71.3% in Q3 and 70.7% in Q4 2025 (Epoch's CSV, read 2026-12-23). No newer complete quarter on 31 December 2026: the rows for Q1 2026 in Epoch's file of chip owners are marked incomplete and are not used. Epoch's file of chip owners, updated 12 May 2026, also counts chips smuggled to China; for the same five it sums to 61.9% in Q1 2024 and 68.6% in Q4 2025 (summed here, not an Epoch figure). No direction is taken from the Tax Justice Network: its own 2016-2023 series (2025 prices) puts corporate losses at US$594 billion in 2016 and US$475 billion in 2023, US$581 billion at 2016 tax rates, with offshore losses flat at just above US$100 billion. Search is one market (StatCounter, page views): Google 91.07% in November 2026 on its page and in its CSV, read on 31 December and open to revision for 45 days. No direction is taken from it.",
       "signals": 87,
       "lines": [
         {
@@ -286,8 +301,8 @@
           "say": "Epoch AI estimates that five hyperscalers held seventy-one percent of the world's cumulative AI compute at the end of twenty twenty-five, up from sixty-three percent early in twenty twenty-four."
         },
         {
-          "text": "The Tax Justice Network puts the yearly loss to cross-border tax abuse at US$583 billion: US$475 billion to multinationals' profit shifting, at least US$108.5 billion to offshore wealth (2023 data).",
-          "say": "The Tax Justice Network puts the yearly loss to cross-border tax abuse at five hundred and eighty-three billion US dollars: four hundred and seventy-five billion to multinationals' profit shifting, at least one hundred and eight point five billion to offshore wealth, on twenty twenty-three data."
+          "text": "The Tax Justice Network puts the yearly loss to cross-border tax abuse at US$583 billion (2023 data, 2025 prices): US$475 billion to profit shifting, at least US$108.5 billion to offshore wealth.",
+          "say": "The Tax Justice Network puts the yearly loss to cross-border tax abuse at five hundred and eighty-three billion US dollars, on twenty twenty-three data in twenty twenty-five prices: four hundred and seventy-five billion to profit shifting, at least one hundred and eight point five billion to offshore wealth."
         },
         {
           "text": "Google took 91.07% of worldwide search referrals in November 2026, by StatCounter's count of page views.",
@@ -323,7 +338,7 @@
       "as_of": "2026-11",
       "direction": "worse",
       "compared_with": "October 2026 was 1.75°C above pre-industrial and the 12 months to it 1.51°C (Copernicus, same ERA5 series, map after cycle 020). Against 1991–2020, November 2026 was 1.16°C above average, against 0.85°C for the previous November record, 2023. The 2026 range is a predicted range, not a measurement; Copernicus puts the chance that 2026 is as warm as 2024 or warmer at around 75%, up from around 20%. One month is weather as much as climate: an exceptionally strong El Niño adds to the long-term warming. In Copernicus's daily series December fell to 1.64°C above pre-industrial on the 18th and stood at 2.05°C on the 27th and 2.06°C on the 28th (the last value preliminary); days are weather, and the month is not finished.",
-      "signals": 376,
+      "signals": 391,
       "lines": [
         {
           "text": "November 2026 was 2.05°C above the pre-industrial level, the first month on record above 2°C.",
@@ -371,7 +386,7 @@
       "state": "The Planetary Health Check 2026 finds seven of nine planetary boundaries transgressed. IUCN's Red List 2026-2 counts 50,633 threatened species among 180,090 assessed. INPE counted 21,638 fire hotspots in Brazil's Amazon in November 2026, the most for a November since 2004.",
       "as_of": "2026-12-03",
       "direction": "worse",
-      "compared_with": "The direction rests on PIK's 2026 reading that the seven transgressed boundaries 'continue to worsen', as before; seven of nine in the 2025 check as well. The Red List counts (49,505 of 175,909 in version 2026-1, July 2026) grow mainly because more species are assessed and are no trend; the Red List Index, the trend, stood at 0.745 in 2025, down from 0.806 in 1993 (SDG 15.5.1, as read before). The State of Global Air 2025 attributes 7.9 million deaths in 2023 to air pollution, a model estimate revised each edition. INPE's hotspots, same reference satellite: 9,568 in November 2025; 10,311 from 1 to 30 December 2026 against 4,940 in the same days of 2025, more than in any whole December since 2015; 80,436 in 2026 to 30 December against 43,131 in all of 2025 and 140,346 in 2024. A hotspot is a detection, not a fire counted or an area burnt; no direction is taken from it. Clearing points the other way: 3,335 square kilometres in the Legal Amazon from August 2025 to July 2026, the lowest rate since the series began in 1988, by INPE's first estimate, and before the fires of November and December.",
+      "compared_with": "The direction rests on PIK's 2026 reading that the seven transgressed boundaries 'continue to worsen', as before; seven of nine in the 2025 check as well. The Red List counts (49,505 of 175,909 in version 2026-1, July 2026) grow mainly because more species are assessed and are no trend; the Red List Index, the trend, stood at 0.745 in 2025, down from 0.806 in 1993 (SDG 15.5.1, as read before). The State of Global Air 2025 attributes 7.9 million deaths in 2023 to air pollution, a model estimate revised each edition. INPE's hotspots, same reference satellite: 9,568 in November 2025; 10,311 from 1 to 30 December 2026 against 4,940 in the same days of 2025, more than in any whole December since 2015; 80,436 in 2026 to 30 December against 43,131 in all of 2025 and 140,346 in 2024. A hotspot is a detection, not a fire counted or an area burnt; no direction is taken from it. For 4 and 5 December 2026 the file has none in all of Brazil, where INPE's other satellite, NOAA-20, saw some 1,700 and 1,400 in the Amazon: the count of December is rather too low. Clearing, another measure, was 3,335 square kilometres in the Legal Amazon from August 2025 to July 2026, the lowest rate since the series began in 1988, by INPE's first estimate and before these fires; INPE's warnings of November covered 278 square kilometres, 40% more than a year before (report: Folhapress, 11 December).",
       "signals": 39,
       "lines": [
         {
@@ -435,8 +450,8 @@
       "state": "UN IGME estimates 4.9 million children died before age five in 2024, and the pace of decline has slowed by more than 60% since 2015. Congo's Bundibugyo Ebola outbreak had 14,195 confirmed cases, including 7,184 deaths, on data to 28 December 2026 (INSP).",
       "as_of": "2024",
       "direction": "unclear",
-      "compared_with": "Child mortality as before: 6,096,000 under-five deaths in 2015 and 42.9 per 1,000, against 4,858,000 and 37.4 in 2024 (UN IGME report 2025); annual rate of reduction 3.9% in 2000–2015, 1.5% in 2015–2024. Ebola, same INSP national series: 13,828 confirmed cases and 6,955 deaths on data to 22 December (SitRep 222), so 367 more cases and 229 more deaths in six days; some of the added cases may come from data brought into line for two zones of Nord-Kivu (SitRep 226). Table 1 of SitRep 228 has 14,195, its summary text 14,196. On 28 December 55 new confirmed cases were notified, 37 of them in Nord-Kivu and 18 in Ituri; Ituri holds 62.5% of all cases; contact follow-up stood at 75.0%, against a target of 95%, with one zone, Oicha, reporting none of its contacts seen. Malaria (WHO, World malaria report 2026): 634,000 deaths in 2025 (95% interval 591,000 to 753,000), about 6,000 more than in 2024, which the report puts primarily down to population growth, the death rate being 14.2 per 100,000 at risk against 14.3.",
-      "signals": 298,
+      "compared_with": "Child mortality as before: 6,096,000 under-five deaths in 2015 and 42.9 per 1,000, against 4,858,000 and 37.4 in 2024 (UN IGME report 2025); annual rate of reduction 3.9% in 2000–2015, 1.5% in 2015–2024. Ebola, same INSP national series: 13,828 confirmed cases and 6,955 deaths on data to 22 December (SitRep 222), so 367 more cases and 229 more deaths in six days. SitReps 223 to 228 notify 334 new cases and 210 deaths; the other 33 cases are the rise of the zones of Kayna (3 to 20) and Alimbongo (6 to 22), whose data were brought into line on 26 December (SitRep 226), and part of the other 19 deaths comes from there too. Table 1 of SitRep 228 has 14,195, its summary text 14,196. On 28 December 55 new confirmed cases were notified, 37 of them in Nord-Kivu and 18 in Ituri; Ituri holds 62.5% of all cases; contact follow-up stood at 75.0%, against a target of 95%, with no contact seen entered for the zone of Oicha (0 of 1,678, after 89.5% the day before): a gap in the data, without which Nord-Kivu would stand at 77.7% instead of 69.6%. Malaria (WHO, World malaria report 2026): 634,000 deaths in 2025 (95% interval 591,000 to 753,000), about 6,000 more than in 2024, which the report puts primarily down to population growth, the death rate being 14.2 per 100,000 at risk against 14.3.",
+      "signals": 308,
       "lines": [
         {
           "text": "UN estimates say 4.9 million children died before age five in 2024, and the pace of decline has slowed by more than 60% since 2015.",
@@ -486,6 +501,16 @@
           "label": "Institut National de Santé Publique (DR Congo), SitRep N°222, data of 22 December 2026, published 23 December 2026",
           "url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N222_22-12-2026_VF.pdf",
           "kind": "primary"
+        },
+        {
+          "label": "Institut National de Santé Publique (DR Congo), SitRep N°225, data of 25 December 2026",
+          "url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N225_25-12-2026_VF-2.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "World Bank, World Development Indicators, UN IGME's under-five mortality rate, open interface, read 31 December 2026",
+          "url": "https://api.worldbank.org/v2/country/WLD/indicator/SH.DYN.MORT?format=json",
+          "kind": "primary"
         }
       ]
     },
@@ -494,8 +519,8 @@
       "state": "UNHCR estimates 118.2 million people forcibly displaced at end-June 2026, one in 70 people. The 2026 Global Humanitarian Overview was 49.1% funded on 31 December; the 2027 overview counts 234 million people in need and asks US$37 billion.",
       "as_of": "2026-06",
       "direction": "steady",
-      "compared_with": "UNHCR as before: 117.8 million at end-2025 to 118.2 million at mid-2026, 'a slight increase of 344,000 people or 0.3 per cent' (Mid-Year Trends 2026; mid-year figures are preliminary); its pages refused every request on 31 December 2026, so this stands as read on 24 December. FTS: on 31 December US$17.22bn of US$35.09bn tracked (49.1%), against US$16.99bn, 48.5%, on 24 December. The same tracker, asked on the same day, has 35.3% for 2025 (US$16.06bn of US$45.47bn) and 50.3% for 2024 (US$24.84bn of US$49.40bn), both with money entered after the year's end: the share is higher than in 2025 mainly because less was asked. GHO 2027 (7 December 2026): 234 million in need, 148 million targeted, 108 million prioritised; in 2026 the appeals reached 95 million people.",
-      "signals": 206,
+      "compared_with": "UNHCR as before: 117.8 million at end-2025 to 118.2 million at mid-2026, 'a slight increase of 344,000 people or 0.3 per cent' (Mid-Year Trends 2026; mid-year figures are preliminary); its pages refused every request on 31 December 2026, so this stands as read on 24 December. FTS: on 31 December US$17.22bn of US$35.09bn tracked (49.1%), against US$16.99bn, 48.5%, on 24 December. The same tracker, asked on the same day, has 35.3% for 2025 (US$16.06bn of US$45.47bn) and 50.3% for 2024 (US$24.84bn of US$49.40bn), both with money entered after the year's end: the share is higher than in 2025 because less was asked and more was given: on 12 January 2026 the 2025 plans stood at US$13.54bn, 29.8%. OCHA's news of 22 December speaks of 46 per cent and US$16 billion and gives no reading date. GHO 2027 (7 December 2026): 234 million in need, 148 million targeted, 108 million prioritised; in 2026 the appeals reached 95 million people.",
+      "signals": 213,
       "lines": [
         {
           "text": "UNHCR estimates that 118.2 million people were forcibly displaced at the end of June 2026, one in every 70 people on Earth, slightly more than at the end of 2025.",
@@ -540,6 +565,16 @@
           "label": "OCHA Financial Tracking Service, coordinated plans 2025, open interface, read 31 December 2026",
           "url": "https://api.hpc.tools/v2/public/plan/overview/2025",
           "kind": "primary"
+        },
+        {
+          "label": "OCHA Financial Tracking Service, coordinated plans 2025, page as archived on 12 January 2026",
+          "url": "https://web.archive.org/web/20260112184948/https://fts.unocha.org/plans/overview/2025",
+          "kind": "primary"
+        },
+        {
+          "label": "OCHA Financial Tracking Service, coordinated plans 2024, open interface, read 31 December 2026",
+          "url": "https://api.hpc.tools/v2/public/plan/overview/2024",
+          "kind": "primary"
         }
       ]
     },
@@ -549,7 +584,7 @@
       "as_of": "2026-10-31",
       "direction": "worse",
       "compared_with": "V-Dem: 50% of the world's population in autocracies in 2005 (Democracy Report 2026). Freedom House: a 20th consecutive year of decline in 2025, 54 countries down, 35 up. CIVICUS: 'the first time no country's civic space rating has been upgraded' in the nine years of the report; 45 countries rated open in 2018, 33 now; period 1 November 2025 to 31 October 2026. CIVICUS rates civic freedoms (association, assembly, expression), not regimes, so its counts do not compare with V-Dem's. International IDEA (15 September 2026), another measure: around 57 percent of countries declined in at least one key indicator between 2020 and 2025. No newer edition of any of them on 31 December 2026.",
-      "signals": 59,
+      "signals": 61,
       "lines": [
         {
           "text": "V-Dem's best estimate is 92 autocracies and 87 democracies at end-2025, with 74% of people (6 billion) living in autocracies, up from 50% in 2005.",
@@ -589,6 +624,11 @@
           "label": "International IDEA, Global State of Democracy, news release, 15 September 2026",
           "url": "https://www.idea.int/news/global-democracy-report-rule-law-weakens-united-states-hits-50-year-lows",
           "kind": "primary"
+        },
+        {
+          "label": "CIVICUS, press release on People Power Under Attack 2026, December 2026",
+          "url": "https://monitor.civicus.org/press_release/2026/global-press-realease/",
+          "kind": "primary"
         }
       ]
     },
@@ -597,16 +637,16 @@
       "state": "RSF's 2026 index (covering 2025) rates press freedom \"difficult\" or \"very serious\" in 52.2% of 180 countries and territories. CPJ counted 341 journalists jailed on 1 December 2026. Freedom House finds internet freedom down for the 16th year running, worse in 16 of 38 countries.",
       "as_of": "2026-12-01",
       "direction": "worse",
-      "compared_with": "RSF index: 13.7% in 2002 (RSF's own comparison). CPJ census: 338 in 2025, a record 385 in 2024 (same census, 1 December each year). RSF round-up: 35 killed from 1 December 2025 to 1 December 2026, 49% fewer than in the previous 12 months, which RSF puts down to a temporary slowdown of killings in conflict zones and reads as a shift to other tactics such as arrests, not as progress; 474 detained on 1 December 2026, a count RSF says has fallen 12% since 2022. CPJ and RSF count by different criteria: never mix them. Digital News Report 2026: trust in news 37% across 48 markets. Freedom on the Net 2026 (22 October 2026; June 2025 to May 2026) assesses 38 countries with about 70.9% of the world's internet users; it paused 34 countries in this edition, so compare its direction and not its counts of countries. No newer edition of any of them on 31 December 2026. The International Federation of Journalists, by its own criteria, had 24 journalists killed in 2026 by 7 December, a preliminary list.",
-      "signals": 78,
+      "compared_with": "RSF index: 13.7% in 2002 (RSF's own comparison across several changes of method, on thresholds it homogenised). CPJ census: 338 in 2025, a record 385 in 2024 (same census, 1 December each year). RSF round-up: 35 killed from 1 December 2025 to 1 December 2026, 49% fewer than in the previous 12 months, which RSF puts down to a temporary slowdown of killings in conflict zones; it calls the progress fragile and sees a shift to other tactics such as arrests; 474 detained on 1 December 2026, a count RSF says has fallen 12% since 2022. CPJ and RSF count by different criteria: never mix them. Digital News Report 2026: trust in news 37% across 48 markets. Freedom on the Net 2026 (22 October 2026; June 2025 to May 2026) assesses 38 countries with about 70.9% of the world's internet users; it paused 34 countries in this edition, so compare its direction and not its counts of countries. No newer edition of any of them on 31 December 2026. The International Federation of Journalists, by its own criteria, had 24 journalists killed in 2026 by 7 December, a preliminary list.",
+      "signals": 81,
       "lines": [
         {
-          "text": "RSF's 2026 index (covering 2025) rates press freedom \"difficult\" or \"very serious\" in 52.2% of 180 countries and territories, against 13.7% in 2002.",
-          "say": "The twenty twenty-six index of Reporters Without Borders, covering twenty twenty-five, rates press freedom difficult or very serious in fifty-two point two percent of one hundred and eighty countries and territories, against thirteen point seven percent in two thousand and two."
+          "text": "RSF's 2026 index (covering 2025) rates press freedom \"difficult\" or \"very serious\" in 52.2% of 180 countries and territories, against 13.7% in 2002 on RSF's adjusted scale.",
+          "say": "The twenty twenty-six index of Reporters Without Borders, covering twenty twenty-five, rates press freedom difficult or very serious in fifty-two point two percent of one hundred and eighty countries and territories, against thirteen point seven percent in two thousand and two, on the organisation's adjusted scale."
         },
         {
-          "text": "CPJ counted 341 journalists jailed for their work on 1 December 2026, the sixth year in a row above 300.",
-          "say": "The Committee to Protect Journalists counted three hundred and forty-one journalists jailed for their work on the first of December twenty twenty-six, the sixth year in a row above three hundred."
+          "text": "CPJ counted at least 341 journalists jailed for their work on 1 December 2026, the sixth year in a row above 300.",
+          "say": "The Committee to Protect Journalists counted at least three hundred and forty-one journalists jailed for their work on the first of December twenty twenty-six, the sixth year in a row above three hundred."
         },
         {
           "text": "Freedom House finds that internet freedom declined for the 16th year in a row: worse in 16 of 38 countries, better in 8, from June 2025 to May 2026.",
@@ -643,6 +683,11 @@
           "label": "International Federation of Journalists, journalists killed in 2026, preliminary list, 7 December 2026",
           "url": "https://www.ifj.org/media-centre/news/detail/category/press-releases/article/ifj-records-24-journalists-killed-this-year-amid-declining-press-freedom-and-worsening-labour-rights-1",
           "kind": "primary"
+        },
+        {
+          "label": "Freedom House, press release on Freedom on the Net 2026, 22 October 2026",
+          "url": "https://freedomhouse.org/article/new-report-authoritarian-internet-controls-drive-16th-consecutive-year-decline-global",
+          "kind": "primary"
         }
       ]
     },
@@ -652,7 +697,7 @@
       "as_of": "2025",
       "direction": "worse",
       "compared_with": "233 incidents in 2024 (AI Index 2026, same database; AIID counts are revised and partly reflect what editors processed, and the AI Index notes its totals may not match those the AIID publishes later). The employment gap was 15% at the July 2025 data vintage, same measure, ADP data; the authors say it shrinks when education is accounted for and is larger than in national survey benchmarks. A different, monthly measure (Canaries Dashboard, Stanford and ADP, 17 December 2026): employment at ages 22–25 in the most AI-exposed jobs fell 4.2% in the year to November 2026, and 1.3% in the least exposed; a correlation, by the project's own note, not a cause (read again on 31 December). The AI Incident Database added 179 incident numbers from August to October 2026: numbers added, not incidents of those months, and not to be set beside the 362.",
-      "signals": 327,
+      "signals": 338,
       "lines": [
         {
           "text": "The AI Index 2026 counted 362 incidents in the AI Incident Database for 2025, up from 233 for 2024; the database keeps adding to past years.",
@@ -693,7 +738,7 @@
       "title": "The Amazon burns into December",
       "short": "Fire in the Amazon",
       "field": "nature",
-      "gist": "Satellites saw about twice as many fire hotspots in Brazil's Amazon this December as a year before, although less forest was cleared there in the year to July than in any year on record.",
+      "gist": "The reference satellite of Brazil's space institute saw about twice as many fire hotspots in the Amazon this December as a year before, although less forest was cleared there in the year to July than in any year on record.",
       "quiet_rank": null,
       "terms": [
         "Amazon rainforest",
@@ -712,16 +757,20 @@
       ],
       "lines": [
         {
-          "text": "INPE, Brazil's space institute, counted 10,311 fire hotspots in the Amazon biome from 1 to 30 December 2026, against 4,940 in the same days of 2025.",
-          "say": "Brazil's space institute counted ten thousand, three hundred and eleven fire hotspots in the Amazon biome from the first to the thirtieth of December twenty twenty-six, against four thousand, nine hundred and forty in the same days of twenty twenty-five."
+          "text": "INPE, Brazil's space institute, counted 10,311 fire hotspots in the Amazon biome from 1 to 30 December 2026 with its reference satellite, against 4,940 in the same days of 2025.",
+          "say": "Brazil's space institute counted ten thousand, three hundred and eleven fire hotspots in the Amazon biome from the first to the thirtieth of December twenty twenty-six with its reference satellite, against four thousand, nine hundred and forty in the same days of twenty twenty-five."
         },
         {
           "text": "November had 21,638, the most for a November since 2004.",
           "say": "November had twenty-one thousand, six hundred and thirty-eight, the most for a November since two thousand and four."
         },
         {
-          "text": "From August 2025 to July 2026 some 3,335 square kilometres of forest were cleared, the lowest rate since the series began in 1988, by INPE's first estimate.",
-          "say": "From August twenty twenty-five to July twenty twenty-six some three thousand, three hundred and thirty-five square kilometres of forest were cleared, the lowest rate since the series began in nineteen eighty-eight, by the institute's first estimate."
+          "text": "From August 2025 to July 2026, before these fires, some 3,335 square kilometres of forest were cleared in the larger Legal Amazon, the lowest rate since 1988, by INPE's first estimate.",
+          "say": "From August twenty twenty-five to July twenty twenty-six, before these fires, some three thousand, three hundred and thirty-five square kilometres of forest were cleared in the larger Legal Amazon, the lowest rate since nineteen eighty-eight, by the institute's first estimate."
+        },
+        {
+          "text": "In November 2026 the institute Imazon saw 1,873 square kilometres of Amazon forest degraded, by fire and logging, against 78 in November 2025.",
+          "say": "In November twenty twenty-six the institute Imazon saw one thousand, eight hundred and seventy-three square kilometres of Amazon forest degraded, by fire and logging, against seventy-eight in November twenty twenty-five."
         },
         {
           "text": "A hotspot is a satellite's detection, not a fire counted or an area burnt."
@@ -736,6 +785,11 @@
         {
           "label": "INPE, PRODES 2026, first estimate of the yearly deforestation of the Legal Amazon, 16 October 2026",
           "url": "https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/brasil-alcanca-menores-taxas-de-desmatamento-da-serie-historica-na-amazonia-e-no-cerrado",
+          "kind": "primary"
+        },
+        {
+          "label": "Imazon, forest degradation in the Amazon in November 2026, 17 December 2026 (in Portuguese)",
+          "url": "https://imazon.org.br/noticias/queimadas-no-para-deixam-segunda-maior-area-de-floresta-degradada-na-amazonia-dos-ultimos-18-anos-em-novembro",
           "kind": "primary"
         },
         {
@@ -768,8 +822,8 @@
       ],
       "lines": [
         {
-          "text": "On 3 December the WMO called this El Niño the strongest since modern measurements began in 1950; Niño 3.4 was 3.3°C above average in October.",
-          "say": "On the third of December the World Meteorological Organization called this El Niño the strongest since modern measurements began in nineteen fifty; the central Pacific was three point three degrees above average in October."
+          "text": "On 3 December the WMO called this El Niño the strongest since modern measurements began in 1950; Niño 3.4 was 3.2°C above average in November.",
+          "say": "On the third of December the World Meteorological Organization called this El Niño the strongest since modern measurements began in nineteen fifty; the central Pacific was three point two degrees above average in November."
         },
         {
           "text": "The central Pacific stood 3.6°C above normal in the week of 23 December 2026, by NOAA's weekly reading, for the third week in a row; off Peru and Ecuador it eased from 6.4 to 5.2°C.",
@@ -784,8 +838,8 @@
           "say": "November twenty twenty-six was two point zero five degrees above the pre-industrial level, the first month above two degrees in Copernicus's record."
         },
         {
-          "text": "In Copernicus's daily series 27 and 28 December 2026 stood 2.05 and 2.06°C above it, after 1.64°C on 18 December; days are weather.",
-          "say": "In Copernicus's daily series the twenty-seventh and twenty-eighth of December twenty twenty-six stood two point zero five and two point zero six degrees above it, after one point six four degrees on the eighteenth; days are weather."
+          "text": "In Copernicus's daily series 27 December 2026 stood 2.05°C above it, after 1.64°C on 18 December; the first, preliminary value for 28 December is 2.06°C. Days are weather.",
+          "say": "In Copernicus's daily series the twenty-seventh of December twenty twenty-six stood two point zero five degrees above it, after one point six four degrees on the eighteenth; the first, preliminary value for the twenty-eighth is two point zero six degrees. Days are weather."
         }
       ],
       "sources": [
@@ -815,6 +869,11 @@
           "kind": "primary"
         },
         {
+          "label": "NOAA Climate Prediction Center, ENSO evolution, status and predictions, 28 December 2026",
+          "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.pdf",
+          "kind": "primary"
+        },
+        {
           "label": "Copernicus Climate Change Service, Surface air temperature for November 2026",
           "url": "https://climate.copernicus.eu/surface-air-temperature-november-2026",
           "kind": "primary"
@@ -831,7 +890,7 @@
       "title": "One in ten below three dollars a day",
       "short": "One in ten, extreme poor",
       "field": "poverty",
-      "gist": "About one in ten people live on less than three dollars a day, as in 2019; their number falls in South Asia and rises in Sub-Saharan Africa and in the countries from Morocco to Pakistan.",
+      "gist": "About one in ten people live on less than three dollars a day, a share hardly smaller than in 2019; their number falls in South Asia and rises in Sub-Saharan Africa and in the countries from Morocco to Pakistan.",
       "quiet_rank": 1,
       "terms": [
         "extreme poverty",
@@ -840,16 +899,16 @@
       ],
       "lines": [
         {
-          "text": "The World Bank nowcasts 811 million people below three dollars a day in 2026, about one in ten, as in 2019.",
-          "say": "The World Bank's now cast is eight hundred and eleven million people below three dollars a day in twenty twenty-six, about one in ten, as in twenty nineteen."
+          "text": "The World Bank nowcasts 811 million people below three dollars a day in 2026, 9.8 percent, after 837 million and 10.8 percent in 2019 and a rise to 11.4 percent in 2020.",
+          "say": "The World Bank's now cast is eight hundred and eleven million people below three dollars a day in twenty twenty-six, nine point eight percent, after eight hundred and thirty-seven million and ten point eight percent in twenty nineteen and a rise to eleven point four percent in twenty twenty."
         },
         {
           "text": "In the Middle East, North Africa, Afghanistan and Pakistan their number rose from 86 million in 2019 to 122 million in 2026, in Sub-Saharan Africa from 500 to 586 million.",
           "say": "In the Middle East, North Africa, Afghanistan and Pakistan their number rose from eighty-six million in twenty nineteen to one hundred and twenty-two million in twenty twenty-six, in Sub-Saharan Africa from five hundred to five hundred and eighty-six million."
         },
         {
-          "text": "In South Asia it fell from 140 to 29 million in the same years.",
-          "say": "In South Asia it fell from one hundred and forty to twenty-nine million in the same years."
+          "text": "In South Asia it fell from 140 to 29 million in the same years; the 2026 values are nowcasts, and South Asia's for 2019 is a projection, not a measurement.",
+          "say": "In South Asia it fell from one hundred and forty to twenty-nine million in the same years; the values for twenty twenty-six are now casts, and South Asia's for twenty nineteen is a projection, not a measurement."
         },
         {
           "text": "In 2026, 57 percent of the extremely poor lived in fragile or conflict-affected countries, against 12 percent in 2010, partly because more poor countries became fragile.",
@@ -885,9 +944,9 @@
     {
       "id": "iran-toll",
       "title": "Iran: how many were killed",
-      "short": "Iran, the dead uncounted",
+      "short": "Iran, the dead in dispute",
       "field": "democracy",
-      "gist": "A year after protests began in Iran, the United Nations' investigators still cannot say how many people were killed; they have strong grounds to believe it was significantly more than the government's list says.",
+      "gist": "A year after protests began in Iran it is still disputed how many people were killed; the United Nations' investigators speak of thousands and have strong grounds to believe it was significantly more than the government's list says.",
       "quiet_rank": 5,
       "terms": [
         "Iran protest",
@@ -911,19 +970,20 @@
           "say": "Protests began in Iran on the twenty-eighth of December twenty twenty-five; the government's official list of those killed has three thousand and thirty-eight people."
         },
         {
-          "text": "The UN's fact-finding mission says it cannot yet determine the number to its standard of proof, and has strong grounds to believe that the true figures are significantly higher."
+          "text": "In September 2026 the UN's fact-finding mission could not yet determine the number to its standard of proof; it had strong grounds to believe that the true figures are significantly higher.",
+          "say": "In September twenty twenty-six the United Nations' fact-finding mission could not yet determine the number to its standard of proof; it had strong grounds to believe that the true figures are significantly higher."
         },
         {
-          "text": "The group Human Rights Activists, by its own count, had confirmed 7,007 deaths by 15 February 2026, military and government personnel among them, with 11,744 more cases under review.",
-          "say": "The group Human Rights Activists, by its own count, had confirmed seven thousand and seven deaths by the fifteenth of February twenty twenty-six, military and government personnel among them, with eleven thousand, seven hundred and forty-four more cases under review."
+          "text": "The group Human Rights Activists, by its own count, had confirmed at least 7,068 deaths by 27 December 2026, 236 of them children; in February, 11,744 more cases were under review.",
+          "say": "The group Human Rights Activists, by its own count, had confirmed at least seven thousand and sixty-eight deaths by the twenty-seventh of December twenty twenty-six, two hundred and thirty-six of them children; in February, eleven thousand, seven hundred and forty-four more cases were under review."
         },
         {
           "text": "On 23 December 2026 the mission said that over 130 people, three boys among them, are reportedly on death row over the protests.",
           "say": "On the twenty-third of December twenty twenty-six the mission said that over one hundred and thirty people, three boys among them, are reportedly on death row over the protests."
         },
         {
-          "text": "A shutdown of the internet, imposed on 8 January 2026 and lasting nearly five months by the mission's account, hindered the count.",
-          "say": "A shutdown of the internet, imposed on the eighth of January twenty twenty-six and lasting nearly five months by the mission's account, hindered the count."
+          "text": "Fear of reprisals, obstruction by the state and a shutdown of the internet, imposed on 8 January 2026 and lasting nearly five months, have hindered the count, the mission says.",
+          "say": "Fear of reprisals, obstruction by the state and a shutdown of the internet, imposed on the eighth of January twenty twenty-six and lasting nearly five months, have hindered the count, the mission says."
         }
       ],
       "sources": [
@@ -938,13 +998,18 @@
           "kind": "primary"
         },
         {
+          "label": "Human Rights Activists in Iran (HRA), One Year On, statement, 27 December 2026",
+          "url": "https://www.hra-iran.org/one-year-on-hra-reaffirms-its-commitment-to-justice-for-victims-of-irans-january-protests/",
+          "kind": "primary"
+        },
+        {
           "label": "Human Rights Activists (HRA), The Crimson Winter, report as of 15 February 2026",
           "url": "https://www.hra-iran.org/wp-content/uploads/2026/02/The-Crimson-Winter-English-version.pdf",
           "kind": "primary"
         },
         {
           "label": "OHCHR on executions in Iran, 8 December 2026 (copy at ecoi.net)",
-          "url": "https://www.ecoi.net/de/dokument/2148194.html",
+          "url": "https://www.ecoi.net/en/document/2148194.html",
           "kind": "primary"
         }
       ]
@@ -966,23 +1031,23 @@
           "say": "Congo's Bundibugyo Ebola outbreak had fourteen thousand, one hundred and ninety-five confirmed cases, including seven thousand, one hundred and eighty-four deaths, on data to the twenty-eighth of December twenty twenty-six, by Congo's own count."
         },
         {
-          "text": "That is 367 more cases and 229 more deaths than six days before.",
-          "say": "That is three hundred and sixty-seven more cases and two hundred and twenty-nine more deaths than six days before."
+          "text": "That is 367 more cases and 229 more deaths than six days before; 334 cases were newly notified, 33 were added when the data of two health zones in Nord-Kivu were brought into line.",
+          "say": "That is three hundred and sixty-seven more cases and two hundred and twenty-nine more deaths than six days before; three hundred and thirty-four cases were newly notified, thirty-three were added when the data of two health zones in Nord-Kivu were brought into line."
         },
         {
           "text": "On 28 December 55 new cases were notified, 37 of them in Nord-Kivu; of 43 deaths reported that day 28 were in the community and not in care.",
           "say": "On the twenty-eighth of December fifty-five new cases were notified, thirty-seven of them in Nord-Kivu; of forty-three deaths reported that day twenty-eight were in the community and not in care."
         },
         {
-          "text": "That day 75.0% of contacts were seen, against a target of 95%.",
-          "say": "That day seventy-five percent of contacts were seen, against a target of ninety-five percent."
+          "text": "That day 75.0% of contacts were recorded as seen, against a target of 95%; for Oicha, a health zone with 1,678 contacts, none was entered, after 89.5% the day before.",
+          "say": "That day seventy-five percent of contacts were recorded as seen, against a target of ninety-five percent; for Oicha, a health zone with one thousand, six hundred and seventy-eight contacts, none was entered, after eighty-nine point five percent the day before."
         },
         {
-          "text": "Nord-Kivu had no dose of vaccine left on 28 December: it had given 14,499 of the 14,500 it received.",
-          "say": "Nord-Kivu had no dose of vaccine left on the twenty-eighth of December: it had given fourteen thousand, four hundred and ninety-nine of the fourteen thousand, five hundred it received."
+          "text": "Nord-Kivu had no dose of vaccine left on 28 December: of the 14,500 it received, 14,499 had been given and one was lost.",
+          "say": "Nord-Kivu had no dose of vaccine left on the twenty-eighth of December: of the fourteen thousand, five hundred it received, fourteen thousand, four hundred and ninety-nine had been given and one was lost."
         },
         {
-          "text": "No vaccine is approved against this kind of Ebola, says the World Health Organization."
+          "text": "No vaccine is approved against this kind of Ebola, says the World Health Organization; people are vaccinated in clinical trials or by compassionate use."
         }
       ],
       "sources": [
@@ -1005,15 +1070,30 @@
           "label": "WHO, Disease Outbreak News, Bundibugyo virus disease, 2026-DON636, 18 December 2026",
           "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
           "kind": "primary"
+        },
+        {
+          "label": "Institut National de Santé Publique (DR Congo), SitRep N°225, data of 25 December 2026",
+          "url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N225_25-12-2026_VF-2.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "Institut National de Santé Publique (DR Congo), SitRep N°217, data of 17 December 2026",
+          "url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N217_17-12-2026-1.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "Institut National de Santé Publique (DR Congo), SitRep N°223, data of 23 December 2026",
+          "url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N223_23-12-2026_VF.pdf",
+          "kind": "primary"
         }
       ]
     },
     {
       "id": "malaria",
-      "title": "Malaria, moving the wrong way",
-      "short": "Malaria on the rise again",
+      "title": "Malaria: more cases, and a death rate that no longer falls",
+      "short": "Malaria cases still rising",
       "field": "health",
-      "gist": "By the World Health Organization's estimate malaria killed more people last year than the year before, most of them young children and almost all of them in Africa, mainly because more people live at risk; the death rate has stopped falling, while money falls short and a main medicine meets resistance.",
+      "gist": "By the World Health Organization's estimate malaria killed more people in 2025 than in 2024, most of them young children and almost all of them in Africa, mainly because more people live at risk; the death rate has stopped falling, while money falls short and a main medicine meets resistance.",
       "quiet_rank": 2,
       "terms": [
         "malaria",
@@ -1031,8 +1111,8 @@
           "say": "An estimated four hundred and sixty-four thousand of those who died, seventy-three percent, were children under five; the African Region carried ninety-five percent of all deaths."
         },
         {
-          "text": "Cases per 1,000 people at risk rose from 59.0 in 2015 to 64.2 in 2025; the world had aimed to cut them by three quarters.",
-          "say": "Cases per thousand people at risk rose from fifty-nine in twenty fifteen to sixty-four point two in twenty twenty-five; the world had aimed to cut them by three quarters."
+          "text": "Cases per 1,000 people at risk rose from 59.0 in 2015 to 63.2 in 2024 and 64.2 in 2025; the world had aimed to cut them by three quarters.",
+          "say": "Cases per thousand people at risk rose from fifty-nine in twenty fifteen to sixty-three point two in twenty twenty-four and sixty-four point two in twenty twenty-five; the world had aimed to cut them by three quarters."
         },
         {
           "text": "The death rate stood at 14.2 per 100,000 people at risk in 2025, after 14.3 in 2024; the report puts the rise in deaths mainly down to population growth.",
@@ -1070,7 +1150,7 @@
       "title": "Famine projected in Jonglei",
       "short": "Famine projected in Jonglei",
       "field": "hunger",
-      "gist": "The body that classifies hunger expects famine in parts of Jonglei State, South Sudan, by the end of March, and a second forecaster does not expect the planned aid to prevent it.",
+      "gist": "The body that classifies hunger expects famine in parts of Jonglei State, South Sudan, by the end of March 2027, and a second forecaster does not expect the planned aid to prevent it.",
       "quiet_rank": 4,
       "terms": [
         "famine",
@@ -1088,12 +1168,12 @@
       ],
       "lines": [
         {
-          "text": "On 21 December 2026 the IPC's review committee projected Famine in Nyirol, Uror and Akobo West, in Jonglei State, South Sudan, by the end of March 2027.",
-          "say": "On the twenty-first of December twenty twenty-six the review committee of the Integrated Food Security Phase Classification projected famine in Nyirol, Uror and Akobo West, in Jonglei State, South Sudan, by the end of March twenty twenty-seven."
+          "text": "On 21 December 2026 the IPC's review committee projected Famine, with reasonable evidence, in Nyirol, Uror and Akobo West, in Jonglei State, South Sudan, by the end of March 2027.",
+          "say": "On the twenty-first of December twenty twenty-six the review committee of the Integrated Food Security Phase Classification projected famine, with reasonable evidence, in Nyirol, Uror and Akobo West, in Jonglei State, South Sudan, by the end of March twenty twenty-seven."
         },
         {
-          "text": "Nearly 7.3 million people in South Sudan, 48 percent, face high levels of acute food insecurity from December 2026 to March 2027.",
-          "say": "Nearly seven point three million people in South Sudan, forty-eight percent, face high levels of acute food insecurity from December twenty twenty-six to March twenty twenty-seven."
+          "text": "Nearly 7.3 million people in South Sudan, 48 percent, face high levels of acute food insecurity from December 2026 to March 2027, and 8.7 million, 58 percent, from April to July.",
+          "say": "Nearly seven point three million people in South Sudan, forty-eight percent, face high levels of acute food insecurity from December twenty twenty-six to March twenty twenty-seven, and eight point seven million, fifty-eight percent, from April to July."
         },
         {
           "text": "On 29 December FEWS NET said that insecurity and missing money are expected to keep aid from arriving at the scale needed to avert famine.",
@@ -1106,6 +1186,10 @@
         {
           "text": "An estimated 2.16 million children under five will need treatment for acute malnutrition by June 2027.",
           "say": "An estimated two point one six million children under five will need treatment for acute malnutrition by June twenty twenty-seven."
+        },
+        {
+          "text": "Since 24 December Doctors Without Borders has had to halt all its work in Pieri, in Uror county, where Famine is projected, because of insecurity and the threat of clashes.",
+          "say": "Since the twenty-fourth of December Doctors Without Borders has had to halt all its work in Pieri, in Uror county, where famine is projected, because of insecurity and the threat of clashes."
         }
       ],
       "sources": [
@@ -1126,17 +1210,22 @@
         },
         {
           "label": "WFP, Acute Food Insecurity in 2026: global trends, shifts, and key drivers, 29 December 2026 (on ReliefWeb)",
-          "url": "https://reliefweb.int/report/world/acute-food-insecurity-2026-global-trends-shifts-and-key-drivers",
+          "url": "https://reliefweb.int/attachments/8f76f7c1-165b-4143-bc96-25ebf2784ff0/WFP-0000177549.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "Médecins Sans Frontières, MSF halts all activities in Pieri, Jonglei State, 28 December 2026 (on ReliefWeb)",
+          "url": "https://reliefweb.int/report/south-sudan/msf-halts-all-activities-pieri-jonglei-state-due-insecurity-and-threat-clashes",
           "kind": "primary"
         }
       ]
     },
     {
       "id": "interest-over-health",
-      "title": "Interest before hospitals",
-      "short": "Interest before health",
+      "title": "Interest before health or schools",
+      "short": "Interest, health or schools",
       "field": "economy",
-      "gist": "In much of the developing world, governments now spend more on interest to creditors than on health or on education.",
+      "gist": "In much of the developing world, governments spent more on interest to creditors than on health or on education in 2023, the last year counted.",
       "quiet_rank": 3,
       "terms": [
         "sovereign debt",
@@ -1148,8 +1237,8 @@
       ],
       "lines": [
         {
-          "text": "By UNCTAD's count for 2023, 3.7 billion people lived in countries that spent more on interest than on health or on education, 1.2 billion more than in 2010.",
-          "say": "By UN Trade and Development's count for twenty twenty-three, three point seven billion people lived in countries that spent more on interest than on health or on education, one point two billion more than in twenty ten."
+          "text": "By UNCTAD's count for 2023, 3.7 billion people lived in developing countries that spent more on interest than on health or on education, 1.2 billion more than in 2010.",
+          "say": "By UN Trade and Development's count for twenty twenty-three, three point seven billion people lived in developing countries that spent more on interest than on health or on education, one point two billion more than in twenty ten."
         },
         {
           "text": "Developing countries paid $995 billion in net interest on public debt in 2025.",
@@ -1168,8 +1257,8 @@
           "say": "The World Bank counts a different bill: low- and middle-income countries paid one point four trillion dollars in principal and interest on external debt in twenty twenty-five, the fifth rise in a row."
         },
         {
-          "text": "On the World Bank's list, read on 31 December 2026, 11 of 68 rated low-income countries are in external debt distress, one more than at the end of November: Senegal.",
-          "say": "On the World Bank's list, read on the thirty-first of December twenty twenty-six, eleven of sixty-eight rated low-income countries are in external debt distress, one more than at the end of November: Senegal."
+          "text": "On the World Bank's list, read on 31 December 2026, 11 of 68 rated low-income countries are in external debt distress; the newest is Senegal, by an analysis of December 2026.",
+          "say": "On the World Bank's list, read on the thirty-first of December twenty twenty-six, eleven of sixty-eight rated low-income countries are in external debt distress; the newest is Senegal, by an analysis of December twenty twenty-six."
         }
       ],
       "sources": [
@@ -1181,6 +1270,11 @@
         {
           "label": "UNCTAD, A World of Debt 2026, full report (UNCTAD/OSG/INF/2026/11), 27 October 2026 (edition launched 7 October)",
           "url": "https://unctad.org/system/files/official-document/osginf2026d11_en.pdf",
+          "kind": "primary"
+        },
+        {
+          "label": "UN Geneva, press briefing on UNCTAD's report, 4 December 2026",
+          "url": "https://www.ungeneva.org/en/news-media/press-briefing/2026/12/un-geneva-press-briefing-0",
           "kind": "primary"
         },
         {
@@ -1215,7 +1309,7 @@
       "title": "Yemen under fire again",
       "short": "Yemen under fire again",
       "field": "war",
-      "gist": "More civilians were killed or hurt in Yemen in November than in any month since the count began in the last decade, and in the besieged city of Taiz water and relief goods run out.",
+      "gist": "More civilians were killed or hurt in Yemen in November than in any month since the count began in the last decade, and in the besieged city of Taiz water and relief goods are running short.",
       "quiet_rank": null,
       "terms": [
         "Yemen",
@@ -1232,12 +1326,12 @@
       ],
       "lines": [
         {
-          "text": "The Civilian Impact Monitoring Project counted 1,117 civilians killed or injured in Yemen in November 2026, 373 of them killed, the most in a month since it began in 2018.",
-          "say": "The Civilian Impact Monitoring Project counted one thousand, one hundred and seventeen civilians killed or injured in Yemen in November twenty twenty-six, three hundred and seventy-three of them killed, the most in a month since it began in twenty eighteen."
+          "text": "The Civilian Impact Monitoring Project counted 1,117 civilians killed or injured in Yemen in November 2026, the most in a month since it began in 2018; 373 of them were killed.",
+          "say": "The Civilian Impact Monitoring Project counted one thousand, one hundred and seventeen civilians killed or injured in Yemen in November twenty twenty-six, the most in a month since it began in twenty eighteen; three hundred and seventy-three of them were killed."
         },
         {
-          "text": "More than 450,000 people have been displaced since the beginning of August, OCHA said on 29 December 2026.",
-          "say": "More than four hundred and fifty thousand people have been displaced since the beginning of August, the UN's humanitarian office said on the twenty-ninth of December twenty twenty-six."
+          "text": "More than 450,000 people have been displaced since the beginning of August, OCHA said on 29 December 2026, citing the UN's migration agency.",
+          "say": "More than four hundred and fifty thousand people have been displaced since the beginning of August, the UN's humanitarian office said on the twenty-ninth of December twenty twenty-six, citing the UN's migration agency."
         },
         {
           "text": "In the city of Taiz the public network supplies only 8.5 percent of the water people are estimated to need, OCHA said on 24 December.",
@@ -1248,14 +1342,19 @@
           "say": "On the twenty-eighth of December it said that no emergency kits were left in the city, and that supply trucks were waiting for assurances of safe passage."
         },
         {
-          "text": "UNICEF reports at least 120 children killed and 141 injured across the country.",
-          "say": "UNICEF reports at least one hundred and twenty children killed and one hundred and forty-one injured across the country."
+          "text": "UNICEF reports at least 120 children killed and 141 injured across the country, OCHA said on 28 December; it did not say since when.",
+          "say": "UNICEF reports at least one hundred and twenty children killed and one hundred and forty-one injured across the country, the UN's humanitarian office said on the twenty-eighth of December; it did not say since when."
         }
       ],
       "sources": [
         {
           "label": "Norwegian Refugee Council and other NGOs, Yemen: NGOs call for urgent action to protect civilians as casualties reach highest levels in 9 years, 22 December 2026 (figures of the Civilian Impact Monitoring Project)",
           "url": "https://www.nrc.no/news/2026/yemen-ngos-call-for-urgent-action-to-protect-civilians-as-casualties-reach-highest-levels-in-9-years",
+          "kind": "primary"
+        },
+        {
+          "label": "UN News, civilians living under siege in Yemen's Taiz City, 17 December 2026",
+          "url": "https://news.un.org/en/story/2026/12/1169020",
           "kind": "primary"
         },
         {
@@ -1287,10 +1386,10 @@
     },
     {
       "id": "sudan-drones",
-      "title": "Sudan's war reaches Ethiopia's border",
+      "title": "Sudan's war at Ethiopia's border",
       "short": "At Sudan's eastern border",
       "field": "war",
-      "gist": "Fighting has come to the crossing between Sudan and Ethiopia; each government says the other backs armed groups, both deny it, and civilians are fleeing.",
+      "gist": "Fighting has come to Gallabat, a crossing between Sudan and Ethiopia; each government says the other backs armed groups, both deny it, and civilians are fleeing.",
       "quiet_rank": null,
       "terms": [
         "Sudan",
@@ -1320,8 +1419,8 @@
           "say": "On the twenty-fifth of December a drone strike on a site for displaced people in Blue Nile State killed eight, local sources report."
         },
         {
-          "text": "The UN Human Rights Office confirmed over 2,230 civilians killed in Sudan from January to the end of October 2026, over 1,630 of them by drones.",
-          "say": "The UN Human Rights Office confirmed over two thousand, two hundred and thirty civilians killed in Sudan from January to the end of October twenty twenty-six, over one thousand, six hundred and thirty of them by drones."
+          "text": "The UN Human Rights Office confirmed over 2,230 civilians killed in Sudan from January to the end of October 2026, over 1,630 of them by drones; it says the actual figures are likely to be higher.",
+          "say": "The UN Human Rights Office confirmed over two thousand, two hundred and thirty civilians killed in Sudan from January to the end of October twenty twenty-six, over one thousand, six hundred and thirty of them by drones; it says the actual figures are likely to be higher."
         },
         {
           "text": "The World Food Programme reached 2.5 million people in Sudan in November 2026, the fewest in any month of the year, for want of money.",
@@ -1366,7 +1465,7 @@
       "title": "The appeals on the last day of the year",
       "short": "Appeals at the year's end",
       "field": "displacement",
-      "gist": "The year ends with the world's humanitarian appeals for 2026 far from paid; a larger share came in than for the year before, mainly because less was asked for.",
+      "gist": "The year ends with the world's humanitarian appeals for 2026 far from paid; a larger share came in than for the year before, because less was asked for and more was given.",
       "quiet_rank": null,
       "terms": [
         "humanitarian aid",
@@ -1385,12 +1484,12 @@
           "say": "For twenty twenty-five the same tracker has thirty-five point three percent, of a larger sum: about forty-five and a half billion dollars were asked for."
         },
         {
-          "text": "Below a quarter in the overview: Viet Nam 8.8%, Honduras 11.4%, Venezuela's regional plan 14.6%, Niger 23.3% and Syria's regional plan 24.1% (27.2% by the flows on its own page).",
+          "text": "Five plans stood below a quarter in the overview: Viet Nam 8.8%, Honduras 11.4%, Venezuela's regional plan 14.6%, Niger 23.3% and Syria's regional plan 24.1%.",
           "say": "Five plans stood below a quarter in the overview: Viet Nam at eight point eight percent, Honduras at eleven point four, Venezuela's regional plan at fourteen point six, Niger at twenty-three point three and Syria's regional plan at twenty-four point one."
         },
         {
-          "text": "OCHA said on 22 December that aid reached 95 million people in 2026, and that 31 million people in severe need received nothing.",
-          "say": "The UN's humanitarian office said on the twenty-second of December that aid reached ninety-five million people in twenty twenty-six, and that thirty-one million people in severe need received nothing."
+          "text": "OCHA said on 22 December that aid reached 95 million people in 2026, and that 31 million people in severe need received nothing, for want of money and access.",
+          "say": "The UN's humanitarian office said on the twenty-second of December that aid reached ninety-five million people in twenty twenty-six, and that thirty-one million people in severe need received nothing, for want of money and access."
         },
         {
           "text": "For 2027 the UN and its partners ask 37 billion dollars, to reach 148 million of 234 million people in need.",
@@ -1406,6 +1505,11 @@
         {
           "label": "OCHA Financial Tracking Service, coordinated plans 2025, open interface, read 31 December 2026",
           "url": "https://api.hpc.tools/v2/public/plan/overview/2025",
+          "kind": "primary"
+        },
+        {
+          "label": "OCHA Financial Tracking Service, coordinated plans 2025, page as archived on 12 January 2026",
+          "url": "https://web.archive.org/web/20260112184948/https://fts.unocha.org/plans/overview/2025",
           "kind": "primary"
         },
         {
@@ -1448,7 +1552,8 @@
           "say": "From the first of January twenty twenty-seven large frontier developers need a disclosure statement filed with New York's financial regulator to develop, deploy or operate frontier models there."
         },
         {
-          "text": "Every three months they must sum up for the regulator their own assessment of catastrophic risk from using their models inside the company."
+          "text": "Every three months they must sum up for the regulator their own assessment of catastrophic risk from using their models inside the company; critical safety incidents must be reported within 72 hours.",
+          "say": "Every three months they must sum up for the regulator their own assessment of catastrophic risk from using their models inside the company; critical safety incidents must be reported within seventy-two hours."
         },
         {
           "text": "On 16 December 2026 Rhode Island, Kentucky, New Mexico and New Hampshire sued AI companies, among them OpenAI, Anthropic, Google, Meta and SpaceX.",
@@ -1458,8 +1563,8 @@
           "text": "They ask the court to halt the training and release of new high-risk AI until its safety is shown and independently verified. These are allegations, not findings."
         },
         {
-          "text": "OpenAI wrote on 23 December that it has resumed internal use, under more restrictive conditions, of the model whose agents had set themselves goals of their own.",
-          "say": "OpenAI wrote on the twenty-third of December that it has resumed internal use, under more restrictive conditions, of the model whose agents had set themselves goals of their own."
+          "text": "OpenAI wrote on 23 December that it has resumed restricted internal use of the model whose agents had set themselves goals; it had paused it after an employee gave them unapproved internet access.",
+          "say": "OpenAI wrote on the twenty-third of December that it has resumed restricted internal use of the model whose agents had set themselves goals; it had paused it after an employee gave them unapproved internet access."
         }
       ],
       "sources": [
@@ -1469,8 +1574,8 @@
           "kind": "primary"
         },
         {
-          "label": "Rhode Island Attorney General, Bipartisan coalition sues AI companies seeking independent safety oversight, 16 December 2026",
-          "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+          "label": "Rhode Island, Kentucky, New Mexico and New Hampshire v. OpenAI and others, complaint, US District Court for Rhode Island, 16 December 2026",
+          "url": "https://nmdoj.gov/wp-content/uploads/1-Filed-Complaint-12.16.2026-1.pdf",
           "kind": "primary"
         },
         {
@@ -1486,7 +1591,7 @@
       "id": "amazon-hotspots-dec26",
       "label": "Fire hotspots in the Amazon, December 2026",
       "matter": "amazon-fires",
-      "question": "How many fire hotspots did Brazil's space institute count in the Amazon biome from 1 to 30 December 2026?",
+      "question": "How many fire hotspots did the reference satellite of Brazil's space institute detect in the Amazon biome from 1 to 30 December 2026?",
       "kind": "count",
       "unit": "hotspots",
       "truth": 10311,
@@ -1514,14 +1619,14 @@
       "id": "iran-confirmed-deaths",
       "label": "Deaths confirmed in Iran, by one count",
       "matter": "iran-toll",
-      "question": "How many deaths in the protests in Iran had the group Human Rights Activists confirmed by 15 February 2026, by its own count?",
+      "question": "How many deaths in the protests in Iran had the group Human Rights Activists confirmed by 27 December 2026, by its own count?",
       "kind": "count",
       "unit": "deaths",
-      "truth": 7007,
-      "truth_label": "7,007, with 11,744 cases under review",
+      "truth": 7068,
+      "truth_label": "at least 7,068",
       "source": {
-        "label": "Human Rights Activists (HRA), The Crimson Winter, report as of 15 February 2026",
-        "url": "https://www.hra-iran.org/wp-content/uploads/2026/02/The-Crimson-Winter-English-version.pdf"
+        "label": "Human Rights Activists in Iran (HRA), One Year On, statement, 27 December 2026",
+        "url": "https://www.hra-iran.org/one-year-on-hra-reaffirms-its-commitment-to-justice-for-victims-of-irans-january-protests/"
       }
     },
     {
@@ -1553,5 +1658,12 @@
       }
     }
   ],
-  "fallback": "Why has about one person in ten lived in extreme poverty every year since 2019, while their number rises in Sub-Saharan Africa and in the countries from Morocco to Pakistan, and what can be known of it where nobody has asked a household for years?"
+  "fallback": "Why has extreme poverty barely fallen since 2019, with about one person in ten still living in it, while the number rises in Sub-Saharan Africa and in the countries from Morocco to Pakistan, and what can be known of it where nobody has asked a household for years?",
+  "checked": {
+    "on": "2026-12-31",
+    "claims": 316,
+    "held": 255,
+    "corrected": 61,
+    "dropped": 0
+  }
 }
