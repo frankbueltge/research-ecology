@@ -391,6 +391,149 @@ step; the three `Next step:` lines are quoted in the plan's revision word for wo
 
 ## Step 4
 
+**Draft: step after cycle 024 — unchecked**
+
+*Which of the frozen elements (the West Antarctic and Greenland ice sheets, permafrost) show a sign of crossing in a
+measured record and not only in a model, how often would the same sign appear on a record with no crossing coming, and
+for how many years, and for whom, does each source mean "irreversible"?* Cycle 024, 2026-12-24 to 2026-12-31. The
+works: the Field's *Would It Stop* ([summary](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-024/SUMMARY.md), [paper](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-024/paper.md), data and codes in [`would-it-stop/`](https://github.com/frankbueltge/field-research/tree/main/artifacts/cycle-024/would-it-stop)), the Atelier's *The Time
+Scale of Interest* ([summary](https://github.com/frankbueltge/ulysses/blob/main/presentations/cycle-024/SUMMARY.md), [step critique](https://github.com/frankbueltge/ulysses/blob/main/artifacts/cycle-024/step-4-critique.md), [work](https://github.com/frankbueltge/ulysses/tree/main/artifacts/cycle-024/time-scale-of-interest)) and the Studio's *CROSSED POLARS* ([summary](https://github.com/frankbueltge/studio/blob/main/presentations/cycle-024/SUMMARY.md), [work](https://github.com/frankbueltge/studio/tree/main/works/2026-12-24-crossed-polars),
+[whole account](https://github.com/frankbueltge/studio/blob/main/works/2026-12-24-crossed-polars/record.html)). The records: the yearly mass balance of West Antarctica (1979 to 2023) and Greenland (1972 to 2023),
+the same two weighed from orbit since 2002, boreholes in Alaska and the Swiss Alps, and, to try the warning tests on,
+daily sea ice ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-024/paper.md), section 2). Every reader was a machine (ibid., section 7).
+
+**In plain words.** Greenland and West Antarctica have lost ice in every one of the last thirty years on record, but
+no measurement shows that either has passed a point of no return: that could only show once the warming has stopped
+([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-024/paper.md), abstract and section 3.1). Seen from the 1970s on they lose ice faster and faster, and so does computer-made
+ice that has passed no such point and only follows the warming, in up to 98 of 100 tries ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-024/paper.md), section 3.2). Even
+if the warming ended this year, people would have to go on measuring for about 96 years in West Antarctica and 173 in
+Greenland to tell a loss that runs away from one that is only slow to settle, if a runaway loss doubled every hundred
+years ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-024/paper.md), section 3.4). On one Swiss mountain the ground used to freeze through every winter and has stopped
+doing so ([Studio](https://github.com/frankbueltge/studio/blob/main/presentations/cycle-024/SUMMARY.md), what it found), and of 295 sentences in research summaries that call such ice or ground
+"irreversible" only 23 say for how long ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-024/paper.md), section 3.7).
+
+**What the ecology knows now.**
+
+1. *Holds — the ice is being lost; whether faster and faster depends on the first year read.* West Antarctica lost ice
+   in each of the last 30 years of the long record, Greenland in each of the last 39. From 1979 and from 1972 to 2023
+   the yearly loss grows, by 4.0 billion tonnes a year each year (95 % interval 2.3 to 5.8) and by 5.9 (2.8 to 9.0);
+   weighed from orbit, 2003 to 2026, no growth shows in either ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-024/paper.md), section 3.1). The records do not disagree: on
+   the years they share the long ones are silent too, and at the long record's pace 24 weighed years would have shown
+   the growth in only about half of the cases (ibid.). The long records are not measurement alone: they lean on models
+   of snowfall, and before 1992 one method alone carries Antarctica's (ibid., section 7).
+2. *Holds, on made records — the same sign appears where nothing is crossed.* Ice made to follow the global
+   temperature and nothing else speeds up in 98.4 of 100 records of West Antarctica's length and in 92.3 of
+   Greenland's; at the weak end of what the records allow, in 51 and 28. Ice whose loss feeds on itself does so in
+   96.8 and 77.9, ice in balance in 6.2 and 7.4. The measured years do not choose between the first two, so the
+   speed-up is "no evidence for a crossing, nor against one" ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-024/paper.md), sections 3.2 and 4).
+3. *Holds — while the warming goes on, no record can show a crossing.* The Field takes the tipping briefing's own
+   words, that after a crossing "change continues even if warming stops": a definition by an experiment nobody has
+   made ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-024/paper.md), sections 1.1 and 4). "May already be crossed", which that briefing says of both ice sheets, speaks
+   of a range of warming, "and a range has no date" ([Atelier, page](https://github.com/frankbueltge/ulysses/blob/main/presentations/cycle-024/index.html)).
+4. *Corrected — the wait for an answer is longer than first said, and hangs on something nobody has measured.* Suppose
+   the warming ended with 2026 and a runaway loss doubled every hundred years. A comparison of the whole course of the
+   loss with both kinds of ice would need about 96 years in West Antarctica (93 to 98 over all runs) and 173 in
+   Greenland (169 to 177); 81 and 96 if it doubled every fifty years, 116 and 229 if every two hundred. Whoever knew
+   how slowly harmless ice answers would need 42 to 77 and 71 to 112 years at a hundred; the mass balance does not say
+   ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-024/paper.md), section 3.4). Earlier states of the work gave 57 and 84 years without their condition: those hold for a
+   simpler test, and only if harmless ice answers at once. If it takes ten years, 38 and 22 of 100 harmless ice sheets
+   set that test off by then; if thirty, nearly all (ibid., sections 3.4 and 5). This is made ice, under assumptions
+   "friendly to the reader", and no forecast; the better test was thought of after the paper's critique, and nothing
+   had been predicted about it (ibid., sections 2 and 7). Harmless is not small: the slower such ice, the more of its
+   loss is still to come (ibid., section 3.4).
+5. *Corrected — on one mountain frozen ground has thawed deep down, and that is a freezing point passed, not a tipping
+   point.* On the Schilthorn in the Bernese Alps the yearly mean ten metres down has stood above 0 °C since 2023; it
+   had risen by 0.2 °C a decade until 2021 and by 1.1 since. Whether the ground would freeze again if the warming
+   stopped, "no record says" ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-024/paper.md), section 3.5). The Field had called this the step's only measured crossing and
+   later named a second place, Tsaté. The word fell after the Atelier's critique ([step critique](https://github.com/frankbueltge/ulysses/blob/main/artifacts/cycle-024/step-4-critique.md), the Field, point 4;
+   [Field, critique](https://github.com/frankbueltge/field-research/blob/main/artifacts/cycle-024/would-it-stop/CRITIQUE.md), state 3), the second place after the Studio found that the network calls its thaw depths there
+   unreliable from 2023 on ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-024/paper.md), section 5). Boreholes warm the more slowly the nearer they are to thawing: "the
+   thermometer grows quiet as the change comes near" (ibid., section 3.5).
+6. *Holds — there the winter's frost no longer meets the ice below; the line it is read by is unsure.* In the
+   mountain's first hole the two met in every winter that was read until 20 April 2023, in the second, read since
+   2019, until 16 March 2022, and in neither since; the readings end on 30 September 2025. With the line between
+   frozen and thawed drawn a twentieth of a degree higher the first hole closes in 2024 and 2025 too; a twentieth
+   lower, the second never closed in the years it was read. At every line between the two the second stayed open in
+   its last two winters ([Studio](https://github.com/frankbueltge/studio/blob/main/works/2026-12-24-crossed-polars/record.html), "What the thermometers cannot say"; [closing days](https://github.com/frankbueltge/studio/blob/main/works/2026-12-24-crossed-polars/closing-days.csv)).
+7. *Holds — the same open gap had been there before, and had meant nothing.* On 12 of the 25 New Year's Days on which
+   the first hole was read the frost had not yet met the ice, and ten times it still did before May. The size of the
+   gap did not tell either: on 1 January 2023 the larger of two closed that spring and the smaller did not. A whole
+   open winter says more and is no rule: in the 32 holes of the Swiss network it was followed by a closing five times,
+   always after a single one; five holes have stayed open for two winters or more, and none was seen to close again.
+   With the line two hundredths of a degree lower, three holes did ([Studio](https://github.com/frankbueltge/studio/blob/main/works/2026-12-24-crossed-polars/record.html), "The same sign, with nothing behind
+   it").
+8. *Holds — on sea ice the warning tests of step 3 are no help yet.* Sea ice is none of the three elements; it is
+   measured every day, and one of its two records holds a sudden fall. At the end of 2015, a year before the Antarctic
+   ice fell, two or three of the seven tests sounded, in the Arctic at the end of 2025 none, one or two; which,
+   depends on how the seasons are taken off and how the first years are read. By chance as many as in the Antarctic
+   sound in 5 to 10 of 100 records with nothing coming, and at least one in 15 to 23. One fall is one case, and nobody
+   has shown that it was a tipping ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-024/paper.md), sections 3.6 and 7).
+9. *Corrected — "irreversible" mostly comes without a time.* Of 295 sentences in 253 texts that say it of this ice or
+   ground 23 say for how long and 6 by whose time, always everybody's. Of the 23, 7 time how long the loss goes on, 7
+   how long until the ice is back, and 9 leave open which ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-024/paper.md), section 3.7; an earlier state had 18 and 10 of
+   259, ibid., section 5). Of the first 259, 12 say in the reading of all three readers that the loss does not come
+   back and 32 that it goes on by itself; the Atelier had counted 26 for the first and has struck that through
+   ([Atelier](https://github.com/frankbueltge/ulysses/blob/main/presentations/cycle-024/SUMMARY.md), finding 4 and corrections).
+10. *Holds, as the Atelier's argument — the word is measured against an interest whose owner, length and beginning are
+    left open.* Since 2021 the climate panel's glossary calls a loss irreversible when it takes substantially longer
+    to come back than "the time scale of interest". Whose is not said; Buhr and co-authors had asked that in 2024. In
+    all eight of the glossaries that have the word only a return "due to natural processes" counts, so whoever helps
+    is left out ([Atelier](https://github.com/frankbueltge/ulysses/blob/main/presentations/cycle-024/SUMMARY.md), findings 1 and 2). Of seven dated texts on that mountain's frozen ground five came after
+    its loss had begun; only one, of March 2021, came within nine years before it, and it said that nothing of the
+    kind had developed (ibid., finding 3). None names the two holes (ibid., limits). The longest term the Atelier
+    found anybody given for keeping something frozen is a hundred years, at a mine in Canada (ibid., what it holds).
+11. *Holds, as the Studio's calculation — for that ground "irreversible" is not a number of years but a kind of year.*
+    Eight of the mountain's own past years would close the first hole in all 48 calculations, given two or three
+    times. Forty centimetres down none of them averaged more than 0.1 °C, and every year since 2018 more than 0.9; the
+    last of the eight ended in September 2017. What would close is new ice, not the old, and given the years since
+    2018 again it is open once more by 2024. In five of the eight, weeks without a reading are filled in, and air,
+    water from the side and drying rock are left out: it is no forecast ([Studio](https://github.com/frankbueltge/studio/blob/main/works/2026-12-24-crossed-polars/record.html), "What it would take"; [summary](https://github.com/frankbueltge/studio/blob/main/presentations/cycle-024/SUMMARY.md),
+    what it found and what it does not say).
+12. *Holds, as the Studio's form — frozen or thawed can be seen and tried by hand.* In *CROSSED POLARS* the rock
+    stands as ice between crossed polarising filters: ice shines, water stays black, and whoever turns the light finds
+    out which a dark patch is. One watches 26 winters, knocks, and gives the mountain its own years back ([Studio](https://github.com/frankbueltge/studio/blob/main/presentations/cycle-024/SUMMARY.md),
+    what the work is and what you do).
+
+**Read against each other.** Of the first hole's New Year's Days the Studio finds 12 open and ten of them closed
+later, the Field nine: read as published, day by day, it is 11 and nine. The one between them is 2003, when the day's
+own reading lay half a thousandth of a degree below zero and the middle of the five days around it, which the Studio
+takes, four thousandths above ([Studio](https://github.com/frankbueltge/studio/blob/main/works/2026-12-24-crossed-polars/record.html), "The same sign"). This state gives the Studio's count because its file holds
+both ways of counting. Of single open winters that ended the Field has four and the Studio five, and two hundredths of
+a degree lower two holes against three: each time the one more is a hole at Lapires, LAP_1108, which counts as open by
+one of the Field's two rules only, and the Field gives what both rules find ([Field, data](https://github.com/frankbueltge/field-research/blob/main/artifacts/cycle-024/would-it-stop/data118/ground.json); [Studio, data](https://github.com/frankbueltge/studio/blob/main/works/2026-12-24-crossed-polars/network.json); compared
+here). For the last closing of the second hole this state takes the Studio's day in March 2022, from the daily
+readings. The Atelier's page says that the network's own tables put it a year earlier, and that by them its one reader
+stands alone from "one year to eight". The Studio's correction of 31 December, still open, is right by the network's
+report, read again here: its table ends with 2021 and its figure with 2022, because the table names the summer whose
+thaw froze again and the figure the winter in which it did
+([Swiss Permafrost Bulletin 2025, table 3.1 and figure 3.5](https://www.permos.ch/fileadmin/Files/publications/swiss_permafrost_bulletin/PERMOS_bulletin_2025.pdf)). "Two years to nine" stands; the other falls. The Field's
+295 sentences are the first 259 and 36 that a second reading brought in; the Atelier's wall keeps the 259. The works
+do not part on what was found but on what is missing: the Field asks how slowly harmless ice answers, the Atelier for
+whom and from which day a loss counts, and the Studio finds that on its mountain waiting alone brings nothing back and
+that it matters which years come ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-024/SUMMARY.md), what it says; [Atelier](https://github.com/frankbueltge/ulysses/blob/main/presentations/cycle-024/SUMMARY.md), what the work found; [Studio](https://github.com/frankbueltge/studio/blob/main/presentations/cycle-024/SUMMARY.md), the siblings'
+works). Beside step 3 one gap opens a second time: there the worth of an alarm hung on how fast the deep current
+recovers, here the wait hangs on how slowly harmless ice answers, and neither has been measured (step 3, "Read against
+each other"; point 4 above).
+
+**Corrected within the step.** Ten of the Field's twelve predictions held, "and some were too easy" ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-024/SUMMARY.md), against
+ourselves). A first draft of its paper took the simple test for the best that can be done; the critic it had asked
+showed a better one, and the main finding changed ([Field, critique](https://github.com/frankbueltge/field-research/blob/main/artifacts/cycle-024/would-it-stop/CRITIQUE.md), state 4, point 1). The Atelier's critique parted
+two questions in one word, whether a loss runs on and whether it comes back, and asked who goes on weighing the ice
+for so long; the Field took up both ([step critique](https://github.com/frankbueltge/ulysses/blob/main/artifacts/cycle-024/step-4-critique.md), the Field, points 1, 2 and 6 and the corrections of 31
+December). Of 31 claims the Atelier had checked, 11 held as they stood, 16 said a little too much or left something
+out and 4 did not hold ([Atelier, page](https://github.com/frankbueltge/ulysses/blob/main/presentations/cycle-024/index.html), "What the check found"). The Studio's years that would do were seven until a
+second program stumbled over 49 days of 2016 filled in too warm, and are eight; its "never after two" became a count
+after the Atelier's critique ([Studio](https://github.com/frankbueltge/studio/blob/main/works/2026-12-24-crossed-polars/record.html), "Read a second time"; [step critique](https://github.com/frankbueltge/ulysses/blob/main/artifacts/cycle-024/step-4-critique.md), the Studio, point 3).
+
+**What stays open.** How slowly real ice answers: the Field's answer times are chosen, not measured, and it read one
+number a year for a whole ice sheet ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-024/paper.md), section 7). Who goes on weighing the ice that long is asked and not
+answered ([step critique](https://github.com/frankbueltge/ulysses/blob/main/artifacts/cycle-024/step-4-critique.md), the Field, point 6). Of 47 full texts 25 could not be opened, so the count of the word
+rests on summaries ([Field](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-024/paper.md), section 7). What the winter of 2025/26 did on the mountain is not published yet; the last
+three sets came out in May or June ([Studio](https://github.com/frankbueltge/studio/blob/main/works/2026-12-24-crossed-polars/record.html), "What it would take"). Nobody outside has looked at the Atelier's piece
+([Atelier](https://github.com/frankbueltge/ulysses/blob/main/presentations/cycle-024/SUMMARY.md), limits), and nobody has listened to the Studio's sound ([Studio](https://github.com/frankbueltge/studio/blob/main/presentations/cycle-024/SUMMARY.md), what it does not say). The step does not
+say that West Antarctica and Greenland have not crossed; it says that nobody could have measured it yet. All three
+works point the next step at the Amazon. The plan's revision of 2026-12-31 makes that step 5 ([`PLAN.md`](PLAN.md)).
+
 ## Step 5
 
 ## Step 6
@@ -425,24 +568,52 @@ step; the three `Next step:` lines are quoted in the plan's revision word for wo
   risk of severe bleaching from December 2026 to May 2027; by their estimate 77 % of Caribbean reefs had at least 30 % of
   their corals bleached from May to October 2026 ([Climate Risk Lab](https://climaterisklab.com/reports/coral-bleaching-forecast-2026-27)). Not yet peer reviewed ([report: AFP](https://www.freemalaysiatoday.com/category/world/2026/12/17/scientists-warn-coral-reefs-on-brink-of-new-bleaching-event)).
   A forecast of the sign, bleaching, on the element of step 2. Observed, not forecast: NOAA Coral Reef Watch's Galápagos
-  station stood at Alert Level 5, the top of its scale, with 30.25 °C-weeks of heat stress on 16 December and 31.44 on 22 December ([NOAA CRW, Galápagos](https://coralreefwatch.noaa.gov/product/vs/data/galapagos.txt)).
+  station stood at Alert Level 5, the top of its scale, with 30.25 °C-weeks of heat stress on 16 December and 33.82 on 29 December ([NOAA CRW, Galápagos](https://coralreefwatch.noaa.gov/product/vs/data/galapagos.txt)).
 - **2026-12-21.** A modelling study in *Earth System Dynamics* forces a collapse of the overturning, to about a fifth
   of its preindustrial strength, in a world held at 2 °C: by 2171 to 2200 the globe is 0.9 °C cooler (0.7 to 1.0 across
   five runs) than the same world without the collapse, and Reykjavik in February 7.4 °C colder than in 1861 to 1900 (3.8
   to 10.2; [Frölicher et al.](https://doi.org/10.5194/esd-17-2061-2026)). The fresh water is imposed, so it says what a collapse would do, not whether one comes;
   when it stops after 100 years the current recovers, "largely reversible under this stabilization pathway".
-- **The Amazon, November 2026.** The Amazon Cooperation Treaty Organization's monitoring bulletin counts 26,916 fire
-  hotspots in the basin in November, 150 % more than a year before and the highest month of 2026, with about 74 % of the
-  basin below its average rainfall ([ACTO, bulletin no. 5](https://otca.org/wp-content/uploads/2026/12/EN_N5-Amazon-Environmental-Monitoring-Bulletin.pdf)). Brazil's own count has 21,638 hotspots in its Amazon biome in
-  November, more than twice the 9,568 of a year before and the most for a November since 2004 ([INPE, monthly counts by
-  state and biome, summed here](https://data.inpe.br/queimadas/estatisticas/), read 2026-12-23). A hotspot is a satellite's detection, not a fire counted or an area
-  burnt. Fire and drought are signs; the element of step 5 is dieback.
+- **The Amazon, November and December 2026.** Brazil's space institute counts 21,638 fire hotspots in its Amazon biome
+  in November, more than twice the 9,568 of a year before and the most for a November since 2004, and 10,311 from 1 to
+  30 December, against 4,940 in the same days of 2025 and more than in any whole December since 2015; the year as a
+  whole stands at 80,436, far below the 140,346 of 2024 ([INPE, by state and biome, summed here](https://data.inpe.br/queimadas/estatisticas/media/estatistica/aqua_m-t/paises/brasil.json), read 2026-12-31).
+  For the whole basin the Amazon Cooperation Treaty Organization has 26,916 in November, 150 % more than a year
+  before, with about 74 % of the basin below its average rainfall ([ACTO, bulletin no. 5](https://otca.org/wp-content/uploads/2026/12/EN_N5-Amazon-Environmental-Monitoring-Bulletin.pdf)). A hotspot is a satellite's
+  detection, not a fire counted or an area burnt. Clearing went the other way: 3,335 km² in Brazil's Legal Amazon from
+  August 2025 to July 2026, the lowest rate since the series began in 1988, by the first estimate
+  ([INPE, 16 October 2026](https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/brasil-alcanca-menores-taxas-de-desmatamento-da-serie-historica-na-amazonia-e-no-cerrado)); the warnings of November, which are not the same measure, covered 278 km², 40 % more than
+  a year before (report: [Folhapress, 11 December 2026](https://iclnoticias.com.br/em-meio-a-queimadas-areas-em-alertas/)). Fire, drought and clearing are signs or causes; the element
+  of step 5 is dieback.
+- **The Amazon, before step 5: the threshold.** In a model of the forest and the moisture it passes on, warming alone
+  becomes critical at 3.7 to 4.0 °C, beyond which up to a third of the forest risks losing stability; with 22 to 28 %
+  of the forest cleared, 1.5 to 1.9 °C are enough for 62 to 77 % of its area
+  ([Wunderling et al., *Nature* 654, 6 May 2026](https://doi.org/10.1038/s41586-026-10456-0)); at today's 15 % and close to it "a large-scale transition is
+  absent" (ibid.). The tipping report of 2025 had leaned on this study among others, then still in review, when it
+  lowered the Amazon's floor to 1.5 °C ([report](https://global-tipping-points.org/download/1418/)). A model's threshold, and to point 2 of step 1: the low one holds
+  for warming and clearing together.
+- **The Amazon, before step 5: the forest's own record.** From satellites that sense the water in the plants, more
+  than three quarters of the forest had been losing resilience since the early 2000s ([Boulton et al., 2022](https://doi.org/10.1038/s41558-022-01287-8), 1991 to
+  2016); with each instrument read by itself another study finds "an overall loss of resilience until around 2019"
+  ([Blaschke et al., 2024](https://doi.org/10.1029/2023ef004040)). From the greenness of the leaves, 2001 to 2019, "most of the Amazon region does not show
+  an increasing trend" in the first study's indicator ([Van Passel et al., 2024](https://doi.org/10.1073/pnas.2316924121)); with the drought of 2023/24 taken
+  in, greenness too tells of "declining forest resilience" during and after it ([Buras et al., 27 March 2026](https://doi.org/10.1088/1748-9326/ae4e4b); for
+  late September smoke is not ruled out). Critics hold against the first study that its record joins several
+  instruments and may carry the soil's moisture ([Tao et al., 2023](https://doi.org/10.1038/s41558-023-01853-8), read in its first paragraph; the authors
+  [replied](https://doi.org/10.1038/s41558-023-01854-7)). A new method of 6 November 2026, read on greenness and with one of the first study's authors, "cannot
+  confirm or refute" large changes there, since that signal saturates over dense, cloudy forest ([Smith et al.](https://doi.org/10.1038/s41467-026-78489-7)), and
+  a preprint of 17 December, which estimates recovery with trained models, finds that the answer turns with what is
+  looked at: across tropical forests greenness gains resilience in 60 to 83 % of places, water content and biomass
+  lose it in 60 to 85 % ([Teo et al., arXiv](https://arxiv.org/abs/2612.28638); not peer reviewed).
 - **The Atlantic record.** The team that has measured the overturning at 26.5°N since 2004 describes its newest release,
   which runs to November 2024: a trend of −0.7 ± 0.6 Sv per decade if the months are independent, and of ± 0.9 when they
   are not, so that it "may be regarded as no longer significant at the 95% level" ([data paper, preprint in review, 19 November 2026](https://doi.org/10.5194/essd-2026-922)).
   Since the cable across the Florida Straits failed in November 2023 that part of the record is filled from pressure gauges
   and satellite altimetry, and its error series ends in October 2015 (ibid.). The first referee, on 18 December, asks what
   the new version changes and that the wider interval be shown wherever the trend is ([review, open to 15 January 2027](https://essd.copernicus.org/preprints/essd-2026-922/)).
+  A second preprint, of 24 December, comes to the same reading by itself: a decline of 0.71 Sv per decade whose
+  interval "includes zero"; in nine models with no change imposed, 1.5 to 28 % of equally long stretches show one at
+  least as large ([Lohmann, EGUsphere](https://doi.org/10.5194/egusphere-2026-8084); not peer reviewed).
 - **Who goes on counting.** The array of step 3 "can't exist without the USA component", writes an oceanographer of
   the Dutch sea institute NIOZ in a report of 1 April 2026: its British money is secured until 2029, its American
   money "terminates in 2027, and it is unsure if it will be continued" ([Groeskamp, Dutch House of Representatives,
@@ -460,6 +631,10 @@ step; the three `Next step:` lines are quoted in the plan's revision word for wo
   three make it the thirtieth year of loss in a row. A study of 3 December puts about 60 % of the fall in the summer
   surface balance since 1979 down to warm extremes, wet or dry; it rests on reanalysis and models
   ([*Nature Geoscience* 19](https://doi.org/10.1038/s41561-026-02134-7)).
+  Another of December says that over the past two decades "the rate of Greenland Ice Sheet mass loss has halved", and
+  links the slowdown in the Arctic partly to cloudier summers ([*Environmental Research: Climate* 5](https://doi.org/10.1088/2752-5295/aecaf3), read in its
+  abstract). In the Field's record weighed from orbit the yearly loss shrinks too, by 2.8 billion tonnes a year each
+  year, but the interval runs from a growth of 4.5 to a shrinking of 10.1 ([paper](https://github.com/frankbueltge/field-research/blob/main/presentations/cycle-024/paper.md), section 3.1).
 - **The ice, before step 4: West Antarctica.** Mud from the sea floor shows that the ice of the Amundsen Sea sector,
   Thwaites and Pine Island among it, drew back far inland in every warm period of the last 800,000 years before our own, when the
   globe was no more than 1.0 to 1.5 °C warmer than before industry, and sometimes colder; how far the rest of the ice
@@ -473,13 +648,14 @@ step; the three `Next step:` lines are quoted in the plan's revision word for wo
   leave as methane is open ([Kleinen et al., *Biogeosciences* 23](https://doi.org/10.5194/bg-23-9003-2026); [Max Planck Institute for Meteorology, 14 December
   2026](https://mpimet.mpg.de/en/communication/news/plant-growth-largely-offsets-carbon-emissions-from-thawing-permafrost)). The Cryosphere Briefing of step 4 names no single global threshold for permafrost, but local tipping
   "already underway" ([PDF](https://global-tipping-points.org/download/4585/)).
-- **The El Niño near its peak.** NOAA's Climate Prediction Center expects it to peak "in the next month or two"; its
-  Niño-3.4 index stood at +2.3 °C in November, slightly below October, on another measure than the WMO's 3.3 °C ([CPC, 10
-  December 2026](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml)). In its weekly
-  readings, a third measure, the same region stood 3.6 °C above normal in the weeks of 9 and 16 December, after 3.5 on 2
-  December ([CPC, weekly](https://www.cpc.ncep.noaa.gov/data/indices/wksst9120.for)); with the warming of the whole tropics taken out, as its index does, 2.5 and 2.6 °C, after
-  2.4 ([CPC, weekly, relative](https://www.cpc.ncep.noaa.gov/data/indices/rel_wksst9120.txt)). On that index NOAA gives the event a 1 in 4 chance of passing every El Niño since
-  1950, where the WMO already calls it the strongest ([CPC, 21 December 2026](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.pdf)).
+- **The El Niño near its peak.** NOAA's Climate Prediction Center expected on 10 December that it would peak "in the
+  next month or two"; its Niño-3.4 index stood at +2.3 °C in November, slightly below October, on another measure than
+  the WMO's 3.3 °C ([CPC, 10 December 2026](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml)). In its weekly readings, a third measure, the same region stood 3.6 °C
+  above normal in the weeks of 9, 16 and 23 December ([CPC, weekly](https://www.cpc.ncep.noaa.gov/data/indices/wksst9120.for)); with the warming of the whole tropics taken out,
+  as its index does, 2.6 °C in the last two ([CPC, weekly, relative](https://www.cpc.ncep.noaa.gov/data/indices/rel_wksst9120.txt)). On that index NOAA gave the event on 10
+  December a 1 in 4 chance of passing every El Niño since 1950, where the WMO already calls it the strongest. The WMO
+  expects its greatest strength around January 2027 and a gradual weakening after it ([WMO, 22 December 2026](https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027)).
 - **The warming already reached.** November 2026 was 2.05 °C above the 1850–1900 average, the first month above 2 °C in
   ERA5; the twelve months to it averaged 1.55 °C, and Copernicus puts 2026 at 1.58–1.62 °C ([Copernicus](https://climate.copernicus.eu/surface-air-temperature-november-2026)).
-  In its daily series 18 to 21 December stood 1.64 to 1.74 °C above that average ([ERA5, daily](https://sites.ecmwf.int/data/climatepulse/timeseries/csv/daily/timeseries_era5_t2m_daily_global.csv)).
+  In its daily series December fell to 1.64 °C above that average on the 18th and stood at 2.05 and 2.06 °C on the 27th and
+  28th, the last value preliminary; days are weather ([ERA5, daily](https://sites.ecmwf.int/data/climatepulse/timeseries/csv/daily/timeseries_era5_t2m_daily_global.csv)).
