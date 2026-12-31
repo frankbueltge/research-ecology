@@ -1,6 +1,6 @@
 {
   "contract": "post-addressees/1",
-  "kept_on": "2026-12-24",
+  "kept_on": "2026-12-31",
   "note": "Receivers that publish a channel of their own for outside work. Rules: post/README.md. Every entry was read on the day in \"checked\"; re-read the channel page before a letter is written.",
   "entries": [
     {
@@ -766,6 +766,25 @@
       "checked": "2026-12-23",
       "recheck": "2027-03-01",
       "read_by": "direct request to the live contact page on 2026-12-23"
+    },
+    {
+      "name": "PERMOS, the Swiss Permafrost Monitoring Network (PERMOS Office)",
+      "kind": "source",
+      "standing": "open",
+      "home": "https://www.permos.ch/",
+      "channel_type": "email",
+      "channel": "office@permos.ch",
+      "channel_page": "https://www.permos.ch/data-portal",
+      "takes": "Word from whoever works with its data: 'We highly recommend to contact the PERMOS Office and/or the principal investigators and responsible institutions when working with PERMOS data!' The page of the 2026 data set warns of 'errors and inaccuracies … that have only partly been filtered out' and suggests 'to contact PERMOS'. No stated route for work built on the data.",
+      "machine_made": "nothing stated on the pages read",
+      "deadline": null,
+      "cost": "none",
+      "language": "en, de, fr",
+      "fits": "a finding about its borehole readings or a work built on them: the Field's Would It Stop and the Studio's Crossed Polars (cycle 024)",
+      "caveat": "One office, and two finished letters for it: the Field's packet 2026-12-would-it-stop (a download link and two disturbed stretches in the readings) and the Studio's 2026-12-crossed-polars (the closing day of every winter as a file), both of 2026-12-31 and neither sent. They concern two works, but the same office reads both; the architect decides whether one goes, both, or one after the other, and the Studio's packet itself calls the Field's the more useful. The data portal and the data set's page show the address with a part to be removed; the imprint (https://www.permos.ch/imprint) gives it whole. The fault the Field's letter names stood on 2026-12-31: the download button of the 2026 data set served the archive PERMOS-DOI-2025-01.zip. Open the page again before the letter goes.",
+      "checked": "2026-12-31",
+      "recheck": "2027-03-01",
+      "read_by": "direct requests to the data portal, the page of the 2026 data set (https://www.permos.ch/doi/permos-dataset-2026-1) and the imprint on 2026-12-31"
     }
   ],
   "unread": [
@@ -779,7 +798,7 @@
     },
     {
       "name": "ICAD",
-      "reason": "Home page shows ICAD 2027 in Athens but no call or deadlines; tried again 2026-11-19, icad.org/conferences still says of ICAD 2027 in Athens only that more information will come; tried again 2026-12-01: icad.org/conferences still says 'The 32nd ICAD 2027 Conference will take place in Athens, Greece. More information will come…' and the home page names no call or deadline; icad2027.icad.org did not answer (the request failed at the proxy, 502); tried again 2026-12-24: icad.org/conferences still says the same of ICAD 2027 in Athens, the home page names no call for it, and icad2027.icad.org answered with a server error (500)"
+      "reason": "Home page shows ICAD 2027 in Athens but no call or deadlines; tried again 2026-11-19, icad.org/conferences still says of ICAD 2027 in Athens only that more information will come; tried again 2026-12-01: icad.org/conferences still says 'The 32nd ICAD 2027 Conference will take place in Athens, Greece. More information will come…' and the home page names no call or deadline; icad2027.icad.org did not answer (the request failed at the proxy, 502); tried again 2026-12-24: icad.org/conferences still says the same of ICAD 2027 in Athens, the home page names no call for it, and icad2027.icad.org answered with a server error (500); tried again 2026-12-31: the home page and icad.org/conferences still say of ICAD 2027 in Athens only that more information will come; the one open call is for hosting the conference in 2028 or 2029"
     },
     {
       "name": "ISEA",
@@ -807,11 +826,11 @@
     },
     {
       "name": "Sigma Awards (GIJN)",
-      "reason": "Own site opened; the 2026 call closed in January/February 2026 and no 2027 call is posted. Rules page says submission via sigmaawards.awardsplatform.com, no AI rule stated. Revisit late 2026/early 2027. Tried again 2026-11-21: the site shows the 2026 winners and still no 2027 call. Tried again 2026-11-28: the rules page is still headed 'The Sigma Awards 2026 Rules' (entries by 18 January 2026), the newest post on the site is of 26 June 2026, and no 2027 call is posted. Tried again 2026-12-18: the home page's newest item is still 'The Data Investigator's Toolkit' of 26 June 2026 and no 2027 call is posted. Tried again 2026-12-24: the newest item on the home page is still of 26 June 2026, the rules page is still headed 'The Sigma Awards 2026 Rules', and no 2027 call is posted"
+      "reason": "Own site opened; the 2026 call closed in January/February 2026 and no 2027 call is posted. Rules page says submission via sigmaawards.awardsplatform.com, no AI rule stated. Revisit late 2026/early 2027. Tried again 2026-11-21: the site shows the 2026 winners and still no 2027 call. Tried again 2026-11-28: the rules page is still headed 'The Sigma Awards 2026 Rules' (entries by 18 January 2026), the newest post on the site is of 26 June 2026, and no 2027 call is posted. Tried again 2026-12-18: the home page's newest item is still 'The Data Investigator's Toolkit' of 26 June 2026 and no 2027 call is posted. Tried again 2026-12-24: the newest item on the home page is still of 26 June 2026, the rules page is still headed 'The Sigma Awards 2026 Rules', and no 2027 call is posted. Tried again 2026-12-31: unchanged; the newest item on the home page is of 26 June 2026, the rules page still names 18 January 2026 as the last day for entries, and no 2027 call is posted"
     },
     {
       "name": "Information is Beautiful Awards",
-      "reason": "Own site says 'Submissions are now closed' and the awards are 'on hiatus and will resume in 2027'. No open call. Tried again 2026-11-21: still no open call. Tried again 2026-11-28: the Data Visualization Society's awards page still says the awards are on hiatus and will resume in 2027 and that submissions are closed."
+      "reason": "Own site says 'Submissions are now closed' and the awards are 'on hiatus and will resume in 2027'. No open call. Tried again 2026-11-21: still no open call. Tried again 2026-11-28: the Data Visualization Society's awards page still says the awards are on hiatus and will resume in 2027 and that submissions are closed. Tried again 2026-12-31: unchanged; the Data Visualization Society's awards page says 'currently on hiatus and will resume in 2027' and 'Submissions are now closed'."
     },
     {
       "name": "Data Is Plural",
