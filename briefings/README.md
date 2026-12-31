@@ -79,7 +79,9 @@ offers none on the same definition.
 Then **eight to twelve matters**, taken from the map. A matter can be an event or a state: that hundreds
 of millions live in extreme poverty is a matter as much as an outbreak is. Each belongs to one field. At
 most two matters per field, and a field that had no matter in either of the last two briefings has to
-have one now. `npm run briefing:check` holds a briefing to this. For each matter:
+have one now. `npm run briefing:check` holds a briefing to this. Since 2026-12-31 the architect's priorities
+([`../programme/README.md`](../programme/README.md), "What comes first") are among the matters of every briefing, first in
+their field, however loud or quiet they are; the check does not know them, so the second session looks. For each matter:
 
 - what is happening, dated and sourced (two or three sentences);
 - why it is urgent, after which source;
