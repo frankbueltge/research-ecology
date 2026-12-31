@@ -124,10 +124,10 @@ only follows the drying look the same, and what would count as its coming back?
   same sign would sound on a forest with nothing coming, and on one that only follows the drying and answers late; and
   whether the count survives another way of taking off the seasons and another first year (its own line). Every
   indicator marked for what it reads, leaves, water in the plants or biomass, and for whether one instrument measured
-  it or several were joined: published studies partly disagree along these lines ([`STATE.md`](STATE.md), "What moved in the
-  world"). Deforestation, fire and drought as what drives the forest, kept apart from what it does; where the data
-  break off. How close the forest is to dieback is told by the thresholds of models, each with whether clearing is
-  counted in (step 1, point 2).
+  it or several were joined: published studies disagree along these lines and by the years they read ([`STATE.md`](STATE.md),
+  "What moved in the world"). Deforestation, fire and drought as what drives the forest, kept apart from what it does;
+  where the data break off. How close the forest is to dieback is told by the thresholds of models, each with whether
+  clearing is counted in (step 1, point 2).
 - **Atelier.** Who speaks for the forest's threshold: models, satellites, the people who live in it. Its own line adds
   which loss a source means when it calls it irreversible (the trees, the species, the rain they make), for how many
   years, for whom and counted from which day; and who, there, could still bring it back or say that it has returned.
@@ -139,15 +139,16 @@ only follows the drying look the same, and what would count as its coming back?
 - **Anchor data.** Each answered without an account on 2026-12-31. The forest: the leaves' greenness (MODIS vegetation
   indices, one instrument, every 16 days from February 2000 to 17 November 2026) for any point, at most ten dates a
   request, each value with a flag for cloud ([dates, example north of Manaus](https://modis.ornl.gov/rst/api/v1/MOD13Q1/dates?latitude=-2.6&longitude=-60.2)); the water in the plants, monthly, 1991
-  to 2016, several instruments joined, with the indicators of the study that found the loss
-  ([Boulton et al., data and code](https://doi.org/10.5281/zenodo.5837469)); it ends before the droughts of 2023/24 and 2026. The drying: rain, monthly from
-  1981 to November 2026 ([CHIRPS v3](https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/)), and the water stored in the whole basin, weighed from orbit, 261 months from
-  April 2002 to September 2026, with gaps ([GravIS, CSV](https://gravis.gfz.de/zipcsvdata/TWS/COSTG/rivbas/Amazonas)); longer than any satellite, the Rio Negro at Manaus, daily
-  from September 1902 to December 2014 ([ANA, XML](http://telemetriaws1.ana.gov.br/ServiceANA.asmx/HidroSerieHistorica?codEstacao=14990000&dataInicio=01/01/1900&dataFim=31/12/2026&tipoDados=1&nivelConsistencia=)). The clearing and the fires: INPE's yearly rates for the Legal
-  Amazon, 1988 to 2026, the last a first estimate ([PRODES, JSON](https://terrabrasilis.dpi.inpe.br/app/prodes/dashboard/deforestation/files/rates2026.json)), and its hotspots by month from June 1998, with a
-  change of satellite in July 2002 ([JSON](https://data.inpe.br/queimadas/estatisticas/media/estatistica/aqua_m-t/paises/brasil.json)). For an indicator of resilience a record of one instrument is to be
-  preferred where there is one ([Smith et al., 2023](https://doi.org/10.5194/esd-14-173-2023)); greenness saturates over dense forest ([Smith et al., 2026](https://doi.org/10.1038/s41467-026-78489-7)).
-  Not found delivering: the radar record with which critics answered the first study.
+  to 2016, several instruments joined, with the indicators of the study that found the loss ([Boulton et al., data and
+  code](https://doi.org/10.5281/zenodo.5837469)); it ends before the droughts of 2023/24 and 2026. The drying: rain, monthly from 1981 to November 2026 ([CHIRPS
+  v3](https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/)), and the water stored in the whole basin, weighed from orbit, 261 months from April 2002 to September 2026, with
+  gaps ([GravIS, CSV](https://gravis.gfz.de/zipcsvdata/TWS/COSTG/rivbas/Amazonas)); longer than any satellite, the Rio Negro at Manaus, daily from September 1902 to December 2014
+  ([ANA, XML](http://telemetriaws1.ana.gov.br/ServiceANA.asmx/HidroSerieHistorica?codEstacao=14990000&dataInicio=01/01/1900&dataFim=31/12/2026&tipoDados=1&nivelConsistencia=)). The clearing and the fires: INPE's yearly rates for the Legal Amazon, 1988 to 2026, the last a first
+  estimate ([PRODES, JSON](https://terrabrasilis.dpi.inpe.br/app/prodes/dashboard/deforestation/files/rates2026.json)), and its hotspots by month from June 1998, with a change of satellite in July 2002 ([JSON](https://data.inpe.br/queimadas/estatisticas/media/estatistica/aqua_m-t/paises/brasil.json)).
+  For an indicator of resilience a record of one instrument is to be preferred where there is one ([Smith et al.,
+  2023](https://doi.org/10.5194/esd-14-173-2023)); greenness saturates over dense forest ([Smith et al., 2026](https://doi.org/10.1038/s41467-026-78489-7)). The radar record with which critics answered the
+  first study, monthly from October 1992 to September 2018, several radars joined, cut to the same forest, with 14
+  months empty ([Tao et al., data](https://doi.org/10.6084/m9.figshare.14061428.v6)).
 
 ## Step 6 — Cascades
 
