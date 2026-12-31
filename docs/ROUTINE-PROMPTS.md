@@ -440,7 +440,8 @@ Every run is a new session. You know nothing of the last run, and step 1 tells y
      removes the mark and merges); lines/ is not used. THE MAP GOES ON (since 2026-11-08, architect's
      decision, wording private): beside STATE.md the writer also writes briefings/drafts/after-cycle-NNN.json
      and .md exactly as steps 2 to 4 say (the thirteen fields re-read, matters taken from them, estimates,
-     the attention scripts), headed "The world beside the programme: after cycle NNN"; it feeds Common
+     the attention scripts; the matters under "What comes first" in programme/README.md are among them, since
+     2026-12-31), headed "The world beside the programme: after cycle NNN"; it feeds Common
      Ground's watchlist, Ducking and Third Reading, not the proposals. The second reader checks it as steps
      6 to 9 say, beside the new section of STATE.md, and moves it to briefings/. In step
      10 link "url": "https://github.com/frankbueltge/research-ecology/blob/main/programme/STATE.md" and
@@ -531,7 +532,8 @@ P1. If programme/selection/dossier.md does not stand: you are the WRITER of the 
     points 1 and 2 of programme/README.md: twelve candidates, every figure from a page you opened and
     linked, the four scores with one line each. Read the newest briefing in briefings/ and MAP.md for the
     fields, but take the candidates from the research and risk agendas the README names, not from the
-    news. Open the dossier with one line "Status: open for pleas since <today>". Commit only
+    news. Since 2026-12-31 the matters under "What comes first" that no programme has worked on are among the
+    twelve, marked P in the score table. Open the dossier with one line "Status: open for pleas since <today>". Commit only
     programme/selection/dossier.md as "programme: dossier", push your claude/* branch, open a non-draft
     PR and merge it (squash). Post no message. End.
 P2. If the dossier stands and its status line was written less than eighteen hours ago: end with one line
@@ -540,8 +542,9 @@ P2. If the dossier stands and its status line was written less than eighteen hou
 P3. Otherwise you are the SECOND READER of the choice. Clone field-research, ulysses and studio read-only
     and read every BULLETIN.md version since the dossier was merged for lines "Plea:" and "Objection:".
     Check every claim of the dossier as step 7 checks a briefing; correct or drop what falls. Set the final
-    scores, naming for every changed score the argument that moved it, and add a section "Pleas and
-    objections" quoting each practice's lines. A candidate marked "objected by the architect" cannot win.
+    scores, naming for every changed score the argument that moved it, add the priority point in a column of
+    its own ("What comes first", point 3), and add a section "Pleas and objections" quoting each practice's
+    lines. A candidate marked "objected by the architect" cannot win.
     Choose by section 1, point 4. Change the status line to "Status: chosen on <today> — <number>".
     Write programme/QUESTION.md, programme/PLAN.md (six to eight steps; each: the sub-question, the
     Field's evidence, the Atelier's concept and critique, the Studio's form, the anchor data with links)
